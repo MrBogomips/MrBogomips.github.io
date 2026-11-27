@@ -1,0 +1,16 @@
+{
+  "name": "mrbogomips.github.io",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "astro build --force",
+    "dev": "astro dev"
+  },
+  "dependencies": {
+    "@mrbogomips/seo": "0.2.0",
+    "@mrbogomips/theme": "0.2.0",
+    "astro": "^7.4.13"
+  },
+  "packageManager": "pnpm@11.9.0"
+}

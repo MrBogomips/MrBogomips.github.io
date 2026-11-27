@@ -1,0 +1,35 @@
+---
+import Home from "@mrbogomips/theme/layouts/Home.astro";
+import { articleSummaries, site, staticPage } from "../lib/site";
+
+interface Props {
+  lang: "en" | "it";
+}
+
+const TEXT = {
+  en: {
+    description: "Notes on building software, small tools for developers, and the sites that document them, written by MrBogomips.",
+    intro: "Notes on software, on the small tools I build, and on the sites that document them.",
+    heading: "Latest articles",
+  },
+  it: {
+    description: "Appunti sulla costruzione del software, piccoli strumenti per sviluppatori e i siti che li documentano, scritti da MrBogomips.",
+    intro: "Appunti sul software, sui piccoli strumenti che costruisco e sui siti che li documentano.",
+    heading: "Articoli recenti",
+  },
+} as const;
+
+const { lang } = Astro.props;
+const text = TEXT[lang];
+const page = staticPage(Astro.url.pathname, lang, {
+  kind: "home",
+  title: site.name,
+  description: text.description,
+  alternates: [
+    { lang: "en", path: "" },
+    { lang: "it", path: "it/" },
+  ],
+});
+---
+
+<Home page={page} heading={site.name} intro={text.intro} listTitle={text.heading} articles={await articleSummaries(lang)} />

@@ -1,0 +1,17 @@
+---
+// Every English article has an Italian URL: its translation when there is one, otherwise a
+// fallback page with the English text, a notice, and noindex. Astro's own fallback covers static
+// routes only, so this dynamic route renders its fallbacks itself, in place, never as a redirect.
+import ArticlePage from "../../../components/ArticlePage.astro";
+import { articles, slugOf, type Article } from "../../../lib/site";
+
+export async function getStaticPaths() {
+  const italian = new Map((await articles("it")).map((a) => [slugOf(a), a]));
+  const english = await articles("en");
+  return english.map((en) => ({ params: { slug: slugOf(en) }, props: { article: italian.get(slugOf(en)) ?? en } }));
+}
+
+const { article } = Astro.props as { article: Article };
+---
+
+<ArticlePage article={article} lang="it" />

@@ -1,0 +1,13 @@
+---
+import NotFound from "@mrbogomips/theme/layouts/NotFound.astro";
+import { staticPage } from "../lib/site";
+
+// Astro's i18n fallback also renders it at it/404/, where it marks itself as a fallback page.
+const page = staticPage(Astro.originPathname ?? Astro.url.pathname, "en", {
+  kind: "page",
+  title: "Page not found on the MrBogomips blog",
+  description: "There is no page at this address of the MrBogomips blog. It may have moved: the home page lists every article.",
+});
+---
+
+<NotFound page={page} />

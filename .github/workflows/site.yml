@@ -1,0 +1,70 @@
+# Build and deployment of the site at the host root, the only site that writes robots.txt.
+# Shipped by @mrbogomips/seo; copy it to .github/workflows/site.yml in the root site's repository.
+#
+# robots.txt lists the sitemap of every site in the governed-site registry. The build reads the
+# registry of the latest published @mrbogomips/seo, not the one in the lockfile, so a registry
+# release reaches robots.txt at the next scheduled run (daily) or at once with a manual run,
+# with no commit to this repository. If that registry cannot be fetched or is invalid, the run
+# fails (--strict) rather than deploy a robots.txt that may miss a site. Needs:
+# - Settings > Pages > Source: GitHub Actions;
+# - read access to every @mrbogomips package under "Manage Actions access" (docs/harness.md);
+# - "packageManager" in package.json (pnpm/action-setup) and a "build" script writing to dist/.
+name: Site
+
+on:
+  push:
+    branches: [master]
+  schedule:
+    - cron: "23 5 * * *" # daily, picks up registry releases
+  workflow_dispatch:
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # full history, so sitemap lastmod dates are right
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+          registry-url: https://npm.pkg.github.com
+          scope: "@mrbogomips"
+      - run: pnpm install --frozen-lockfile
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Fetch the registry of the latest seo release
+        run: pnpm exec mrbogomips-seo-registry --out "$RUNNER_TEMP/sites.json" --strict
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build
+        run: pnpm build
+        env:
+          MRBOGOMIPS_SEO_REGISTRY: ${{ runner.temp }}/sites.json
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

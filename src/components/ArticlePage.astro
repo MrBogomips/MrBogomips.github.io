@@ -1,0 +1,19 @@
+---
+import ArticleLayout from "@mrbogomips/theme/layouts/Article.astro";
+import { render } from "astro:content";
+import { articlePage, readingMinutes, type Article } from "../lib/site";
+
+interface Props {
+  article: Article;
+  lang: "en" | "it";
+}
+
+const { article, lang } = Astro.props;
+const page = await articlePage(article, lang);
+const { Content } = await render(article);
+const data = article.data;
+---
+
+<ArticleLayout page={page} title={data.title} emphasis={data.emphasis} published={data.published} updated={data.updated} topic={data.topic} minutes={readingMinutes(article)} product={data.product}>
+  <Content />
+</ArticleLayout>

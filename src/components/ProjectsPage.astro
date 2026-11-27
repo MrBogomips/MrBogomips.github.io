@@ -1,0 +1,35 @@
+---
+import Projects from "@mrbogomips/theme/layouts/Projects.astro";
+import { staticPage } from "../lib/site";
+
+interface Props {
+  lang: "en" | "it";
+}
+
+const TEXT = {
+  en: {
+    title: "Projects and their documentation sites",
+    heading: "Projects",
+    description: "Every tool with a documentation site of its own, each with its mark, its inks, one line on what it does and a link to its docs.",
+  },
+  it: {
+    title: "I progetti e i loro siti di documentazione",
+    heading: "Progetti",
+    description: "Ogni strumento con un proprio sito di documentazione, con il suo marchio, i suoi inchiostri, una riga su che cosa fa e il link alla documentazione.",
+  },
+} as const;
+
+const { lang } = Astro.props;
+const text = TEXT[lang];
+const page = staticPage(Astro.url.pathname, lang, {
+  kind: "listing",
+  title: text.title,
+  description: text.description,
+  alternates: [
+    { lang: "en", path: "projects/" },
+    { lang: "it", path: "it/projects/" },
+  ],
+});
+---
+
+<Projects page={page} heading={text.heading} />

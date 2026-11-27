@@ -1,0 +1,28 @@
+---
+// The docs fixture's features page, rendered by the blog: the same Markdown file gives the same markup
+// on both kinds of site (harness-packages "Same Markdown on both kinds of site").
+import ArticleLayout from "@mrbogomips/theme/layouts/Article.astro";
+import { getEntry, render } from "astro:content";
+import { staticPage } from "../lib/site";
+
+interface Props {
+  lang: "en" | "it";
+}
+
+const { lang } = Astro.props;
+const entry = (await getEntry("features", lang === "en" ? "features" : "it/features"))!;
+const { Content } = await render(entry);
+const page = staticPage(Astro.url.pathname, lang, {
+  kind: "page",
+  title: entry.data.title,
+  description: entry.data.description,
+  alternates: [
+    { lang: "en", path: "features/" },
+    { lang: "it", path: "it/features/" },
+  ],
+});
+---
+
+<ArticleLayout page={page} title={entry.data.title} published={entry.data.published} topic={lang === "en" ? "Writing" : "Scrittura"}>
+  <Content />
+</ArticleLayout>

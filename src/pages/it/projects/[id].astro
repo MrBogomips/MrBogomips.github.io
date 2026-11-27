@@ -1,0 +1,10 @@
+---
+import { theme } from "virtual:mrbogomips-theme/config";
+import ProjectPage from "../../../components/ProjectPage.astro";
+
+export function getStaticPaths() {
+  return theme.products.map((p) => ({ params: { id: p.id } }));
+}
+---
+
+<ProjectPage id={Astro.params.id!} lang="it" />

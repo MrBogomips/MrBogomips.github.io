@@ -1,0 +1,6 @@
+minimumReleaseAgeExclude:
+  - '@astrojs/starlight@0.43.2'
+  - '@mrbogomips/components@0.2.0'
+  - '@mrbogomips/seo@0.2.0'
+  - '@mrbogomips/theme@0.2.0'
+  - '@mrbogomips/tokens@0.2.0'
