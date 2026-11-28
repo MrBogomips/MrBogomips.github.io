@@ -2,7 +2,6 @@ import { defineProjects, registryDocsLink, type Project } from "@mrbogomips/them
 import { STAGES } from "./loop";
 import { TAGS } from "./tags";
 
-const docs = (href: string): Project["link"] => ({ href, label: "docs" });
 const repository = (path: string): Project["link"] => ({ href: `https://github.com/${path}`, label: "repository" });
 
 export const PROJECTS = defineProjects([
@@ -172,12 +171,13 @@ export const PROJECTS = defineProjects([
   },
   {
     id: "localization",
+    registryId: "localization",
     number: 41,
     kind: "library",
     name: "Localization",
     signature: "(Fqdn, Locale) → Text",
     tags: ["dotnet"],
-    link: docs("https://bogoware.github.io/Localization"),
+    link: registryDocsLink("localization"),
     description: {
       en: "FQDN-keyed localization for .NET with first-class DI: every string has an address.",
       it: "Localizzazione per .NET con chiavi FQDN e supporto nativo alla dependency injection: ogni stringa ha un indirizzo.",
