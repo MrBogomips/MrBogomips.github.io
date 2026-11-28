@@ -1,0 +1,14 @@
+---
+import Tags from "@mrbogomips/theme/layouts/Tags.astro";
+import { tagCounts } from "@mrbogomips/theme/catalog";
+import { PROJECTS } from "../data/projects";
+import { articleSummariesWithTags } from "../lib/site";
+
+interface Props {
+  lang: "en" | "it";
+}
+
+const counts = tagCounts(await articleSummariesWithTags(), PROJECTS);
+---
+
+<Tags lang={Astro.props.lang} counts={counts} />

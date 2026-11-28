@@ -1,0 +1,89 @@
+---
+// "What you find here": a ruled definition list, one row per part of the site, laid on the grid of
+// the article rows (number in the margin, then the term and one line).
+interface Props {
+  items: readonly { term: string; text: string; href: string }[];
+}
+
+const { items } = Astro.props;
+---
+
+<dl class="home-index">
+  {items.map((item, index) => (
+    <div class="home-index__row">
+      <dt>
+        <span class="home-index__number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+        <a href={item.href}>{item.term}</a>
+      </dt>
+      <dd>{item.text}</dd>
+    </div>
+  ))}
+</dl>
+
+<style>
+  .home-index {
+    margin: 0;
+    border-block-end: var(--stroke-hairline) solid var(--color-line);
+  }
+
+  .home-index__row {
+    display: grid;
+    grid-template-columns: var(--space-32) minmax(0, 1fr);
+    gap: var(--space-4) 0;
+    padding-block: var(--space-16);
+    border-block-start: var(--stroke-hairline) solid var(--color-line);
+  }
+
+  /* The dt's two parts join the row's grid, so the number sits in its own column. */
+  .home-index dt {
+    display: contents;
+  }
+
+  .home-index__number {
+    color: var(--color-muted);
+    font-family: var(--font-family-mono);
+    font-size: var(--type-size-100);
+    line-height: var(--type-line-height-body);
+    padding-block-start: var(--space-4);
+  }
+
+  .home-index dt a {
+    justify-self: start;
+    color: var(--color-text);
+    font-size: var(--type-size-300);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--type-line-height-tight);
+    text-decoration: underline;
+    text-decoration-color: var(--ink-1-fill);
+    text-decoration-thickness: calc(2 * var(--stroke-hairline));
+    text-underline-offset: var(--space-4);
+  }
+
+  .home-index dt a:hover {
+    text-decoration-thickness: var(--stroke-edge);
+  }
+
+  .home-index dt a:focus-visible {
+    outline: calc(2 * var(--stroke-hairline)) solid var(--color-link);
+    outline-offset: calc(2 * var(--stroke-hairline));
+  }
+
+  .home-index dd {
+    grid-column: 2;
+    margin: 0;
+    color: var(--color-body);
+  }
+
+  /* From 900 px the number takes the article rows' margin column and the text its measure. */
+  @media (min-width: 900px) {
+    .home-index__row {
+      grid-template-columns: var(--width-margin) calc(2 * var(--space-96) + var(--space-48)) minmax(0, var(--width-article));
+      column-gap: var(--space-32);
+      align-items: baseline;
+    }
+
+    .home-index dd {
+      grid-column: 3;
+    }
+  }
+</style>

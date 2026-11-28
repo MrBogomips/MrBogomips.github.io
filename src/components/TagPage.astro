@@ -1,0 +1,12 @@
+---
+import Tag from "@mrbogomips/theme/layouts/Tag.astro";
+import type { MixedListItem } from "@mrbogomips/components";
+
+interface Props {
+  tag: string;
+  items: readonly MixedListItem[];
+  lang: "en" | "it";
+}
+---
+
+<Tag {...Astro.props} />

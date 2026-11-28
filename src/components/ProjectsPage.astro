@@ -1,6 +1,8 @@
 ---
 import Projects from "@mrbogomips/theme/layouts/Projects.astro";
-import { staticPage } from "../lib/site";
+import { projectsOfKind } from "@mrbogomips/theme/catalog";
+import { PROJECTS } from "../data/projects";
+import { staticPage, urls } from "../lib/site";
 
 interface Props {
   lang: "en" | "it";
@@ -8,28 +10,31 @@ interface Props {
 
 const TEXT = {
   en: {
-    title: "Projects and their documentation sites",
+    title: "Open source libraries and projects",
     heading: "Projects",
-    description: "Every tool with a documentation site of its own, each with its mark, its inks, one line on what it does and a link to its docs.",
+    sheet: "Libraries and other projects",
+    description: "Explore Monads, Localization and Moneta for .NET, and kb-fx, a macOS command-line tool that turns keystrokes into music.",
   },
   it: {
-    title: "I progetti e i loro siti di documentazione",
+    title: "Librerie e progetti open source",
     heading: "Progetti",
-    description: "Ogni strumento con un proprio sito di documentazione, con il suo marchio, i suoi inchiostri, una riga su che cosa fa e il link alla documentazione.",
+    sheet: "Librerie e altri progetti",
+    description: "Scopri Monads, Localization e Moneta per .NET e kb-fx, uno strumento da riga di comando per macOS che trasforma i tasti in musica.",
   },
-} as const;
+};
 
 const { lang } = Astro.props;
 const text = TEXT[lang];
+const projects = projectsOfKind(PROJECTS, ["library", "other"]);
 const page = staticPage(Astro.url.pathname, lang, {
   kind: "listing",
   title: text.title,
   description: text.description,
   alternates: [
-    { lang: "en", path: "projects/" },
-    { lang: "it", path: "it/projects/" },
+    { lang: "en", path: urls.localized("en", "projects/") },
+    { lang: "it", path: urls.localized("it", "projects/") },
   ],
 });
 ---
 
-<Projects page={page} heading={text.heading} />
+<Projects page={page} heading={text.heading} intro={text.description} sheetTitle={text.sheet} projects={projects} />

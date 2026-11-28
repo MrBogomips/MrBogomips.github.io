@@ -1,35 +1,161 @@
 ---
-import Home from "@mrbogomips/theme/layouts/Home.astro";
-import { articleSummaries, site, staticPage } from "../lib/site";
+// The blog home: a statement beside the owner's portrait, what the site holds, the latest articles as
+// rows (blog-pages "Home list"), a statement with the feeds, and contacts. Who writes is told on the
+// About page; the projects and the loop have their own pages.
+import { theme } from "virtual:mrbogomips-theme/config";
+import { labelsFor } from "@mrbogomips/components";
+import ArticleRow from "@mrbogomips/components/ArticleRow.astro";
+import FollowBlock from "@mrbogomips/components/FollowBlock.astro";
+import Base from "@mrbogomips/theme/layouts/Base.astro";
+import { feedLinks } from "@mrbogomips/theme/catalog";
+import { mark } from "@mrbogomips/tokens";
+import { articleSummaries, site, staticPage, urls } from "../lib/site";
+import Contacts from "./Contacts.astro";
+import { HOME_COPY, type HomeLang } from "./home/copy";
+import HomeHero from "./home/HomeHero.astro";
+import HomeIndex from "./home/HomeIndex.astro";
+import HomeSection from "./home/HomeSection.astro";
 
 interface Props {
-  lang: "en" | "it";
+  lang: HomeLang;
 }
 
-const TEXT = {
-  en: {
-    description: "Notes on building software, small tools for developers, and the sites that document them, written by MrBogomips.",
-    intro: "Notes on software, on the small tools I build, and on the sites that document them.",
-    heading: "Latest articles",
-  },
-  it: {
-    description: "Appunti sulla costruzione del software, piccoli strumenti per sviluppatori e i siti che li documentano, scritti da MrBogomips.",
-    intro: "Appunti sul software, sui piccoli strumenti che costruisco e sui siti che li documentano.",
-    heading: "Articoli recenti",
-  },
-} as const;
-
 const { lang } = Astro.props;
-const text = TEXT[lang];
+const copy = HOME_COPY[lang];
 const page = staticPage(Astro.url.pathname, lang, {
   kind: "home",
   title: site.name,
-  description: text.description,
+  description: copy.description,
   alternates: [
     { lang: "en", path: "" },
     { lang: "it", path: "it/" },
   ],
 });
+
+const href = (path: string) => site.basePath + urls.localized(lang, path);
+const articles = await articleSummaries(lang);
+const recent = articles.slice(0, 5);
+const feeds = feedLinks(site, lang);
+const indexHrefs = { essays: href("articles/"), projects: href("projects/"), ai: href("ai/") };
+const index = copy.index.items.map((item) => ({ ...item, href: indexHrefs[item.id] }));
+const markSvg = mark(theme.number, ["var(--ink-1-fill)", "var(--ink-2-fill)", "var(--ink-3-fill)"], "currentColor", {
+  idPrefix: "home-hero-mark",
+});
+const more = articles.length > recent.length ? { label: labelsFor(lang).allArticles, href: indexHrefs.essays } : undefined;
 ---
 
-<Home page={page} heading={site.name} intro={text.intro} listTitle={text.heading} articles={await articleSummaries(lang)} />
+<Base page={page}>
+  <HomeHero copy={copy.hero} markSvg={markSvg} latestHref="#articles" aboutHref={href("about/")} />
+
+  <HomeSection id="find-here" eyebrow={copy.index.eyebrow} title={copy.index.title}>
+    <HomeIndex items={index} />
+  </HomeSection>
+
+  <HomeSection id="articles" eyebrow={copy.writing.eyebrow} title={copy.writing.title} deck={copy.writing.deck} more={more}>
+    <ul class="mb-list home-articles" role="list">
+      {recent.map((article) => (
+        <li>
+          <ArticleRow
+            href={article.href}
+            title={article.title}
+            summary={article.summary}
+            date={article.date}
+            topic={article.topic}
+            lang={lang}
+            headingLevel={3}
+          />
+        </li>
+      ))}
+    </ul>
+  </HomeSection>
+
+  <section class="home-statement" aria-labelledby="less-software">
+    <div class="home-statement__words">
+      <p class="home-statement__eyebrow" aria-hidden="true">{copy.statement.eyebrow}</p>
+      <h2 id="less-software" class="mb-headline">
+        <span>{copy.statement.lines[0]}</span>
+        <strong>{copy.statement.lines[1]}</strong>
+      </h2>
+    </div>
+    {feeds && <FollowBlock lang={lang} rss={feeds.rss} atom={feeds.atom} />}
+  </section>
+
+  <HomeSection id="contacts" eyebrow={copy.contacts.eyebrow} title={copy.contacts.title} deck={copy.contacts.text}>
+    <Contacts lang={lang} label={copy.contacts.links} />
+  </HomeSection>
+</Base>
+
+<style>
+  .home-articles {
+    border-block-end: var(--stroke-hairline) solid var(--color-line);
+  }
+
+  /* The statement: a band between two rules, the words set large, the feeds beside them. */
+  .home-statement {
+    display: grid;
+    gap: var(--space-32);
+    margin-block-start: var(--space-64);
+    padding-block: var(--space-32) 0;
+    border-block-start: var(--stroke-edge) solid var(--color-text);
+  }
+
+  .home-statement__eyebrow {
+    margin: 0 0 var(--space-16);
+    color: var(--color-muted);
+    font-family: var(--font-family-mono);
+    font-size: var(--type-size-100);
+  }
+
+  .home-statement h2 {
+    margin: 0;
+    font-size: var(--type-size-500);
+    font-weight: var(--font-weight-light);
+    overflow-wrap: normal;
+  }
+
+  .home-statement h2 span,
+  .home-statement h2 strong {
+    display: block;
+  }
+
+  .home-statement :global(.mb-follow) {
+    align-self: end;
+    margin: 0;
+    max-inline-size: var(--mb-measure);
+  }
+
+  @media (min-width: 768px) {
+    .home-statement {
+      margin-block-start: var(--space-96);
+      padding-block-start: var(--space-48);
+    }
+
+    .home-statement h2 {
+      font-size: var(--type-size-600);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .home-statement {
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      gap: var(--space-48);
+      align-items: end;
+    }
+
+    .home-statement h2 {
+      font-size: var(--type-size-700);
+    }
+  }
+
+  /* From 900 px the contacts follow the grid of the article rows: service in the margin column. */
+  @media (min-width: 900px) {
+    :global(.home-section .contacts) {
+      max-inline-size: calc(var(--width-margin) + var(--space-32) + var(--width-article));
+    }
+
+    :global(.home-section .contacts__row) {
+      grid-template-columns: var(--width-margin) minmax(0, 1fr);
+      gap: var(--space-32);
+    }
+  }
+</style>

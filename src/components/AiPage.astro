@@ -1,0 +1,317 @@
+---
+import { theme } from "virtual:mrbogomips-theme/config";
+import ArticleRow from "@mrbogomips/components/ArticleRow.astro";
+import { STAGES } from "../data/loop";
+import { PROJECTS } from "../data/projects";
+import Base from "@mrbogomips/theme/layouts/Base.astro";
+import { commandsFor, plateProps, projectHref, projectsOfKind, resolveStages, type Project } from "@mrbogomips/theme/catalog";
+import { articlePath, articlesTagged, site, slugOf, staticPage, urls } from "../lib/site";
+import InstallCommand from "@mrbogomips/components/InstallCommand.astro";
+import LoopRail from "@mrbogomips/components/LoopRail.astro";
+import Plate from "@mrbogomips/components/Plate.astro";
+import PlateSheet from "@mrbogomips/components/PlateSheet.astro";
+
+interface Props {
+  lang: "en" | "it";
+}
+
+const TEXT = {
+  en: {
+    title: "How I build with AI",
+    lead: "How I go from an idea to something I can share, and the open-source projects that get me there.",
+    acts: "On this page",
+    loop: "How I work",
+    loopDeck: "The mental model I work by: one stage after another, then around again.",
+    plates: "What I build",
+    platesDeck: "The architecture of the loop: one marketplace, its plugins, and the tools around them.",
+    plugins: "Plugins",
+    tools: "Tools",
+    writing: "Writing on AI",
+  },
+  it: {
+    title: "Costruire con l’AI",
+    lead: "Come passo da un'idea a qualcosa da condividere e quali progetti open source uso per farlo.",
+    acts: "In questa pagina",
+    loop: "Come lavoro",
+    loopDeck: "Il modello mentale con cui lavoro: una tappa dopo l'altra, poi si ricomincia.",
+    plates: "Cosa costruisco",
+    platesDeck: "L'architettura che regge il ciclo: un marketplace, i suoi plugin e i tool che li affiancano.",
+    plugins: "Plugin",
+    tools: "Strumenti",
+    writing: "Articoli sull’AI",
+  },
+};
+
+const { lang } = Astro.props;
+const text = TEXT[lang];
+const page = staticPage(Astro.url.pathname, lang, {
+  kind: "listing",
+  title: text.title,
+  description: text.lead,
+  alternates: [
+    { lang: "en", path: urls.localized("en", "ai/") },
+    { lang: "it", path: urls.localized("it", "ai/") },
+  ],
+});
+const marketplaces = projectsOfKind(PROJECTS, ["marketplace"]);
+const plugins = projectsOfKind(PROJECTS, ["plugin"]);
+const tools = projectsOfKind(PROJECTS, ["tool"]);
+const writing = await articlesTagged(lang, "ai");
+
+// A chip in the loop jumps to the project's plate in the second act.
+const sheetOf = { marketplace: "ai-marketplace", plugin: "ai-plugins", tool: "ai-tools" } as const;
+const plateAnchor = (project: Project) =>
+  project.kind in sheetOf
+    ? `#${sheetOf[project.kind as keyof typeof sheetOf]}-${project.id}`
+    : projectHref(site, lang, project.id);
+
+const stages = resolveStages(STAGES, PROJECTS, lang, site, { href: plateAnchor });
+const sheet = (projects: readonly Project[], id: string) =>
+  projects.map((project) => plateProps(project, lang, site, `${id}-${project.id}-mark`));
+
+const acts = [
+  { id: "how-i-work", title: text.loop },
+  { id: "what-i-build", title: text.plates },
+  ...(writing.length > 0 ? [{ id: "writing-on-ai", title: text.writing }] : []),
+];
+const actNumber = (id: string) => String(acts.findIndex((act) => act.id === id) + 1).padStart(2, "0");
+const actCount = String(acts.length).padStart(2, "0");
+const section = theme.navigation[lang]?.find(({ path }) => path === "ai/");
+const context = section && { kind: "section" as const, label: section.label };
+---
+
+<Base page={page} context={context} searchable>
+  <h1 class="mb-headline mb-headline--display">{text.title}</h1>
+  <p class="mb-lede ai-lede">{text.lead}</p>
+
+  <nav class="ai-acts" aria-label={text.acts} data-pagefind-ignore>
+    <ol role="list">
+      {acts.map((act) => (
+        <li>
+          <a href={`#${act.id}`}>
+            <span class="ai-acts__number" aria-hidden="true">{actNumber(act.id)}</span>
+            <span class="ai-acts__title">{act.title}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </nav>
+
+  <section class="ai-act ai-act--loop" aria-labelledby="how-i-work">
+    <header class="ai-act__head">
+      <p class="ai-act__count" aria-hidden="true">{actNumber("how-i-work")} / {actCount}</p>
+      <h2 id="how-i-work">{text.loop}</h2>
+      <p class="ai-act__deck">{text.loopDeck}</p>
+    </header>
+    <LoopRail stages={stages} lang={lang} />
+  </section>
+
+  <section class="ai-act ai-act--plates" aria-labelledby="what-i-build">
+    <header class="ai-act__head">
+      <p class="ai-act__count" aria-hidden="true">{actNumber("what-i-build")} / {actCount}</p>
+      <h2 id="what-i-build">{text.plates}</h2>
+      <p class="ai-act__deck">{text.platesDeck}</p>
+    </header>
+    {marketplaces.map((project) => (
+      <div class="ai-marketplace">
+        <Plate {...plateProps(project, lang, site)} lang={lang} headingLevel={3} idPrefix="ai-marketplace" />
+        <InstallCommand commands={commandsFor(project)} lang={lang} />
+      </div>
+    ))}
+    <PlateSheet title={text.plugins} projects={sheet(plugins, "ai-plugins")} lang={lang} id="ai-plugins" headingLevel={3} />
+    <PlateSheet title={text.tools} projects={sheet(tools, "ai-tools")} lang={lang} id="ai-tools" headingLevel={3} />
+  </section>
+
+  {writing.length > 0 && (
+    <section class="ai-act ai-act--writing" aria-labelledby="writing-on-ai" data-pagefind-ignore>
+      <header class="ai-act__head">
+        <p class="ai-act__count" aria-hidden="true">{actNumber("writing-on-ai")} / {actCount}</p>
+        <h2 id="writing-on-ai">{text.writing}</h2>
+      </header>
+      <ul class="mb-list" role="list">
+        {writing.map((article) => (
+          <li>
+            <ArticleRow
+              href={site.basePath + articlePath(lang, slugOf(article))}
+              title={article.data.title}
+              summary={article.data.description}
+              date={article.data.published}
+              topic={article.data.topic}
+              lang={lang}
+              headingLevel={3}
+            />
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+</Base>
+
+<style is:global>
+  /* The AI page: two acts and a coda. The loop tells how the work goes; the plates list what it is
+     made with; the articles follow. */
+  .ai-lede {
+    max-inline-size: var(--mb-measure);
+  }
+
+  /* The acts, as a contents strip under the lede: one tap from the top to any of them. */
+  .ai-acts {
+    margin-block-start: var(--space-32);
+  }
+
+  .ai-acts ol {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    margin: 0;
+    padding: 0;
+    border-block: var(--stroke-hairline) solid var(--color-line);
+    list-style: none;
+  }
+
+  .ai-acts li + li {
+    border-inline-start: var(--stroke-hairline) solid var(--color-line);
+  }
+
+  .ai-acts a {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    block-size: 100%;
+    box-sizing: border-box;
+    padding: var(--space-12) var(--space-8) var(--space-12) var(--space-12);
+    color: var(--color-text);
+    font-size: var(--type-size-100);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--type-line-height-tight);
+    text-decoration: none;
+    transition: background-color var(--motion-duration-fast) var(--motion-easing-standard);
+  }
+
+  .ai-acts li:first-child a {
+    padding-inline-start: 0;
+  }
+
+  .ai-acts__number {
+    color: var(--color-muted);
+    font-family: var(--font-family-mono);
+    font-weight: var(--font-weight-regular);
+  }
+
+  .ai-acts__title {
+    text-decoration: underline;
+    text-decoration-color: var(--ink-1-fill);
+    text-decoration-thickness: calc(2 * var(--stroke-hairline));
+    text-underline-offset: var(--space-4);
+  }
+
+  .ai-acts a:hover .ai-acts__title {
+    text-decoration-thickness: var(--stroke-edge);
+  }
+
+  .ai-acts a:focus-visible {
+    outline: calc(2 * var(--stroke-hairline)) solid var(--color-link);
+    outline-offset: calc(-2 * var(--stroke-hairline));
+  }
+
+  @media (min-width: 768px) {
+    .ai-acts {
+      max-inline-size: var(--mb-measure);
+    }
+
+    .ai-acts a {
+      flex-direction: row;
+      align-items: baseline;
+      gap: var(--space-8);
+      font-size: var(--type-size-200);
+    }
+  }
+
+  .ai-act {
+    margin-block-start: var(--space-48);
+  }
+
+  @media (min-width: 768px) {
+    .ai-act {
+      margin-block-start: var(--space-64);
+    }
+  }
+
+  /* An act opens under a rule in the text colour, with its place among the acts. */
+  .ai-act__head {
+    margin-block-end: var(--space-24);
+    padding-block-start: var(--space-12);
+    border-block-start: var(--stroke-edge) solid var(--color-text);
+  }
+
+  .ai-act__count {
+    margin: 0 0 var(--space-8);
+    color: var(--color-muted);
+    font-family: var(--font-family-mono);
+    font-size: var(--type-size-100);
+  }
+
+  .ai-act__head h2 {
+    margin: 0;
+    font-size: var(--type-size-500);
+    line-height: var(--type-line-height-tight);
+  }
+
+  .ai-act__deck {
+    max-inline-size: var(--mb-measure);
+    margin: var(--space-12) 0 0;
+    color: var(--color-body);
+  }
+
+  .ai-act--plates .mb-plate-sheet:first-of-type {
+    margin-block-start: var(--space-32);
+  }
+
+  .ai-marketplace {
+    display: grid;
+    gap: var(--space-16);
+    max-inline-size: var(--mb-measure);
+  }
+
+  .ai-marketplace .mb-install-command {
+    margin: 0;
+  }
+
+  @media (min-width: 768px) {
+    .ai-act__head {
+      margin-block-end: var(--space-32);
+    }
+
+    .ai-act__head h2 {
+      font-size: var(--type-size-600);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .ai-marketplace {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--space-24);
+      align-items: start;
+      max-inline-size: none;
+    }
+  }
+
+  /* A chip in the loop jumps to a plate: the plate lands clear of the header and stays marked. */
+  .ai-act .mb-plate__name {
+    scroll-margin-block-start: var(--space-64);
+  }
+
+  @media (min-width: 601px) {
+    .ai-act .mb-plate__name {
+      scroll-margin-block-start: calc(2 * var(--space-96) + var(--space-24));
+    }
+  }
+
+  .ai-act .mb-plate:has(.mb-plate__name:target) {
+    border-color: var(--color-text);
+    box-shadow: var(--space-8) var(--space-8) 0 0 var(--ink-2-fill);
+  }
+
+  [data-mode="reading"] .ai-act .mb-plate:has(.mb-plate__name:target) {
+    box-shadow: none;
+  }
+</style>

@@ -1,0 +1,8 @@
+---
+import TagPage from "../../../components/TagPage.astro";
+import { tagPaths } from "../../../lib/site";
+
+export const getStaticPaths = () => tagPaths("it");
+---
+
+<TagPage {...Astro.props} lang="it" />

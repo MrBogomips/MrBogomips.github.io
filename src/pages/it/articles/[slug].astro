@@ -1,7 +1,5 @@
 ---
-// Every English article has an Italian URL: its translation when there is one, otherwise a
-// fallback page with the English text, a notice, and noindex. Astro's own fallback covers static
-// routes only, so this dynamic route renders its fallbacks itself, in place, never as a redirect.
+// Each English article has an Italian URL with its translation or an in-place, noindex fallback.
 import ArticlePage from "../../../components/ArticlePage.astro";
 import { articles, slugOf, type Article } from "../../../lib/site";
 

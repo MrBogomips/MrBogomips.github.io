@@ -1,7 +1,10 @@
-// Page descriptions shared by the fixture's routes.
+// Page descriptions shared by the site's routes.
 import { site } from "virtual:mrbogomips-seo/config";
 import { createUrls, countWords, type Alternate, type PageMeta } from "@mrbogomips/seo";
 import { getCollection, type CollectionEntry } from "astro:content";
+import { PROJECTS } from "../data/projects";
+import { TAGS, type Tag } from "../data/tags";
+import { assertArticleTags, assertEnglishArticles, byTagNewestFirst, mixTagged, tagCounts, type ArticleSummaryWithTags } from "@mrbogomips/theme/catalog";
 
 export { site };
 export const urls = createUrls(site);
@@ -13,12 +16,30 @@ export const slugOf = (article: Article): string => article.id.split("/")[1]!;
 
 export const articlePath = (lang: string, slug: string): string => urls.localized(lang, `articles/${slug}/`);
 
+async function publishedArticles() {
+  const all = await getCollection("articles");
+  assertEnglishArticles(all.map(({ id }) => id));
+  assertArticleTags(all.map(({ id, data }) => ({ id, tags: data.tags })), TAGS);
+  return all;
+}
+
+async function articlesInLanguage(lang: string) {
+  return (await publishedArticles()).filter((article) => langOf(article) === lang);
+}
+
 export async function articles(lang: string): Promise<Article[]> {
-  const all = await getCollection("articles", (a) => langOf(a) === lang);
+  const all = await articlesInLanguage(lang);
   return all.sort((a, b) => b.data.published.getTime() - a.data.published.getTime());
 }
 
-/** The rows of the home and project pages: every article of a language. */
+/** Articles in the requested language with this tag, newest first. */
+export async function articlesTagged(lang: "en" | "it", tag: Tag): Promise<Article[]> {
+  const all = await articlesInLanguage(lang);
+  const summaries = all.map((article) => ({ article, tags: article.data.tags, date: article.data.published }));
+  return byTagNewestFirst(summaries, tag).map(({ article }) => article);
+}
+
+/** The rows of the home page: every article of a language. */
 export async function articleSummaries(lang: string) {
   return (await articles(lang)).map((a) => ({
     href: site.basePath + articlePath(lang, slugOf(a)),
@@ -26,7 +47,35 @@ export async function articleSummaries(lang: string) {
     summary: a.data.description,
     date: a.data.published,
     topic: a.data.topic,
-    product: a.data.product,
+    project: a.data.project,
+  }));
+}
+
+/** The published source entries and their real URLs, before picking a language for a listing. */
+export async function articleSummariesWithTags(): Promise<ArticleSummaryWithTags[]> {
+  return (await publishedArticles()).flatMap((article) => {
+    const lang = langOf(article);
+    if (lang !== "en" && lang !== "it") return [];
+    const slug = slugOf(article);
+    const { data } = article;
+    return [{
+      slug,
+      lang,
+      href: site.basePath + articlePath(lang, slug),
+      title: data.title,
+      summary: data.description,
+      date: data.published,
+      tags: data.tags,
+      project: data.project,
+    }];
+  });
+}
+
+export async function tagPaths(lang: "en" | "it") {
+  const summaries = await articleSummariesWithTags();
+  return Array.from(tagCounts(summaries, PROJECTS).keys(), (tag) => ({
+    params: { tag },
+    props: { tag, items: mixTagged(summaries, PROJECTS, tag, lang, site) },
   }));
 }
 

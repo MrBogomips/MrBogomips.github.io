@@ -1,0 +1,198 @@
+---
+// The home's opening: the statement as the page's h1, the lead, two actions and the trust line. The
+// site mark, or the owner's portrait cropped square, in crop marks is the ornament; reading mode drops
+// it and keeps the text. The mark is decorative; the portrait, the home's only picture of its author,
+// carries a description.
+import { Image } from "astro:assets";
+import Button from "@mrbogomips/components/Button.astro";
+import CropMarks from "@mrbogomips/components/CropMarks.astro";
+import Mark from "@mrbogomips/components/Mark.astro";
+import portrait from "../../assets/portrait.jpg";
+import type { HomeCopy } from "./copy";
+
+interface Props {
+  copy: HomeCopy["hero"];
+  markSvg: string;
+  latestHref: string;
+  aboutHref: string;
+}
+
+const { copy, markSvg, latestHref, aboutHref } = Astro.props;
+---
+
+<header class="home-hero">
+  <div class="home-hero__ornament" aria-hidden={copy.art === "portrait" ? undefined : "true"}>
+    <CropMarks>
+      {copy.art === "portrait" ? (
+        <Image
+          class="home-hero__portrait"
+          src={portrait}
+          alt={copy.portraitAlt}
+          widths={[192, 288, 480]}
+          sizes="(min-width: 1024px) 240px, (min-width: 768px) 144px, 96px"
+          width={480}
+          height={480}
+          fit="cover"
+          format="jpeg"
+          loading="eager"
+          fetchpriority="high"
+        />
+      ) : (
+        <Mark svg={markSvg} />
+      )}
+    </CropMarks>
+  </div>
+  <div class="home-hero__text">
+    <p class="home-hero__eyebrow">{copy.eyebrow}</p>
+    <h1 class="mb-headline home-hero__statement">{copy.statement.map((run) => (typeof run === "string" ? run : <strong class:list={{ "home-hero__ink-1": run.ink === 1 }}>{run.emphasis}</strong>))}</h1>
+    <p class="mb-lede home-hero__lead">{copy.lead}</p>
+    <div class="home-hero__actions">
+      <Button href={latestHref}>{copy.latest}<span aria-hidden="true">→</span></Button>
+      <a class="home-hero__about" href={aboutHref}>{copy.about}</a>
+    </div>
+    <p class="home-hero__trust">{copy.trust}</p>
+  </div>
+</header>
+
+<style>
+  .home-hero {
+    display: grid;
+    gap: var(--space-24);
+  }
+
+  .home-hero__text {
+    min-inline-size: 0;
+  }
+
+  /* The crop marks hang in the margin, so the mark aligns with the text. */
+  .home-hero__ornament {
+    --crop-size: var(--space-12);
+    margin: calc(-1 * var(--crop-size));
+    line-height: 0;
+  }
+
+  .home-hero__ornament :global(.mb-mark) {
+    inline-size: var(--space-64);
+    block-size: var(--space-64);
+  }
+
+  /* The portrait fills the same square as the mark; on a phone it is larger, so the face reads. */
+  .home-hero__portrait {
+    display: block;
+    inline-size: var(--space-96);
+    block-size: var(--space-96);
+    object-fit: cover;
+  }
+
+  .home-hero__eyebrow {
+    margin: 0 0 var(--space-16);
+    color: var(--color-muted);
+    font-family: var(--font-family-mono);
+    font-size: var(--type-size-100);
+  }
+
+  .home-hero__statement {
+    max-inline-size: 14em;
+    margin-block-end: var(--space-24);
+    text-wrap: balance;
+    font-size: var(--type-size-500);
+    overflow-wrap: normal;
+  }
+
+  .home-hero__statement strong {
+    color: var(--ink-2-text);
+  }
+
+  .home-hero__statement .home-hero__ink-1 {
+    color: var(--ink-1-text);
+  }
+
+  .home-hero__lead {
+    max-inline-size: var(--mb-measure);
+    margin-block-end: var(--space-32);
+  }
+
+  .home-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-16) var(--space-24);
+  }
+
+  .home-hero__about {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: var(--space-32);
+    color: var(--color-text);
+    font-size: var(--type-size-100);
+    font-weight: var(--font-weight-semibold);
+    text-decoration: underline;
+    text-decoration-color: var(--ink-1-fill);
+    text-decoration-thickness: calc(2 * var(--stroke-hairline));
+    text-underline-offset: var(--space-4);
+  }
+
+  .home-hero__about:hover {
+    text-decoration-thickness: var(--stroke-edge);
+  }
+
+  .home-hero__about:focus-visible {
+    outline: calc(2 * var(--stroke-hairline)) solid var(--color-link);
+    outline-offset: var(--space-4);
+  }
+
+  .home-hero__trust {
+    margin: var(--space-32) 0 0;
+    color: var(--color-muted);
+    font-family: var(--font-family-mono);
+    font-size: var(--type-size-100);
+  }
+
+  :global([data-mode="reading"]) .home-hero__ornament {
+    display: none;
+  }
+
+  @media (min-width: 390px) {
+    .home-hero__statement {
+      font-size: var(--type-size-600);
+    }
+  }
+
+  /* From 768 px the mark stands beside the text, large, at the right edge of the page. */
+  @media (min-width: 768px) {
+    .home-hero {
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: var(--space-48);
+      align-items: center;
+    }
+
+    .home-hero__ornament {
+      --crop-size: var(--space-24);
+      order: 1;
+      margin: 0;
+    }
+
+    .home-hero__ornament :global(.mb-mark),
+    .home-hero__portrait {
+      inline-size: calc(var(--space-96) + var(--space-48));
+      block-size: calc(var(--space-96) + var(--space-48));
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .home-hero__statement {
+      font-size: var(--type-size-700);
+    }
+
+    .home-hero__ornament {
+      --crop-size: var(--space-32);
+      margin-inline-end: var(--space-48);
+    }
+
+    .home-hero__ornament :global(.mb-mark),
+    .home-hero__portrait {
+      inline-size: calc(2 * var(--space-96) + var(--space-48));
+      block-size: calc(2 * var(--space-96) + var(--space-48));
+    }
+  }
+</style>

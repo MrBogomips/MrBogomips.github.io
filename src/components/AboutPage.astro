@@ -1,0 +1,296 @@
+---
+import { theme } from "virtual:mrbogomips-theme/config";
+import { Image } from "astro:assets";
+import { labelsFor } from "@mrbogomips/components";
+import { personId } from "@mrbogomips/seo";
+import { NAME_ANCHOR } from "@mrbogomips/theme/catalog";
+import portrait from "../assets/portrait.jpg";
+import Base from "@mrbogomips/theme/layouts/Base.astro";
+import Contacts from "./Contacts.astro";
+import { HOME_COPY } from "./home/copy";
+import { site, staticPage } from "../lib/site";
+
+interface Props {
+  lang: "en" | "it";
+}
+
+/** A run of a biography paragraph: plain text, or text set in bold or italics, or in another language. */
+type BioRun = string | { readonly text: string; readonly strong?: boolean; readonly em?: boolean; readonly lang?: string };
+
+interface AboutCopy {
+  readonly title: string;
+  readonly portraitAlt: string;
+  readonly description: string;
+  readonly bio: readonly (readonly BioRun[])[];
+  /** The section on the name, which the footer's "About the name" link opens. */
+  readonly name: string;
+  readonly config: string;
+  readonly runtimeConfig: { readonly code: string; readonly lang: string };
+}
+
+const COPY: Record<Props["lang"], AboutCopy> = {
+  en: {
+    title: "About Giovanni Costagliola",
+    portraitAlt: "Portrait of Giovanni Costagliola, MrBogomips",
+    description: "Giovanni Costagliola, aka MrBogomips, is a software architect in Milan. He works on enterprise systems, application integration and AI engineering.",
+    bio: [
+      ["Software architect by trade, curious by nature, builder because at some point you have to try to make your ideas work."],
+      ["I like to start with the problem, get to know the domain and look for solutions we can build, understand and maintain over time. I’m interested in the decisions behind an architecture and in talking them through with the people who build it. The problem is complicated enough without adding to it."],
+      ["Over the years I’ve designed enterprise systems and built application integration frameworks. That’s a fancy way of saying I spent a lot of time trying to get different systems to talk to each other. Some had no intention of doing so. These days I work mostly with distributed systems, domain-driven design, .NET and Azure."],
+      [
+        "I’m spending more of my time on ",
+        { text: "AI engineering", strong: true },
+        " and building with agents. I try out different agents, skills, plugins and workflows to see how they fit into software development and how they can work alongside people.",
+      ],
+      [
+        "I like to think of agents as ",
+        { text: "interns with twenty PhDs", strong: true },
+        ". They’ve read practically everything and work embarrassingly fast. Ask them to move a button and they might rebuild your whole interface. Getting the best out of them takes someone who can give them context, ask the right questions and guide them through the work: more of a mentor than a supervisor. Though I’d still check what they’ve been up to every so often.",
+      ],
+      ["I got started with computers at 11, writing BASIC on a Commodore. Then came the Amiga, Slackware Linux and Tru64. I came to Microsoft operating systems late in life. I still remember that one of the first things I tried on Windows NT was to install the POSIX subsystem. I had nothing against Windows: I just wanted to feel at home without moving house."],
+      [
+        "Languages have kept me company along the way too: C/C++, Perl, Scala, VB.NET, C#, Python, TypeScript, Go, a bit of Rust and now… ",
+        { text: "TURBO PROMPTING", strong: true },
+        ". I spent decades learning ever more expressive languages, only to end up explaining to a machine, in Italian, “No, that’s not what I meant.”",
+      ],
+      [
+        "My motto is ",
+        { text: "“Errare est melius quam perficere”", strong: true, lang: "la" },
+        ", a bit of pseudo-Latin that plays on two meanings of ",
+        { text: "errare", em: true, lang: "la" },
+        ": to err and to wander. I like it because it captures both the urge to explore and the freedom to get things wrong. Perfection, meanwhile, can take a seat and wait.",
+      ],
+    ],
+    name: "BogoMIPS is the rough figure the Linux kernel prints at boot to calibrate its delay loops. It measures nothing useful, and says so in its name.",
+    config: "Runtime config",
+    runtimeConfig: {
+      lang: "en",
+      code: `architecture: it depends
+integration: they'll talk eventually
+ai_engineering: experiment, verify, repeat
+agents: twenty_phds_one_mentor
+curiosity: always on
+turbo_prompting: in production, with caution`,
+    },
+  },
+  it: {
+    title: "Chi è Giovanni Costagliola",
+    portraitAlt: "Ritratto di Giovanni Costagliola, MrBogomips",
+    description: "Giovanni Costagliola, alias MrBogomips, è un software architect a Milano. Si occupa di sistemi enterprise, integrazione applicativa e AI engineering.",
+    bio: [
+      ["Software architect di mestiere, curioso per inclinazione, builder perché a un certo punto le idee bisogna anche provare a farle funzionare."],
+      ["Mi piace partire dai problemi, capire il dominio e cercare soluzioni realizzabili, comprensibili e sostenibili nel tempo. Mi interessano le decisioni che stanno dietro a un’architettura e il confronto con chi la costruisce. Affrontare la complessità di un problema è già abbastanza impegnativo, senza aggiungerne altra."],
+      ["Negli anni ho progettato sistemi enterprise e realizzato framework per l’integrazione applicativa: un modo elegante per dire che ho passato parecchio tempo a convincere sistemi diversi a parlarsi. Alcuni non ne avevano alcuna intenzione. Oggi lavoro soprattutto con sistemi distribuiti, domain-driven design e tecnologie .NET e Azure."],
+      [
+        "Mi occupo sempre più di ",
+        { text: "AI Engineering", strong: true },
+        " e building agentico. Sperimentando con agenti, skill, plugin e workflow, cerco di capire come integrarli nello sviluppo software e come farli lavorare insieme alle persone.",
+      ],
+      [
+        "Mi piace pensare agli agenti come a ",
+        { text: "stagisti con venti PhD", strong: true },
+        ": hanno letto praticamente tutto, lavorano a una velocità imbarazzante e, se gli chiedi di spostare un bottone, possono rifondarti l’interfaccia. Per tirare fuori il meglio da loro serve qualcuno che dia contesto, faccia le domande giuste e li accompagni nel lavoro: più un mentore che un sorvegliante. Anche se, ogni tanto, un’occhiata a cosa hanno combinato gliela darei.",
+      ],
+      ["La mia storia con i computer comincia a 11 anni, con il BASIC su Commodore. Poi sono arrivati l’Amiga, Linux Slackware e Tru64. I sistemi operativi Microsoft li ho incontrati solo in tarda età: ricordo ancora che una delle prime cose che provai a fare con Windows NT fu installare il sottosistema POSIX. Non era ostilità: volevo solo sentirmi a casa senza dover cambiare casa."],
+      [
+        "Anche i linguaggi sono stati una discreta compagnia di viaggio: C/C++, Perl, Scala, VB.NET, C#, Python, TypeScript, Go, un po’ di Rust e ora… ",
+        { text: "TURBO PROMPTING", strong: true },
+        ". Decenni passati a imparare linguaggi sempre più espressivi per ritrovarmi a spiegare in italiano a una macchina che «no, non era quello che intendevo».",
+      ],
+      [
+        "Il mio motto è ",
+        { text: "«Errare est melius quam perficere»", strong: true, lang: "la" },
+        ": uno pseudo-latinismo che gioca sul doppio significato di ",
+        { text: "errare", em: true },
+        ", sbagliare e vagare. Mi piace perché tiene insieme la voglia di esplorare e la libertà di sbagliare. La perfezione, nel frattempo, può accomodarsi e aspettare.",
+      ],
+    ],
+    name: "BogoMIPS è il numero approssimativo che il kernel Linux stampa all'avvio per tarare i suoi cicli di attesa. Non misura nulla di utile, e lo dice nel nome.",
+    config: "Configurazione runtime",
+    runtimeConfig: {
+      lang: "it",
+      code: `architettura: dipende
+integrazione: prima o poi si parleranno
+ai_engineering: sperimenta, verifica, ripeti
+agenti: venti_phd_un_mentore
+curiosità: sempre attiva
+turbo_prompting: in produzione con cautela`,
+    },
+  },
+};
+
+const name = "Giovanni Costagliola";
+const alias = site.identity.name;
+// What the page's text says the owner works on, in both languages: the structured data must not claim
+// more than the reader can see.
+const expertise = [
+  "Software architecture",
+  "Enterprise systems",
+  "Application integration",
+  "Distributed systems",
+  "Domain-Driven Design",
+  ".NET",
+  "Azure",
+  "AI engineering",
+  "AI agents",
+];
+
+const { lang } = Astro.props;
+const copy = COPY[lang];
+const contacts = HOME_COPY[lang].contacts;
+const page = staticPage(Astro.originPathname ?? Astro.url.pathname, lang, {
+  kind: "profile",
+  title: copy.title,
+  description: copy.description,
+  alternates: [
+    { lang: "en", path: "about/" },
+    { lang: "it", path: "it/about/" },
+  ],
+});
+const section = theme.navigation[lang]?.find(({ path }) => path === "about/");
+const context = section && { kind: "section" as const, label: section.label };
+---
+
+<Base page={page} context={context}>
+  <!-- The shared graph provides the Person ID. Microdata adds the About-specific facts to it, and
+       repeats the job title and URL of the shared identity so the two never disagree. -->
+  <article class="about" itemscope itemtype="https://schema.org/Person" itemid={personId(site)}>
+    <meta itemprop="jobTitle" content={site.identity.jobTitle} />
+    <link itemprop="url" href={site.identity.aboutUrl} />
+    {expertise.map((topic) => <meta itemprop="knowsAbout" content={topic} />)}
+
+    <Image
+      class="about__portrait"
+      src={portrait}
+      alt={copy.portraitAlt}
+      widths={[320, 640]}
+      sizes="(min-width: 768px) 224px, 160px"
+      width={320}
+      format="jpeg"
+      loading="eager"
+      fetchpriority="high"
+      itemprop="image"
+    />
+    <div class="about__content mb-prose">
+      <header class="about__intro">
+        <h1 class="mb-headline" itemprop="name">{name}</h1>
+        <div class="about__alias" itemprop="alternateName">{alias}</div>
+      </header>
+
+      {copy.bio.map((runs) => (
+        <p>
+          {runs.map((run) => {
+            if (typeof run === "string") return run;
+            if (run.strong) return <strong lang={run.lang}>{run.text}</strong>;
+            if (run.em) return <em lang={run.lang}>{run.text}</em>;
+            return <span lang={run.lang}>{run.text}</span>;
+          })}
+        </p>
+      ))}
+
+      <figure class="about__config">
+        <figcaption>{copy.config}</figcaption>
+        <pre class="about__code" lang={copy.runtimeConfig.lang} translate="no"><code class="language-yaml">{copy.runtimeConfig.code}</code></pre>
+      </figure>
+
+      <section class="about__name" aria-labelledby={NAME_ANCHOR}>
+        <h2 id={NAME_ANCHOR}>{labelsFor(lang).aboutName}</h2>
+        <p>{copy.name}</p>
+      </section>
+
+      {/* The page closes with the contacts, like the home; they carry the Person's sameAs. */}
+      <section class="about__contacts" aria-labelledby="contacts">
+        <h2 id="contacts">{contacts.title}</h2>
+        <p>{contacts.text}</p>
+        <Contacts lang={lang} label={contacts.links} sameAs />
+      </section>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .about {
+    --portrait-width: calc(var(--space-96) + var(--space-64));
+    display: grid;
+    grid-template-areas: "portrait" "content";
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-24);
+    align-items: start;
+  }
+
+  .about__portrait {
+    grid-area: portrait;
+    display: block;
+    inline-size: var(--portrait-width);
+    max-inline-size: 100%;
+    block-size: auto;
+    border-radius: var(--radius-max);
+  }
+
+  .about__content {
+    grid-area: content;
+    min-inline-size: 0;
+  }
+
+  .about__intro {
+    margin-block-end: var(--space-24);
+  }
+
+  .about__intro h1 {
+    margin-block-end: var(--space-4);
+    font-size: var(--type-size-500);
+  }
+
+  .about__alias,
+  .about__config figcaption {
+    color: var(--color-muted);
+    font-size: var(--type-size-100);
+    font-weight: var(--font-weight-semibold);
+  }
+
+  .about__code {
+    margin: 0;
+    font-family: var(--font-family-mono);
+    font-size: var(--type-size-100);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
+  .about__code code {
+    font: inherit;
+  }
+
+  .about__config {
+    margin: 0 0 var(--space-24);
+    padding-inline-start: var(--space-16);
+    border-inline-start: var(--stroke-hairline) solid var(--color-line);
+  }
+
+  .about__config figcaption {
+    margin-block-end: var(--space-8);
+  }
+
+  .about__name,
+  .about__contacts {
+    margin-block-start: var(--space-48);
+  }
+
+  :global([data-mode="reading"]) .about__config {
+    padding-inline-start: 0;
+    border-inline-start: none;
+  }
+
+  @media (min-width: 768px) {
+    .about {
+      --portrait-width: calc(2 * var(--space-96) + var(--space-32));
+      grid-template-areas: "portrait content";
+      grid-template-columns: var(--portrait-width) minmax(0, var(--mb-measure));
+      gap: var(--space-32);
+      justify-content: center;
+    }
+
+    .about__intro h1 {
+      font-size: var(--type-size-600);
+    }
+  }
+</style>

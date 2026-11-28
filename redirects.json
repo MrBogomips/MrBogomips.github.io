@@ -1,4 +1,16 @@
 {
-  "2019/05/01/why-static-sites.html": "articles/static-sites/",
-  "articles/static-site/": "articles/static-sites/"
+  "2019/05/01/why-static-sites.html": "articles/",
+  "articles/static-site/": "articles/",
+  "articles/static-sites/": "articles/",
+  "articles/agent-handoff/": "articles/",
+  "articles/herdr-panes/": "articles/",
+  "articles/one-identity/": "articles/",
+  "it/articles/herdr-panes/": "it/articles/",
+  "it/articles/static-sites/": "it/articles/",
+  "features/": "articles/",
+  "it/features/": "it/articles/",
+  "style-guide/": "about/",
+  "it/style-guide/": "it/about/",
+  "name/": "about/",
+  "it/name/": "it/about/"
 }

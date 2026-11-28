@@ -1,20 +1,5 @@
 ---
-// English only: Astro's i18n fallback serves it at /it/about/ by rewrite, and the page then marks
-// itself as a fallback from the URL it was requested at.
-import Page from "@mrbogomips/theme/layouts/Page.astro";
-import { site, staticPage } from "../lib/site";
-
-const page = staticPage(Astro.originPathname ?? Astro.url.pathname, "en", {
-  kind: "profile",
-  title: "About the author of these notes",
-  description: "Who writes this blog and the documentation sites next to it, what they work on, and where to find their code and profiles.",
-  alternates: [{ lang: "en", path: "about/" }],
-});
+import AboutPage from "../components/AboutPage.astro";
 ---
 
-<Page page={page} title="About the author">
-  <p>
-    {site.identity.name} writes software for a living and small tools for the terminal in the spare
-    hours. This blog collects notes on both, and each tool has a documentation site of its own.
-  </p>
-</Page>
+<AboutPage lang="en" />

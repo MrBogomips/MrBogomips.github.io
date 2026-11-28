@@ -1,0 +1,95 @@
+---
+// Where to find the author: the public profiles and the feeds of the page's language, as ruled
+// rows with the service in the margin column and the address as the link. Shared by the home and
+// the About page.
+import { feedLinks } from "@mrbogomips/theme/catalog";
+import { PROFILES } from "../data/identity";
+import { site } from "../lib/site";
+
+interface Props {
+  lang: "en" | "it";
+  /** Accessible name of the list. */
+  label: string;
+  /** Marks each profile as `sameAs` of the enclosing Person microdata item. */
+  sameAs?: boolean;
+}
+
+const { lang, label, sameAs = false } = Astro.props;
+const feeds = feedLinks(site, lang);
+const contacts = [
+  ...PROFILES.map(({ name, url }) => ({ label: name, href: url, text: url.replace(/^https?:\/\//, ""), profile: true })),
+  ...(feeds
+    ? [
+        { label: "RSS", href: feeds.rss, text: feeds.rss.replace(/^\//, ""), profile: false },
+        { label: "Atom", href: feeds.atom, text: feeds.atom.replace(/^\//, ""), profile: false },
+      ]
+    : []),
+];
+---
+
+<dl class="contacts" aria-label={label}>
+  {contacts.map((contact) => (
+    <div class="contacts__row">
+      <dt translate="no">{contact.label}</dt>
+      <dd>
+        <a
+          href={contact.href}
+          rel={contact.profile ? "me" : "alternate"}
+          itemprop={sameAs && contact.profile ? "sameAs" : undefined}
+          translate="no">{contact.text}</a>
+      </dd>
+    </div>
+  ))}
+</dl>
+
+<style>
+  .contacts {
+    max-inline-size: var(--mb-measure);
+    margin: 0;
+    border-block-end: var(--stroke-hairline) solid var(--color-line);
+  }
+
+  /* On a phone the service sits above its address, so a long address keeps the full width. */
+  .contacts__row {
+    display: grid;
+    gap: 0 var(--space-16);
+    align-items: baseline;
+    padding-block: var(--space-12);
+    border-block-start: var(--stroke-hairline) solid var(--color-line);
+  }
+
+  .contacts dt {
+    color: var(--color-muted);
+    font-family: var(--font-family-mono);
+    font-size: var(--type-size-100);
+    font-weight: var(--font-weight-regular);
+  }
+
+  .contacts dd {
+    min-inline-size: 0;
+    margin: 0;
+  }
+
+  .contacts a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: var(--space-24);
+    color: var(--color-link);
+    overflow-wrap: anywhere;
+  }
+
+  .contacts a:hover {
+    color: var(--color-text);
+  }
+
+  .contacts a:focus-visible {
+    outline: calc(2 * var(--stroke-hairline)) solid var(--color-link);
+    outline-offset: calc(2 * var(--stroke-hairline));
+  }
+
+  @media (min-width: 600px) {
+    .contacts__row {
+      grid-template-columns: calc(var(--space-64) + var(--space-24)) minmax(0, 1fr);
+    }
+  }
+</style>

@@ -1,35 +1,32 @@
 ---
 import Project from "@mrbogomips/theme/layouts/Project.astro";
-import { theme } from "virtual:mrbogomips-theme/config";
-import { articleSummaries, staticPage } from "../lib/site";
+import { projectDescription, type Project as CatalogProject } from "@mrbogomips/theme/catalog";
+import { PROJECTS } from "../data/projects";
+import { articleSummariesWithTags, staticPage, urls } from "../lib/site";
 
 interface Props {
-  id: string;
+  project: CatalogProject;
   lang: "en" | "it";
 }
 
-const INTRO = {
-  en: (name: string) => `${name} is one of the tools these notes follow. The articles below describe how it is built and used.`,
-  it: (name: string) => `${name} è uno degli strumenti di cui parlano questi appunti. Gli articoli qui sotto raccontano come è fatto e come si usa.`,
-} as const;
-const TITLE = {
-  en: (name: string) => `${name}: the project and its notes`,
-  it: (name: string) => `${name}: il progetto e gli appunti`,
-} as const;
+const titleSuffix = { en: "Open source project", it: "Progetto open source" };
 
-const { id, lang } = Astro.props;
-const product = theme.products.find((p) => p.id === id)!;
+const { project, lang } = Astro.props;
+const path = `projects/${project.id}/`;
+const { text: description } = projectDescription(project, lang);
+const characters = [...description];
 const page = staticPage(Astro.url.pathname, lang, {
   kind: "page",
-  title: TITLE[lang](product.name),
-  description: product.description[lang]!,
+  title: `${project.name} – ${titleSuffix[lang]}`,
+  description: characters.length > 160
+    ? `${characters.slice(0, 159).join("").replace(/\s+\S*$/, "")}…`
+    : description,
+  software: project.registryId,
   alternates: [
-    { lang: "en", path: `projects/${id}/` },
-    { lang: "it", path: `it/projects/${id}/` },
+    { lang: "en", path: urls.localized("en", path) },
+    { lang: "it", path: urls.localized("it", path) },
   ],
 });
 ---
 
-<Project page={page} product={id} articles={await articleSummaries(lang)}>
-  <p>{INTRO[lang](product.name)}</p>
-</Project>
+<Project page={page} project={project} projects={PROJECTS} articles={await articleSummariesWithTags()} />

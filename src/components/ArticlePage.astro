@@ -1,19 +1,47 @@
 ---
-import ArticleLayout from "@mrbogomips/theme/layouts/Article.astro";
+import Picture from "@mrbogomips/components/Picture.astro";
 import { render } from "astro:content";
-import { articlePage, readingMinutes, type Article } from "../lib/site";
+import tokenCartelIllustration from "../content/articles/images/the-token-cartel.webp";
+import Article from "@mrbogomips/theme/layouts/Article.astro";
+import { articleProject } from "@mrbogomips/theme/catalog";
+import { PROJECTS } from "../data/projects";
+import { articlePage, langOf, readingMinutes, site, slugOf, type Article as BlogArticle } from "../lib/site";
 
 interface Props {
-  article: Article;
+  article: BlogArticle;
   lang: "en" | "it";
 }
+
+const tokenCartelAlt: Readonly<Record<string, string>> = {
+  en: "A lab halfway between a refinery and a server room: a man in a yellow protective suit and black gloves holds a blue crystal up to the light above a heap of blue crystals. Behind him three men look on, one from a balcony. Through the windows, a desert at sunset with data centres and trucks.",
+  it: "Un laboratorio a metà tra una raffineria e una sala server: un uomo in tuta protettiva gialla e guanti neri alza controluce un cristallo blu sopra altri cristalli blu. Alle sue spalle tre uomini osservano, uno da una balconata. Dalle vetrate, un deserto al tramonto con data center e camion.",
+};
 
 const { article, lang } = Astro.props;
 const page = await articlePage(article, lang);
 const { Content } = await render(article);
 const data = article.data;
+const project = articleProject(PROJECTS, { id: article.id, project: data.project }, lang, site);
+const illustrationAlt = slugOf(article) === "the-token-cartel" ? tokenCartelAlt[langOf(article)] : undefined;
 ---
 
-<ArticleLayout page={page} title={data.title} emphasis={data.emphasis} published={data.published} updated={data.updated} topic={data.topic} minutes={readingMinutes(article)} product={data.product}>
+<Article page={page} title={data.title} emphasis={data.emphasis} published={data.published} updated={data.updated} topic={data.topic} minutes={readingMinutes(article)} project={project} source={article.filePath}>
+  {illustrationAlt && (
+    <figure class="article-illustration">
+      <Picture src={tokenCartelIllustration} alt={illustrationAlt} fetchpriority="high" />
+    </figure>
+  )}
   <Content />
-</ArticleLayout>
+</Article>
+
+<style>
+  .article-illustration {
+    margin-inline: 0;
+  }
+
+  .article-illustration :global(img) {
+    display: block;
+    max-inline-size: 100%;
+    block-size: auto;
+  }
+</style>

@@ -1,0 +1,101 @@
+---
+// A section of the home page, opened like an act of the AI page: a rule in the text colour, a mono
+// eyebrow, the h2 and an optional deck. A "more" link closes it.
+interface Props {
+  /** Id of the h2, also the section's anchor. */
+  id: string;
+  eyebrow: string;
+  title: string;
+  deck?: string;
+  more?: { label: string; href: string };
+  class?: string;
+}
+
+const { id, eyebrow, title, deck, more, class: className } = Astro.props;
+---
+
+<section class:list={["home-section", className]} aria-labelledby={id}>
+  <header class="home-section__head">
+    <p class="home-section__eyebrow" aria-hidden="true">{eyebrow}</p>
+    <h2 id={id}>{title}</h2>
+    {deck && <p class="home-section__deck">{deck}</p>}
+  </header>
+  <slot />
+  {more && (
+    <p class="home-section__more">
+      <a href={more.href}>{more.label}<span aria-hidden="true">&nbsp;→</span></a>
+    </p>
+  )}
+</section>
+
+<style>
+  .home-section {
+    margin-block-start: var(--space-64);
+  }
+
+  .home-section__head {
+    margin-block-end: var(--space-24);
+    padding-block-start: var(--space-12);
+    border-block-start: var(--stroke-edge) solid var(--color-text);
+  }
+
+  .home-section__eyebrow {
+    margin: 0 0 var(--space-8);
+    color: var(--color-muted);
+    font-family: var(--font-family-mono);
+    font-size: var(--type-size-100);
+  }
+
+  .home-section__head h2 {
+    margin: 0;
+    font-size: var(--type-size-500);
+    line-height: var(--type-line-height-tight);
+  }
+
+  .home-section__deck {
+    max-inline-size: var(--mb-measure);
+    margin: var(--space-12) 0 0;
+    color: var(--color-body);
+  }
+
+  .home-section__more {
+    margin: var(--space-24) 0 0;
+    font-family: var(--font-family-mono);
+    font-size: var(--type-size-100);
+    font-weight: var(--font-weight-bold);
+  }
+
+  .home-section__more a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: var(--space-24);
+    color: var(--color-text);
+    text-decoration: underline;
+    text-decoration-color: var(--ink-1-fill);
+    text-decoration-thickness: calc(2 * var(--stroke-hairline));
+    text-underline-offset: var(--space-4);
+  }
+
+  .home-section__more a:hover {
+    text-decoration-thickness: var(--stroke-edge);
+  }
+
+  .home-section__more a:focus-visible {
+    outline: calc(2 * var(--stroke-hairline)) solid var(--color-link);
+    outline-offset: calc(2 * var(--stroke-hairline));
+  }
+
+  @media (min-width: 768px) {
+    .home-section {
+      margin-block-start: var(--space-96);
+    }
+
+    .home-section__head {
+      margin-block-end: var(--space-32);
+    }
+
+    .home-section__head h2 {
+      font-size: var(--type-size-600);
+    }
+  }
+</style>

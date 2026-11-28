@@ -1,0 +1,17 @@
+---
+import Articles from "@mrbogomips/theme/layouts/Articles.astro";
+import { tagCounts, tagHref } from "@mrbogomips/theme/catalog";
+import { PROJECTS } from "../data/projects";
+import { articleSummaries, articleSummariesWithTags, site } from "../lib/site";
+
+interface Props {
+  lang: "en" | "it";
+}
+
+const { lang } = Astro.props;
+const counts = tagCounts(await articleSummariesWithTags(), PROJECTS);
+const tags = [...counts.keys()].sort((a, b) => a.localeCompare(b, lang))
+  .map((tag) => ({ label: `#${tag}`, href: tagHref(site, lang, tag) }));
+---
+
+<Articles lang={lang} articles={await articleSummaries(lang)} tags={tags} />
