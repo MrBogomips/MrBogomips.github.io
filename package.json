@@ -8,9 +8,9 @@
     "dev": "astro dev"
   },
   "dependencies": {
-    "@mrbogomips/components": "0.6.0",
-    "@mrbogomips/seo": "0.6.0",
-    "@mrbogomips/theme": "0.7.0",
+    "@mrbogomips/components": "0.6.1",
+    "@mrbogomips/seo": "0.6.1",
+    "@mrbogomips/theme": "0.7.4",
     "@mrbogomips/tokens": "0.2.0",
     "astro": "^7.4.13"
   },
