@@ -67,12 +67,13 @@ export const PROJECTS = defineProjects([
   },
   {
     id: "skills",
+    registryId: "skills",
     number: 32,
     kind: "plugin",
     name: "skills",
     signature: "Task → Skill[]",
     tags: ["ai", "claude-code"],
-    link: repository("MrBogomips/skills"),
+    link: registryDocsLink("skills"),
     description: {
       en: "A grab bag of general-purpose skills for whichever agent you herd: Claude Code, Codex, Cursor, and friends. Examples: hand a task off to another session, get a TLDR of a long reply, bootstrap an AGENTS.md, or generate an image. Want just one? npx skills add MrBogomips/skills --skill <name>.",
       it: "Una raccolta di skill per attività comuni, qualunque agente tu usi: Claude Code, Codex, Cursor e altri. Per esempio: passare un task a un'altra sessione, riassumere una risposta lunga, impostare un AGENTS.md o generare un'immagine. Per installarne una sola: npx skills add MrBogomips/skills --skill <name>.",
@@ -82,12 +83,13 @@ export const PROJECTS = defineProjects([
   },
   {
     id: "eng-skills",
+    registryId: "eng-skills",
     number: 33,
     kind: "plugin",
     name: "eng-skills",
     signature: "Code → Docs<Reader>",
     tags: ["ai", "docs"],
-    link: repository("MrBogomips/eng-skills"),
+    link: registryDocsLink("eng-skills"),
     description: {
       en: "Technical writing for engineers: doc comments, API references, error messages, manuals, and release notes for whoever actually reads them, with no ticket IDs in published text. Ships with a writer agent and an independent reviewer.",
       it: "Scrittura tecnica per chi sviluppa: commenti di documentazione, reference API, messaggi di errore, manuali e note di rilascio pensati per chi li legge. Gli ID dei ticket restano fuori dal testo pubblicato. Include un agente che scrive e un revisore indipendente.",
