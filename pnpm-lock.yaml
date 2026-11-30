@@ -15,8 +15,8 @@ importers:
         specifier: 0.6.1
         version: 0.6.1(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1)))(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.65.1)
       '@mrbogomips/theme':
-        specifier: 0.7.8
-        version: 0.7.8(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1)))(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.65.1)
+        specifier: 0.8.0
+        version: 0.8.0(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1)))(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.65.1)
       '@mrbogomips/tokens':
         specifier: 0.2.0
         version: 0.2.0
@@ -524,8 +524,8 @@ packages:
       astro: ^7.4.13
       lighthouse: ^13.6.0
 
-  '@mrbogomips/theme@0.7.8':
-    resolution: {integrity: sha512-0ltFmp7c9kVYqOOovzUIRgzDVsumwHeo6AyxXcG6bdBOQywGDWK17NoPEIytPyjDMIh0l+Z6IRLUIbf7vHq8nw==, tarball: https://npm.pkg.github.com/download/@mrbogomips/theme/0.7.8/3a9d14660b64eda573c4e0ede04c4f63ce40debb}
+  '@mrbogomips/theme@0.8.0':
+    resolution: {integrity: sha512-u4Z2HWknq2qi6+KMP81/dW6NgUouRh2c6qhrjBZB00hgwPKNiZpwGBWHf/So6uHeQIQxBwoCR7/Y+s18L3TZ2w==, tarball: https://npm.pkg.github.com/download/@mrbogomips/theme/0.8.0/7e2015c889a0dc25a8860a5fa36afc70b8a87106}
     peerDependencies:
       '@astrojs/starlight': '>=0.43.2 <0.44.0'
       astro: ^7.4.13
@@ -3103,7 +3103,7 @@ snapshots:
       - playwright-core
       - supports-color
 
-  '@mrbogomips/theme@0.7.8(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1)))(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.65.1)':
+  '@mrbogomips/theme@0.8.0(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1)))(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.65.1)':
     dependencies:
       '@astrojs/starlight': 0.43.2(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))
       '@mrbogomips/components': 0.6.1(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))
