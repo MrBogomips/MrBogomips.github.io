@@ -9,8 +9,8 @@
   },
   "dependencies": {
     "@mrbogomips/components": "0.6.1",
-    "@mrbogomips/seo": "0.6.1",
-    "@mrbogomips/theme": "0.8.0",
+    "@mrbogomips/seo": "0.6.2",
+    "@mrbogomips/theme": "0.8.1",
     "@mrbogomips/tokens": "0.2.0",
     "astro": "^7.4.13"
   },
