@@ -1,4 +1,4 @@
-import { defineProjects, registryDocsLink, type Project } from "@mrbogomips/theme/catalog";
+import { defineProjects, registryLinks, type Project } from "@mrbogomips/theme/catalog";
 import { STAGES } from "./loop";
 import { TAGS } from "./tags";
 
@@ -12,7 +12,7 @@ export const PROJECTS = defineProjects([
     name: "agent-orchestration",
     signature: "Task → (Repo, Model, Effort)",
     tags: ["ai", "claude-code"],
-    link: registryDocsLink("agent-orchestration"),
+    ...registryLinks("agent-orchestration"),
     description: {
       en: "Once your work spans several repositories, one Claude Code session isn't enough. This project holds the session-hub and model-router plugins to coordinate scoped sessions across repos and match each task to the right model. Both work on their own or together.",
       it: "Quando lavorare con una sessione di Claude Code in un unico repository non ti basta, servono sessioni coordinate e il modello giusto per ogni compito. Qui raccolgo i plugin session-hub e model-router. Ognuno funziona da solo e insieme danno di più.",
@@ -27,7 +27,7 @@ export const PROJECTS = defineProjects([
     name: "herdr-tools",
     signature: "Agent[] → Queue<Tab>",
     tags: ["ai", "herdr"],
-    link: registryDocsLink("herdr-tools"),
+    ...registryLinks("herdr-tools"),
     description: {
       en: "Keeping a lot of Herdr spaces open across customers and projects makes it hard to spot where you are or which agent is waiting. I built these standalone tools to organize your sidebar and tabs and summon waiting agents from any macOS app; pick whichever ones fit your setup.",
       it: "Se in Herdr tieni aperti tanti spazi tra clienti, progetti e coding agent, perdi tempo solo a orientarti. Qui trovi plugin e strumenti indipendenti per ordinare sidebar e tab e raggiungere subito gli agenti che ti aspettano. Prendi solo quelli che ti servono.",
@@ -73,7 +73,7 @@ export const PROJECTS = defineProjects([
     name: "skills",
     signature: "Task → Skill[]",
     tags: ["ai", "claude-code"],
-    link: registryDocsLink("skills"),
+    ...registryLinks("skills"),
     description: {
       en: "These are the general-purpose skills I found useful in daily work and wanted to share. Because they follow the Agent Skills format, you can grab one or the whole bundle for Claude Code, Codex, Cursor, or any compatible coding agent.",
       it: "Ho raccolto qui le skill generiche che uso nel lavoro di ogni giorno. Seguono il formato Agent Skills, così funzionano con qualsiasi coding agent compatibile. Puoi scegliere solo quelle che ti servono oppure usarle tutte insieme come plugin in Claude Code.",
@@ -89,7 +89,7 @@ export const PROJECTS = defineProjects([
     name: "eng-skills",
     signature: "Code → Docs<Reader>",
     tags: ["ai", "docs"],
-    link: registryDocsLink("eng-skills"),
+    ...registryLinks("eng-skills"),
     description: {
       en: "Skills for everyday software engineering: design, architecture, reviews, the development lifecycle and DevOps. I'm still building it, one skill at a time, as the work demands.",
       it: "Skill per la pratica quotidiana del software engineering: progettazione, architetture, review, ciclo di sviluppo e DevOps. È ancora in costruzione. Aggiungo una skill alla volta, man mano che serve.",
@@ -149,7 +149,7 @@ export const PROJECTS = defineProjects([
     name: "session-hub",
     signature: "Hub → Child<Repo, Scope>[]",
     tags: ["ai", "claude-code", "agents"],
-    link: repository("MrBogomips/agent-orchestration/tree/main/session-hub"),
+    ...registryLinks("agent-orchestration", "session-hub"),
     description: {
       en: "Working across repos from one session skips each repo's rules, while parallel sessions step on each other. session-hub lets a master coordinate one child session per repository, each with a written scope. A hook blocks writes outside that repo, and anything else goes back to the master.",
       it: "Un agente carica solo le regole del repository in cui parte, e più sessioni parallele hanno bisogno di limiti chiari. Con session-hub una sessione master avvia una figlia per repository, con un hook che blocca le scritture fuori ambito. Le figlie parlano solo con la master.",
@@ -164,7 +164,7 @@ export const PROJECTS = defineProjects([
     name: "model-router",
     signature: "Task → (Model, Effort)",
     tags: ["ai", "claude-code", "agents"],
-    link: repository("MrBogomips/agent-orchestration/tree/main/model-router"),
+    ...registryLinks("agent-orchestration", "model-router"),
     description: {
       en: "Left alone, an agent runs simple lookups on an expensive model and hard reviews on a cheap one that comes back for rework. model-router assigns model and effort to every subagent and workflow from one grid. It tracks locally whether each choice worked and what it cost.",
       it: "Lasciato a sé stesso, un agente lancia ogni subagent sul proprio modello: sprechi sulle ricerche semplici e lavoro da rifare sulle revisioni complesse. model-router assegna modello ed effort da una griglia scritta, instrada gli avvii senza modello e misura in locale i risultati.",
@@ -180,7 +180,7 @@ export const PROJECTS = defineProjects([
     name: "pm-skills",
     signature: "Project → Register[]",
     tags: ["ai", "claude-code"],
-    link: registryDocsLink("pm-skills"),
+    ...registryLinks("pm-skills"),
     description: {
       en: "A pragmatic, general-purpose plugin distilled from PMI and Agile practice. It covers the day-to-day work of an IT project manager.",
       it: "Un plugin generico per le attività tipiche di un project manager, distillato dalle pratiche PMI e Agile. Copre in modo pragmatico il lavoro quotidiano di un PM IT.",
@@ -255,7 +255,7 @@ export const PROJECTS = defineProjects([
     name: "Monads",
     signature: "T → Maybe<T> | Result<T>",
     tags: ["dotnet", "functional"],
-    link: registryDocsLink("monads"),
+    ...registryLinks("monads"),
     description: {
       en: "Null checks and thrown exceptions make it easy to miss what can go wrong in C#. Bogoware.Monads gives you Maybe<T> for safer optional values and Result<T> for explicit error handling, so absence and failure stay visible in your types.",
       it: "In C#, i controlli su null e le eccezioni non rendono chiaro quando un valore può mancare o un'operazione può fallire. Ho scritto questa libreria per gestire valori opzionali ed errori in modo esplicito nei tipi, con Maybe e Result.",
@@ -270,7 +270,7 @@ export const PROJECTS = defineProjects([
     name: "Localization",
     signature: "(Fqdn, Locale) → Text",
     tags: ["dotnet"],
-    link: registryDocsLink("localization"),
+    ...registryLinks("localization"),
     description: {
       en: "String keys and positional placeholders drift apart the moment you refactor. Bogoware.Localization turns each .NET message into a class whose type name is the key and properties are the placeholders, so the compiler catches renames. One DI call wires it up with automatic culture fallback.",
       it: "Nella localizzazione classica insegui chiavi testuali, argomenti posizionali e file di risorse da tenere allineati a mano. Qui per .NET ogni messaggio è una classe: il nome del tipo è la chiave, le proprietà sono i segnaposto. Se rinomini qualcosa, ti avvisa il compilatore.",
