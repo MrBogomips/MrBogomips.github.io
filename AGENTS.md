@@ -50,6 +50,15 @@ The site's id in the governed-site registry is `blog` (`astro.config.mjs`).
   they are. Diagrams in the text are Mermaid, as that skill says.
 - Publishing an article is done when every item of `DoD.md` holds; nothing is pushed or merged before
   the author approves the local preview.
+- A LinkedIn post that launches an article is prepared in `../output/linkedin-<slug>/` (text, image
+  1200×627 cropped from the hero, alt text, first comment with the link) and put on LinkedIn as a draft,
+  published or scheduled with the project skill `linkedin-post`.
+
+## Project skills
+
+New project skills go in `.claude/skills/<name>/` and pass the `skill-maker:skill-new` gate first; the
+baseline of each goes in `drafts/skill-gate/<name>-baseline.md`, and dropped ideas in
+`drafts/skill-gate/dropped.md`.
 
 ## Working documents
 
