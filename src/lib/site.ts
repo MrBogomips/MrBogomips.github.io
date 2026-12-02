@@ -97,6 +97,7 @@ export async function articlePage(article: Article, lang: string): Promise<PageM
     contentLang: langOf(article),
     kind: "article",
     title: article.data.title,
+    seoTitle: article.data.seoTitle,
     description: article.data.description,
     fallback,
     alternates: fallback ? [] : await translationsOf(slugOf(article)),

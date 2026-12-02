@@ -3,8 +3,22 @@
 The personal site of MrBogomips, built with the MrBogomips web harness (Astro).
 The previous Jekyll site is kept at the tag `jekyll-final`.
 
-The pages and the content are prepared in the `prototype/blog` folder of the private web-platform
-repository and copied here when they are published. `redirects.json` keeps the addresses that moved.
+This repository is the source of the blog's pages and articles: the `prototype/blog` folder of the
+private web-platform repository only seeded it. `redirects.json` keeps the addresses that moved.
+
+## Publishing an article
+
+An article is one Markdown file per language in `src/content/articles/<lang>/<slug>.md` (English and
+Italian, same slug), with its hero image in `src/content/articles/images/`. The conventions are in
+`AGENTS.md`, the checklist every publication meets is `DoD.md`. Before the merge on `master`:
+
+```bash
+pnpm check:articles   # conventions the content schema cannot express
+pnpm build            # build and static checks
+pnpm preview          # local preview of the static build
+```
+
+Merging on `master` deploys the site to GitHub Pages.
 
 ## The site-kit plugin
 

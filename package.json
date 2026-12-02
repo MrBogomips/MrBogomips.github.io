@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "build": "astro build --force",
-    "dev": "astro dev"
+    "check:articles": "node scripts/check-articles.mjs",
+    "dev": "astro dev",
+    "preview": "astro preview"
   },
   "dependencies": {
     "@mrbogomips/components": "0.6.1",

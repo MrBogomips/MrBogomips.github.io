@@ -5,6 +5,8 @@ published: 2026-11-08
 tags: [ai, society, culture]
 topic: 'AI & Society'
 emphasis: "The Token Cartel"
+hero: ../images/the-token-cartel.webp
+heroAlt: "A lab halfway between a refinery and a server room: a man in a yellow protective suit and black gloves holds a blue crystal up to the light above a heap of blue crystals. Behind him three men look on, one from a balcony. Through the windows, a desert at sunset with data centres and trucks."
 ---
 For a while now I've been puzzling over a curious contradiction: while generative AI makes us extraordinarily productive, it also risks making us extraordinarily dependent.
 
