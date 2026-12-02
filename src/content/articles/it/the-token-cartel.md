@@ -5,8 +5,8 @@ published: 2026-11-08
 tags: [ai, society, culture]
 topic: 'AI & Society'
 emphasis: "The Token Cartel"
-hero: ../images/the-token-cartel.webp
-heroAlt: "Un laboratorio a metà tra una raffineria e una sala server: un uomo in tuta protettiva gialla e guanti neri alza controluce un cristallo blu sopra altri cristalli blu. Alle sue spalle tre uomini osservano, uno da una balconata. Dalle vetrate, un deserto al tramonto con data center e camion."
+hero: ../images/the-token-cartel.png
+heroAlt: "Un laboratorio a metà tra una raffineria e una sala server: un uomo in tuta protettiva gialla e guanti neri alza controluce un cristallo viola sopra altri cristalli viola. Alle sue spalle tre uomini osservano, uno da una balconata. Dalle vetrate, un deserto al tramonto con data center e camion."
 ---
 Mi interrogo da tempo su una curiosa contraddizione: se da un lato l'AI generativa ci rende straordinariamente produttivi, dall'altro rischia anche di renderci straordinariamente dipendenti.
 
