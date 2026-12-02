@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "astro build --force",
+    "build": "astro build --force && cp verification/*.html dist/",
     "check:articles": "node scripts/check-articles.mjs",
     "dev": "astro dev",
     "preview": "astro preview"
