@@ -44,7 +44,7 @@ The site's id in the governed-site registry is `blog` (`astro.config.mjs`).
   `src/data/projects.ts`.
 - Hero image: one picture per article in `src/content/articles/images/<slug>.<ext>`, shared by both
   languages, referenced as `hero: ../images/<slug>.<ext>`, with `heroAlt` written in each file's language.
-  Ratio 21:9, 1600 pixels wide, like `the-token-cartel.webp` (`finish.mjs … --ratio 21:9 --width 1600`).
+  Ratio 21:9, 1600 pixels wide, like `the-token-cartel.png` (`finish.mjs … --ratio 21:9 --width 1600`).
   It is drawn in the house style (comics, flat colour, the site's palette, dark ground) with the
   `site-kit:ds-images` skill; photographs and pictures in other styles are redrawn, not published as
   they are. Diagrams in the text are Mermaid, as that skill says.
