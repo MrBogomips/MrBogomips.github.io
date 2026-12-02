@@ -1,7 +1,7 @@
 ---
 title: 'The best skill? The one you don’t write'
 description: 'I wrote a skill to decide whether a skill is worth writing. The easier it is to build, the more it matters to choose what to build.'
-published: 2026-12-02
+published: 2026-11-29
 tags: [ai, claude-code, agents]
 topic: 'Agentic Engineering'
 emphasis: 'The one you don’t write'

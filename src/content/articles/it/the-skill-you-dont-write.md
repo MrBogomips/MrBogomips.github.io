@@ -1,7 +1,7 @@
 ---
 title: 'Lo skill migliore? Quello che non scrivi'
 description: 'Ho scritto uno skill per decidere se valga la pena scrivere uno skill. Più è facile costruire, più conta scegliere che cosa costruire.'
-published: 2026-12-02
+published: 2026-11-29
 tags: [ai, claude-code, agents]
 topic: 'Agentic Engineering'
 emphasis: 'Quello che non scrivi'
