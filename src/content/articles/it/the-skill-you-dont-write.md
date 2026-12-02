@@ -6,6 +6,8 @@ tags: [ai, claude-code, agents]
 topic: 'Agentic Engineering'
 emphasis: 'Quello che non scrivi'
 project: skill-maker
+hero: ../images/the-skill-you-dont-write.png
+heroAlt: "Un uomo con la barba, a un banco da lavoro, la testa appoggiata a una mano, sorride mentre sistema un piccolo cubo viola in una valigetta aperta di pezzi di ricambio. Sul banco, una tazza, una lente, un taccuino con uno schizzo e un calibro. Accanto a lui, un piccolo dispositivo spinge una lunga barra viola dentro una macchina enorme di ingranaggi, un volano, tubi e un manometro."
 ---
 Ho scritto uno skill per decidere se valga la pena scrivere uno skill.
 

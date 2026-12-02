@@ -6,6 +6,8 @@ tags: [ai, claude-code, agents]
 topic: 'Agentic Engineering'
 emphasis: 'The one you don’t write'
 project: skill-maker
+hero: ../images/the-skill-you-dont-write.png
+heroAlt: "A bearded man at a workbench, his head resting on one hand, smiles as he sets a small violet cube into an open case of spare parts. On the bench, a mug, a loupe, a notebook with a sketch and a caliper. Beside him, a small device sends a long violet bar into an oversized machine of gears, a flywheel, hoses and a pressure gauge."
 ---
 I wrote a skill to decide whether a skill is worth writing.
 
