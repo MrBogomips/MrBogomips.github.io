@@ -78,6 +78,9 @@ takes, prompts and other scratch go to the session scratchpad, never into the re
 
 - The author's text is final unless the author asks for a revision: do not rewrite it. An editorial
   review, when asked, goes through `skills:editorial-review`.
+- The reviewed copy and the editor's notes go to `drafts/`, never next to the article: the collection
+  loads every `*/*.md` under `src/content/articles/`, so a copy there is built as a page. Delete them
+  once the revision is applied to the article.
 - Translations keep the author's register, irony and structure (headings, quotes, lists, emphasis).
   Code names (`skill-new`) and product names stay as they are.
 - No AI attribution anywhere: articles, alt text, commits, pull requests.
