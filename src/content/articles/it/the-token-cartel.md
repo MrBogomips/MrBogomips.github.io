@@ -20,7 +20,7 @@ Ho i miei pusher di fiducia, e le mie sostanze preferite. Una per scrivere, una 
 
 Scherzi a parte: conosco il valore di questi strumenti e non tornerei volentieri indietro. Ma proprio l'entusiasmo con cui li uso mi ha fatto notare un fenomeno interessante.
 
-E se il vero prodotto non fosse l'intelligenza artificiale, ma la nostra crescente incapacità di rinunciarvi?
+<mark>E se il vero prodotto non fosse l'intelligenza artificiale, ma la nostra crescente incapacità di rinunciarvi?</mark>
 
 ## La prossima dose è a un prompt di distanza
 
@@ -42,19 +42,19 @@ Fin qui potrebbe sembrare soltanto la storia di un professionista con troppi abb
 
 La ricetta commerciale è quasi perfetta: ti faccio provare il potenziamento cognitivo, ti abitui alla nuova produttività e riorganizzi il lavoro (e quindi parte importante della tua vita) intorno allo strumento. A forza di delegare, rischi perfino di disimparare qualche passaggio. Il filosofo Ivan Illich parlava di eteronomia, cioè quando un sistema nato per aiutarci finisce per sottrarci autonomia e renderci dipendenti dal suo funzionamento.
 
-Un mercato ha la capacità di produrre dipendenza economica anche senza alcuna finalità maligna o complottistica: bastano incentivi allineati e clienti sempre meno disposti — o capaci — a rinunciare al servizio.
+<mark>Un mercato ha la capacità di produrre dipendenza economica anche senza alcuna finalità maligna o complottistica</mark>: bastano incentivi allineati e clienti sempre meno disposti — o capaci — a rinunciare al servizio.
 
-La domanda allora è diversa: non è più «Quanto vale questo modello?», ma «Quanto mi costa non averlo?». E qui la metafora della droga lascia spazio all'economia: un'azienda può dipendere dai token anche senza un solo dipendente «assuefatto». Bastano processi, scadenze e margini costruiti su prestazioni che arrivano dall'esterno. Più è costoso cambiare fornitore o tornare indietro, più il potere contrattuale si sposta verso chi controlla l'accesso.
+La domanda allora è diversa: <mark>non è più «Quanto vale questo modello?», ma «Quanto mi costa non averlo?»</mark>. E qui la metafora della droga lascia spazio all'economia: un'azienda può dipendere dai token anche senza un solo dipendente «assuefatto». Bastano processi, scadenze e margini costruiti su prestazioni che arrivano dall'esterno. Più è costoso cambiare fornitore o tornare indietro, più il potere contrattuale si sposta verso chi controlla l'accesso.
 
 ## Quando la dose diventa lo standard aziendale
 
 Facciamo un piccolo esperimento mentale: immaginiamo uno sviluppatore che, assistito dagli agenti, consegna in un giorno ciò che prima richiedeva una settimana. Fantastico. Il responsabile si abitua, i piani si accorciano, le scadenze si adeguano. In pochi mesi l'eccezione diventa la baseline.
 
-A quel punto lavorare senza AI non è più una semplice scelta di metodo: rischia di diventare uno svantaggio competitivo. Non perché lo sviluppatore abbia dimenticato come si programma, ma perché l'azienda ha incorporato negli obiettivi una produttività acquistata da terzi.
+A quel punto lavorare senza AI non è più una semplice scelta di metodo: rischia di diventare uno svantaggio competitivo. Non perché lo sviluppatore abbia dimenticato come si programma, ma perché <mark>l'azienda ha incorporato negli obiettivi una produttività acquistata da terzi</mark>.
 
 Jensen Huang, CEO di NVIDIA — uno che vende i «fornelli» su cui si cucina buona parte dell'AI — sembra già ragionare così. Al GTC del marzo 2026 ha immaginato per gli ingegneri un budget annuo di token pari a circa metà del loro stipendio, in aggiunta alla retribuzione. Nell'All-In Podcast ha rincarato la dose: sarebbe molto preoccupato se un ingegnere da 500.000 dollari l'anno consumasse meno di 250.000 dollari in token. È una sua visione, non uno standard aziendale universale. Ma il cambio di prospettiva è notevole: e se domani il problema fosse non consumare abbastanza AI?
 
-Ecco il salto di scala: la dipendenza non è più soltanto individuale, è strutturale. I token passano da accessorio del budget IT a componente ricorrente del costo del lavoro. Se cambiano prezzi, disponibilità o condizioni del servizio, cambiano margini, tempi di consegna e competitività. Non serve andare in astinenza: basta ricevere una nuova fattura.
+Ecco il salto di scala: <mark>la dipendenza non è più soltanto individuale, è strutturale</mark>. I token passano da accessorio del budget IT a componente ricorrente del costo del lavoro. Se cambiano prezzi, disponibilità o condizioni del servizio, cambiano margini, tempi di consegna e competitività. Non serve andare in astinenza: basta ricevere una nuova fattura.
 
 ## La rendita cognitiva: chi incassa il guadagno?
 
@@ -62,7 +62,7 @@ Ed eccoci alla domanda che mi interessa di più: se grazie agli LLM produciamo p
 
 La chiamo «rendita cognitiva»: una quota dei benefici dell'automazione che rischia di trasformarsi in un pagamento ricorrente a chi ci fornisce il potenziamento. Il meccanismo non è misterioso: pochi fornitori dominanti, costi di migrazione, dati e workflow legati alle loro piattaforme, domanda che non può ridursi senza fermare il lavoro. A quel punto un aumento dei prezzi può mangiarsi una parte dei risparmi promessi dall'AI.
 
-Non è un destino scritto. Concorrenza, modelli aperti, inferenza locale e architetture capaci di cambiare provider possono limitare il lock-in. Ma l'autonomia va progettata prima che diventi troppo cara da recuperare.
+Non è un destino scritto. Concorrenza, modelli aperti, inferenza locale e architetture capaci di cambiare provider possono limitare il lock-in. Ma <mark>l'autonomia va progettata prima che diventi troppo cara da recuperare</mark>.
 
 E il famoso tempo liberato dall'automazione? Potrebbe non trasformarsi in tempo libero. Potrebbe diventare semplicemente un'altra scadenza anticipata, un altro progetto parallelo, un'altra aspettativa di performance. Il lavoratore corre di più; il contatore dei token pure.
 
@@ -74,7 +74,7 @@ Vorrei però conservare due libertà: quella di ragionare anche senza assistenza
 
 Il problema non è pagare per diventare più intelligenti.
 
-È costruire un'economia nella quale non possiamo più permetterci di smettere.
+<mark>È costruire un'economia nella quale non possiamo più permetterci di smettere.</mark>
 
 E allora la domanda non sarà più quanto valgono i token. Ma quanto vale la nostra autonomia.
 

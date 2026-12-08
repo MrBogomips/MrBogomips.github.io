@@ -19,9 +19,9 @@ My initial idea was simple (and far from original): build something to help me c
 
 Not whether it can be built: with today’s agents, an idea can turn into a directory full of Markdown in minutes. Not whether it is elegant, or comes with documentation that would make an enterprise project blush.
 
-The more awkward question is: **what does it add to what the model can already do, or to what the harness already provides?**
+The more awkward question is: <mark>**what does it add to what the model can already do, or to what the harness already provides?**</mark>
 
-That question led to [skill-new](https://mrbogomips.github.io/skills/plugins/skill-maker/skill-new/). Before helping me write a skill, it tries to work out whether I should write one at all. And it allows for an outcome that, for a tool devoted to creation, may look a little self-defeating: *don’t bother*.
+That question led to [`skill-new`](https://mrbogomips.github.io/skills/plugins/skill-maker/skill-new/). Before helping me write a skill, it tries to work out whether I should write one at all. And it allows for an outcome that, for a tool devoted to creation, may look a little self-defeating: *don’t bother*.
 
 I spent time and tokens building a tool that might advise me not to spend time and tokens building a tool. Put like that, maybe I really am the one who should lose the terminal.
 
@@ -33,7 +33,7 @@ When we have a skill in mind, the temptation is to jump straight to the instruct
 
 But what would have happened if we had simply asked the model to do the job?
 
-Maybe it would have produced exactly what we needed. Maybe it would have got just one step wrong, or given correct answers in a different format every run. These are different problems, and they deserve different solutions.
+Maybe it would have produced exactly what we needed. Maybe it would have got just one step wrong, or given correct answers in a different format every run. <mark>These are different problems, and they deserve different solutions.</mark>
 
 That is why `skill-new` starts with a test: it sets out realistic requests and failure criteria, then watches the model *without* the skill. Only then comes the verdict:
 
@@ -57,7 +57,7 @@ Once we have established that a skill deserves to exist, one question remains: *
 
 `skill-new` doesn’t try to embed every technique needed to build a skill, a hook or an agent. Depending on the job, it points to specialised tools, Anthropic’s included: for example `skill-creator` for some kinds of skill and `plugin-dev` when components such as hooks or agents are needed. If a tool isn’t available, it has a fallback path and spells out what you give up.
 
-Its value lies in the judgement: working out **whether** to build, **what** to build and **which path to take**.
+<mark>Its value lies in the judgement: working out **whether** to build, **what** to build and **which path to take**.</mark>
 
 I could copy all the authoring instructions into my skill and write a couple of scripts that do things already available elsewhere. I would have the satisfaction of a complete system. Then Anthropic would update its tools, and I would have a complete system to update.
 
@@ -81,7 +81,7 @@ If, on the other hand, a behaviour has to be guided through several steps, with 
 
 Put like that, it sounds obvious. Then you discover a new harness mechanism and, before you’ve even finished reading the docs, you’re already looking for a project to use it in. Any resemblance to my recent activity is purely autobiographical.
 
-There is also a difference between imagining that the model *might* get something wrong and observing that **it got it wrong right there**. That is why `skill-new` asks you to set the failure criteria before the tests, and to re-run those tests after the build with the same criteria. A handful of runs doesn’t prove absolute reliability, but it is a sounder starting point than my conviction that a skill was needed because I had a nice idea for a skill.
+<mark>There is also a difference between imagining that the model *might* get something wrong and observing that **it got it wrong right there**.</mark> That is why `skill-new` asks you to set the failure criteria before the tests, and to re-run those tests after the build with the same criteria. A handful of runs doesn’t prove absolute reliability, but it is a sounder starting point than my conviction that a skill was needed because I had a nice idea for a skill.
 
 ## Your tool has an expiry date. You just don’t know it yet
 
@@ -91,7 +91,7 @@ A feature is missing, a step is awkward, a piece of information isn’t as visib
 
 We can be glad the problem has been solved, or defend our tool on principle, adding a compatibility layer, a configuration system and possibly a roadmap. Guess which option is more fun for a builder.
 
-This is not an invitation to stop building: a tool that was useful for six months may have been an excellent investment. But if we are filling a UX gap in a product that evolves quickly, we should expect to revise or abandon the solution within three to six months. It is not a prediction about the next release; it is a working assumption that can guide our choices.
+This is not an invitation to stop building: a tool that was useful for six months may have been an excellent investment. But if we are filling a UX gap in a product that evolves quickly, <mark>we should expect to revise or abandon the solution within three to six months</mark>. It is not a prediction about the next release; it is a working assumption that can guide our choices.
 
 How sophisticated does the tool need to be? How much does it cost to maintain, and to remove? Am I solving a specific problem, or replicating a generic feature that the product team may already have on its roadmap?
 
@@ -103,7 +103,7 @@ If my tool solved a problem for six months and then became superfluous, I still 
 
 ## The builder’s craft
 
-**The easier it is to build, the more it matters to choose what to build.**
+<mark>**The easier it is to build, the more it matters to choose what to build.**</mark>
 
 Frontier models keep growing more capable; harnesses add tools and integrations. It is up to us to work out which problem we are solving, which results we consider acceptable, and where there is still a gap worth filling.
 

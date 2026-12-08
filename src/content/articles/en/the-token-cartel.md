@@ -20,7 +20,7 @@ I've got my trusted pushers, and my drugs of choice. One for writing, one for de
 
 Joking aside: I know what these tools are worth, and I wouldn't willingly go back. But it's the very enthusiasm with which I use them that made me notice an interesting phenomenon.
 
-What if the real product isn't artificial intelligence, but our growing inability to give it up?
+<mark>What if the real product isn't artificial intelligence, but our growing inability to give it up?</mark>
 
 ## The next fix is one prompt away
 
@@ -42,19 +42,19 @@ So far this might look like nothing more than the story of a professional with t
 
 The commercial recipe is almost perfect: I give you a taste of the cognitive boost, you get used to the new productivity, and you reorganise your work (and so a big part of your life) around the tool. Delegate long enough and you may even unlearn a few steps. The philosopher Ivan Illich spoke of heteronomy, that is, when a system built to help us ends up taking away our autonomy and making us dependent on its functioning.
 
-A market can produce economic dependence even without any malicious or conspiratorial aim: all it takes is aligned incentives and customers less and less willing (or able) to give up the service.
+<mark>A market can produce economic dependence even without any malicious or conspiratorial aim</mark>: all it takes is aligned incentives and customers less and less willing (or able) to give up the service.
 
-The question, then, is a different one: it's no longer "What is this model worth?" but "What does it cost me not to have it?" And this is where the drug metaphor gives way to economics: a company can depend on tokens without a single "addicted" employee. All it takes is processes, deadlines and margins built on performance that comes from outside. The more it costs to switch vendors or turn back, the more bargaining power shifts to whoever controls access.
+The question, then, is a different one: <mark>it's no longer "What is this model worth?" but "What does it cost me not to have it?"</mark> And this is where the drug metaphor gives way to economics: a company can depend on tokens without a single "addicted" employee. All it takes is processes, deadlines and margins built on performance that comes from outside. The more it costs to switch vendors or turn back, the more bargaining power shifts to whoever controls access.
 
 ## When the dose becomes the company standard
 
 Let's run a small thought experiment: picture a developer who, with agents helping, delivers in a day what used to take a week. Fantastic. The manager gets used to it, plans get shorter, deadlines adjust. Within a few months the exception becomes the baseline.
 
-At that point, working without AI is no longer just a choice of method: it risks becoming a competitive disadvantage. Not because the developer has forgotten how to program, but because the company has built into its targets a productivity it buys from third parties.
+At that point, working without AI is no longer just a choice of method: it risks becoming a competitive disadvantage. Not because the developer has forgotten how to program, but because <mark>the company has built into its targets a productivity it buys from third parties</mark>.
 
 Jensen Huang, CEO of NVIDIA — a man who sells the "stoves" a good part of AI is cooked on — already seems to think this way. At GTC in March 2026 he imagined an annual token budget for engineers worth about half their salary, on top of their pay. On the All-In Podcast he upped the dose: he'd be deeply alarmed if a $500,000-a-year engineer consumed less than $250,000 worth of tokens. That's his vision, not a universal company standard. But the shift in perspective is remarkable: what if, tomorrow, the problem were not consuming enough AI?
 
-Here's the jump in scale: dependence is no longer just individual, it's structural. Tokens go from an add-on in the IT budget to a recurring component of labour costs. If prices, availability or terms of service change, margins, delivery times and competitiveness change with them. No need to go into withdrawal: a new invoice will do.
+Here's the jump in scale: <mark>dependence is no longer just individual, it's structural</mark>. Tokens go from an add-on in the IT budget to a recurring component of labour costs. If prices, availability or terms of service change, margins, delivery times and competitiveness change with them. No need to go into withdrawal: a new invoice will do.
 
 ## Cognitive rent: who pockets the gains?
 
@@ -62,7 +62,7 @@ Which brings us to the question I care about most: if LLMs help us produce more 
 
 I call it "cognitive rent": a share of the benefits of automation that risks turning into a recurring payment to whoever supplies the boost. The mechanism is no mystery: a few dominant vendors, migration costs, data and workflows tied to their platforms, demand that can't shrink without bringing work to a halt. At that point a price rise can eat up part of the savings AI promised.
 
-It isn't fate. Competition, open models, local inference and architectures able to switch providers can all limit lock-in. But autonomy has to be designed in before it becomes too expensive to recover.
+It isn't fate. Competition, open models, local inference and architectures able to switch providers can all limit lock-in. But <mark>autonomy has to be designed in before it becomes too expensive to recover</mark>.
 
 And the much-vaunted time freed up by automation? It might not turn into free time. It might simply become another deadline brought forward, another project running in parallel, another performance expectation. The worker runs harder; so does the token meter.
 
@@ -74,7 +74,7 @@ But I'd like to hold on to two freedoms: the freedom to reason even without assi
 
 The problem isn't paying to get smarter.
 
-It's building an economy in which we can no longer afford to quit.
+<mark>It's building an economy in which we can no longer afford to quit.</mark>
 
 And so the question will no longer be what tokens are worth. But what our autonomy is worth.
 
