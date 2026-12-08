@@ -19,9 +19,9 @@ La mia idea iniziale era semplice (e tutt’altro che originale): costruire uno 
 
 Non se sia possibile realizzarlo: con gli agenti di oggi, tra un’idea e una directory piena di Markdown possono passare pochi minuti. Non se sia elegante o corredato da una documentazione che farebbe arrossire un progetto enterprise.
 
-La domanda è più scomoda: **cosa aggiunge rispetto a quello che il modello sa già fare, o che l’harness mette già a disposizione?**
+La domanda è più scomoda: <mark>**cosa aggiunge rispetto a quello che il modello sa già fare, o che l’harness mette già a disposizione?**</mark>
 
-Da questa domanda è nato [skill-new](https://mrbogomips.github.io/skills/plugins/skill-maker/skill-new/). Prima di aiutarmi a scrivere uno skill, prova a capire se dovrei scriverlo. E contempla un esito che, per uno strumento dedicato alla creazione, può sembrare un po’ controproducente: *lascia perdere*.
+Da questa domanda è nato [`skill-new`](https://mrbogomips.github.io/skills/it/plugins/skill-maker/skill-new/). Prima di aiutarmi a scrivere uno skill, prova a capire se dovrei scriverlo. E contempla un esito che, per uno strumento dedicato alla creazione, può sembrare un po’ controproducente: *lascia perdere*.
 
 Ho investito tempo e token per costruire uno strumento che potrebbe consigliarmi di non investire tempo e token per costruire uno strumento. Messa così, forse la persona a cui andrebbe tolto il terminale sono davvero io.
 
@@ -33,7 +33,7 @@ Quando immaginiamo uno skill, la tentazione è partire subito dalle istruzioni: 
 
 Ma cosa sarebbe successo se avessimo semplicemente chiesto al modello di svolgere quel compito?
 
-Magari avrebbe prodotto proprio ciò che ci serviva. Magari avrebbe sbagliato solo un passaggio o dato risposte corrette cambiando formato a ogni esecuzione. Sono problemi diversi, che meritano soluzioni diverse.
+Magari avrebbe prodotto proprio ciò che ci serviva. Magari avrebbe sbagliato solo un passaggio o dato risposte corrette cambiando formato a ogni esecuzione. <mark>Sono problemi diversi, che meritano soluzioni diverse.</mark>
 
 Per questo `skill-new` parte da una prova: definisce richieste realistiche e criteri di fallimento, poi osserva il modello *senza* lo skill. Solo dopo arriva il verdetto:
 
@@ -57,7 +57,7 @@ Una volta stabilito che uno skill merita di esistere, rimane una domanda: **dobb
 
 `skill-new` non pretende di incorporare ogni tecnica necessaria a realizzare uno skill, un hook o un agente. In base al lavoro, rimanda a strumenti specializzati, inclusi quelli di Anthropic: per esempio `skill-creator` per alcuni tipi di skill e `plugin-dev` quando servono componenti come hook o agenti. Se uno strumento non è disponibile, prevede un percorso alternativo e rende esplicito a cosa si rinuncia.
 
-Il suo valore sta nel criterio: capire **se** costruire, **che cosa** costruire e **quale percorso seguire**.
+<mark>Il suo valore sta nel criterio: capire **se** costruire, **che cosa** costruire e **quale percorso seguire**.</mark>
 
 Potrei copiare tutte le istruzioni di authoring nel mio skill e costruire un paio di script che facciano cose già disponibili altrove. Avrei la soddisfazione di un sistema completo. Poi Anthropic aggiornerebbe i suoi strumenti e io avrei un sistema completo da aggiornare.
 
@@ -81,7 +81,7 @@ Se invece un comportamento va guidato attraverso più passaggi, con criteri e ve
 
 Detta così sembra una banalità. Poi scopri un nuovo meccanismo dell’harness e, prima ancora di finire la documentazione, stai già cercando un progetto in cui usarlo. Ogni riferimento alla mia attività recente è puramente autobiografico.
 
-C’è anche differenza tra immaginare che il modello *possa* sbagliare e osservare che **ha sbagliato proprio lì**. Per questo `skill-new` chiede di stabilire i criteri di fallimento prima delle prove e di ripeterle dopo la costruzione, con gli stessi criteri. Poche esecuzioni non dimostrano l’affidabilità assoluta, ma offrono un punto di partenza più solido della mia convinzione che serva uno skill perché avevo una bella idea per uno skill.
+<mark>C’è anche differenza tra immaginare che il modello *possa* sbagliare e osservare che **ha sbagliato proprio lì**.</mark> Per questo `skill-new` chiede di stabilire i criteri di fallimento prima delle prove e di ripeterle dopo la costruzione, con gli stessi criteri. Poche esecuzioni non dimostrano l’affidabilità assoluta, ma offrono un punto di partenza più solido della mia convinzione che serva uno skill perché avevo una bella idea per uno skill.
 
 ## Il tuo tool ha una data di scadenza. Solo che non la conosci ancora
 
@@ -91,7 +91,7 @@ Manca una funzionalità, un passaggio è scomodo, un’informazione non è visib
 
 Possiamo essere contenti perché il problema è stato risolto, oppure difendere per principio il nostro tool, aggiungendo un layer di compatibilità, un sistema di configurazione e magari una roadmap. Indovina quale opzione è più divertente per un builder.
 
-Non è un invito a smettere di costruire: un tool utile per sei mesi può essere stato un ottimo investimento. Ma se compensiamo un limite di UX di un prodotto che evolve rapidamente, conviene mettere in conto di dover rivedere o abbandonare la soluzione anche nel giro di tre-sei mesi. Non è una previsione sulla prossima release; è un’ipotesi di lavoro che può guidare le nostre scelte.
+Non è un invito a smettere di costruire: un tool utile per sei mesi può essere stato un ottimo investimento. Ma se compensiamo un limite di UX di un prodotto che evolve rapidamente, <mark>conviene mettere in conto di dover rivedere o abbandonare la soluzione anche nel giro di tre-sei mesi</mark>. Non è una previsione sulla prossima release; è un’ipotesi di lavoro che può guidare le nostre scelte.
 
 Quanto deve essere sofisticato il tool? Quanto costa mantenerlo e rimuoverlo? Sto risolvendo un problema specifico o sto replicando una funzionalità generica che il team del prodotto potrebbe già avere in roadmap?
 
@@ -103,7 +103,7 @@ Se il mio tool ha risolto un problema per sei mesi e poi è diventato superfluo,
 
 ## Il mestiere del builder
 
-**Più è facile costruire, più diventa importante scegliere che cosa costruire.**
+<mark>**Più è facile costruire, più diventa importante scegliere che cosa costruire.**</mark>
 
 I modelli di frontiera offrono capacità sempre maggiori; gli harness aggiungono strumenti e integrazioni. A noi spetta capire quale problema stiamo risolvendo, quali risultati consideriamo accettabili e dove esista ancora un divario che meriti il nostro intervento.
 
