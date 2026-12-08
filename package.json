@@ -11,8 +11,8 @@
   },
   "dependencies": {
     "@mrbogomips/components": "0.7.0",
-    "@mrbogomips/seo": "0.9.3",
-    "@mrbogomips/theme": "0.10.2",
+    "@mrbogomips/seo": "0.9.4",
+    "@mrbogomips/theme": "0.10.3",
     "@mrbogomips/tokens": "0.2.0",
     "astro": "^7.4.13"
   },
