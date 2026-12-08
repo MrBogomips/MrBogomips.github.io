@@ -9,6 +9,7 @@
   - [ ] the English and Italian files are both present and say the same thing
   - [ ] the author's text is unchanged, unless the author asked for a revision
   - [ ] the author's products, projects, plugins and skills named in the text are linked (`AGENTS.md`)
+  - [ ] the key and critical sentences are highlighted, the same in both languages (`AGENTS.md`)
   - [ ] `published` is the publication date, and `updated` is set when a published article changed in substance
   - [ ] `description` reads well as a search result and a social preview in its language
   - [ ] the hero is in the house style, drawn with `site-kit:ds-images`, on the dark ground

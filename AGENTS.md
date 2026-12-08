@@ -49,10 +49,14 @@ The site's id in the governed-site registry is `blog` (`astro.config.mjs`).
   `site-kit:ds-images` skill; photographs and pictures in other styles are redrawn, not published as
   they are. Diagrams in the text are Mermaid, as that skill says.
 - The author's own products, projects, plugins and skills named in an article are linked, in each
-  language: a project of `src/data/projects.ts` to its page (`/projects/<id>/`, `/it/projects/<id>/`),
-  a single skill to its documentation page on the skills site
-  (`https://mrbogomips.github.io/skills/[it/]plugins/<plugin>/<skill>/`), checked to answer 200; what
-  has no page yet stays unlinked and is listed for the author.
+  language, at their first mention and in one format: the code name as a linked code span
+  (`` [`skill-maker`](…) ``), even when the text abbreviates it (`ops-` becomes `ops-skills`). The link
+  points straight to the thing: its documentation page on the skills site
+  (`https://mrbogomips.github.io/skills/[it/]plugins/<plugin>/[<skill>/]`) when it has one, otherwise
+  its GitHub repository (`https://github.com/MrBogomips/<repo>`, the names in the `claude-plugins`
+  marketplace); each checked to answer 200. What has neither stays unlinked and is listed for the author.
+- The sentences that carry the thesis or a critical warning are highlighted with `<mark>…</mark>`, the
+  same ones in both languages, about one per section.
 - Publishing an article is done when every item of `DoD.md` holds; nothing is pushed or merged before
   the author approves the local preview.
 - A LinkedIn post that launches an article is prepared in `../output/linkedin-<slug>/` (text, image
