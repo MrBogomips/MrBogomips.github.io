@@ -13,15 +13,27 @@ Bruciare tempo e token per ottenere codice di qualità medio-bassa è il problem
 
 La reazione ingenua è cambiare modello. Esce una nuova release, si aggiorna l'endpoint, si spera che il salto generazionale risolva i fallimenti della settimana prima. Su una demo funziona; su una codebase reale tornano subito gli stessi sintomi: derive architetturali, contesto saturo, loop che consumano budget senza convergere.
 
+:::sidenote
+**Harness**: orchestrazione, contesto e verifica attorno al modello. È lì che si gioca la resa.
+:::
+
 <mark>Oggi il collo di bottiglia raramente è il modello.</mark> È l'infrastruttura di orchestrazione, contesto e verifica che gli costruiamo attorno: l'**harness**.
 
 ## I termini della questione
+
+:::sidenote
+Il risultato nasce da almeno tre componenti: **LM**, **umano**, **harness**.
+:::
 
 Quando si parla di sviluppo agentico si tende in alcuni casi a dare troppo peso al modello, dimenticando che il risultato di una sessione nasce dall'interazione di almeno tre componenti:
 
 * **L'LM** *(Opus, Fable, Astra, Neon…)*: fissa il tetto teorico di ragionamento e sintesi. Da solo non ha stato persistente, non conosce il dominio e non verifica nulla fuori dalla finestra di contesto.
 * **L'umano** *(io, tu, egli…)*: definisce intento, vincoli e criteri di accettazione. <mark>Un requisito ambiguo affidato a un modello di frontiera produce solo codice sbagliato più in fretta.</mark>
 * **L'harness**: tutto ciò che sta tra l'umano e il modello e trasforma un completamento statistico in un flusso ingegneristico.
+
+:::sidenote
+Due livelli di harness engineering: il **runtime** agentico (esterno) e l'**architettura di progetto** (interno).
+:::
 
 L'harness però non è un semplice wrapper, ma oggetto di **harness engineering** su due livelli distinti: uno esterno e uno interno al progetto.
 
@@ -42,12 +54,20 @@ Vista così, la proporzione dovrebbe essere chiara: l'LM è il componente più v
 
 Chi lavora tutti i giorni con gli agenti su codebase reali arriva presto a una conclusione intuitiva: nella maggior parte dei fallimenti il modello non ha "sbagliato a ragionare", ma è stato messo nelle condizioni di farlo. Contesto sporco, vincoli impliciti, tool mal esposti, nessuna verifica a valle.
 
+:::sidenote
+Fonti: [The Mismanaged Geniuses Hypothesis](https://alexzhang13.github.io/blog/2026/mgh/) · [Meta-Harness](https://arxiv.org/pdf/2603.28052). A parità di modello, fino a **6×** cambiando solo l'harness.
+:::
+
 Oggi questa intuizione non è più solo aneddotica da trincea: la ricerca sta iniziando a formalizzarla e a misurarla.
 
 * **[The Mismanaged Geniuses Hypothesis](https://alexzhang13.github.io/blog/2026/mgh/) (Zhang, Li, Khattab):** i modelli di frontiera sono già capaci di molto più di ciò che otteniamo oggi. Il limite è che li ingabbiamo in scaffold fragili e decomposizioni rigide: quando un agente fallisce, spesso stiamo misurando l'inadeguatezza dello scaffold, non del modello.
 * **[Meta-Harness](https://arxiv.org/pdf/2603.28052) (Lee et al.):** tratta l'harness per ciò che è, cioè codice stateful che governa contesto, tool e loop di esecuzione. A parità di modello, <mark>cambiare solo l'harness sposta le prestazioni fino a **6×** sullo stesso benchmark</mark>. Il punto chiave è il metodo: l'ottimizzazione funziona ispezionando le **tracce di esecuzione grezze** (non punteggi scalari o riassunti compressi) per risalire alla scelta di harness che ha causato il fallimento.
 
 A rileggere questi due lavori con gli occhi di chi costruisce software ogni giorno, la convergenza è netta. La metafora dei *mismanaged geniuses* fotografa una dinamica che in ingegneria conosciamo benissimo: se inserisci uno sviluppatore senior in un progetto senza convenzioni chiare, con contesto frammentato e una pipeline di build rotta, l'output sarà mediocre, e nessuno darebbe la colpa al senior. Eppure con gli LM facciamo esattamente questo, aspettandoci che compensino da soli un ambiente non ingegnerizzato.
+
+:::sidenote
+Quando l'agente deraglia: leggi la **traccia grezza**, non aggiungere regole a tentoni.
+:::
 
 L'altro punto che coincide con la mia pratica quotidiana è l'insistenza di *Meta-Harness* sulle tracce grezze. Quando un agente deraglia, la reazione più comune è aggiungere l'ennesima regola nel prompt o nei file di istruzioni, procedendo a tentoni. Ispezionare invece la traccia reale (capire *quale* informazione mancava nel contesto, *quale* tool ha introdotto rumore, *in che punto* il loop ha perso aderenza) cambia del tutto mestiere: <mark>smetti di fare alchimia e inizi a fare debugging di un sistema</mark>.
 
@@ -57,12 +77,20 @@ L'intuizione sul campo regge dunque alla prova dei fatti: oggi la differenza la 
 
 Da tempo sto portando questi principi nella pratica quotidiana, sviluppando plugin e strumenti con un obiettivo preciso: trattare l'harness come un sistema ingegneristico modulare, non come una collezione di prompt accumulati per stratificazione.
 
+:::sidenote
+Quick link: [`claude-plugins`](https://github.com/MrBogomips/claude-plugins) · [`filierai`](https://mrbogomips.github.io/filierai/it/) · [`eng-skills`](https://mrbogomips.github.io/eng-skills/it/) · [`ops-skills`](https://github.com/MrBogomips/ops-skills) · [`ui-skills`](https://github.com/MrBogomips/ui-skills) · [`sec-skills`](https://github.com/MrBogomips/sec-skills)
+:::
+
 Questo lavoro oggi si articola su due livelli:
 
-* **[`claude-plugins`](https://github.com/MrBogomips/claude-plugins):** il mio marketplace di skill e plugin per Claude Code. Raccoglie plugin di dominio tecnico ([`eng-skills`](https://github.com/MrBogomips/eng-skills), [`ops-skills`](https://github.com/MrBogomips/ops-skills), [`ui-skills`](https://github.com/MrBogomips/ui-skills), [`sec-skills`](https://github.com/MrBogomips/sec-skills), …) progettati tutti attorno a un principio semplice: **non cercare di rifare ciò che il modello sa già fare bene**. L'harness non deve sostituirsi al ragionamento dell'LM, ma colmare i vuoti di contesto, imporre vincoli di dominio e automatizzare ciò che è deterministico.
-* **[`filierai`](https://github.com/MrBogomips/filierai) (WIP):** una *harness-factory* ancora in sviluppo, nata distillando l'esperienza di diversi casi concreti. Si appoggia in modo modulare ai plugin di dominio e sposta l'attenzione sul livello superiore: orchestrazione, steering ed evoluzione quantificata della factory agentica. L'obiettivo è automatizzare tanto l'impianto iniziale dell'harness quanto il suo ciclo di ottimizzazione.
+* **[`claude-plugins`](https://github.com/MrBogomips/claude-plugins):** il mio marketplace di skill e plugin per Claude Code. Raccoglie plugin di dominio tecnico ([`eng-skills`](https://mrbogomips.github.io/eng-skills/it/), [`ops-skills`](https://github.com/MrBogomips/ops-skills), [`ui-skills`](https://github.com/MrBogomips/ui-skills), [`sec-skills`](https://github.com/MrBogomips/sec-skills), …) progettati tutti attorno a un principio semplice: **non cercare di rifare ciò che il modello sa già fare bene**. L'harness non deve sostituirsi al ragionamento dell'LM, ma colmare i vuoti di contesto, imporre vincoli di dominio e automatizzare ciò che è deterministico.
+* **[`filierai`](https://mrbogomips.github.io/filierai/it/) (WIP):** una *harness-factory* ancora in sviluppo, nata distillando l'esperienza di diversi casi concreti. Si appoggia in modo modulare ai plugin di dominio e sposta l'attenzione sul livello superiore: orchestrazione, steering ed evoluzione quantificata della factory agentica. L'obiettivo è automatizzare tanto l'impianto iniziale dell'harness quanto il suo ciclo di ottimizzazione.
 
 ### Le leve che hanno davvero spostato l'ago della bilancia
+
+:::sidenote
+Tre leve: intento chiaro ([`maieutic`](https://mrbogomips.github.io/skills/it/plugins/skills/maieutic/)), skill aggiornate ([`skill-maker`](https://mrbogomips.github.io/skills/it/plugins/skill-maker/)), **eval-first**.
+:::
 
 Nel tempo, tre meccanismi si sono dimostrati molto più incisivi di qualsiasi intervento estetico sui prompt:
 
@@ -78,6 +106,10 @@ Su un progetto attualmente in corso, l'adozione di una pipeline rigorosa, con tr
 
 ## Un framework pratico per iniziare
 
+:::sidenote
+Cinque pratiche: tracce · less is more · verifica deterministica · eval-first e potatura · ingegneria classica.
+:::
+
 Non serve costruire una *harness-factory* fin dal primo giorno. Per alzare subito la resa di un sistema agentico bastano cinque pratiche operative:
 
 1. **Osserva le tracce prima di toccare il setup.** Quando una sessione fallisce o brucia token senza convergere, evita di cambiare modello o aggiungere l'ennesima regola al prompt. Analizza la traccia di esecuzione grezza e cerca cosa mancava nel contesto, quale tool ha introdotto rumore o dove il loop ha perso aderenza. Non deve farlo per forza l'umano: un modello può essere anche più bravo a farlo. L'importante è progettare l'harness secondo principi di visibilità, perché le tracce esistano e siano leggibili.
@@ -87,6 +119,10 @@ Non serve costruire una *harness-factory* fin dal primo giorno. Per alzare subit
 5. **Non dimenticare l'ingegneria classica.** L'harness non vive nel vuoto: gira sopra la tua infrastruttura di sviluppo. Monitora pipeline di test, CI/CD e procedure di integrazione; rimuovi i colli di bottiglia, taglia i test inutili e imposta gerarchie di testing sensate per non sprecare risorse CI a ogni iterazione dell'agente. Gran parte dell'efficienza arriva ancora dalla buona vecchia ingegneria *human-driven*.
 
 ## I rischi da tenere sotto controllo
+
+:::sidenote
+Ogni nuova release del modello può destabilizzare l'harness: eval di riferimento, confronto delle tracce, rollback.
+:::
 
 Un harness ben ingegnerizzato non è immune da sorprese. <mark>Il rischio più insidioso è la degenerazione del modello di riferimento</mark>: la nuova release di un modello di frontiera può destabilizzare l'harness. Istruzioni calibrate sul comportamento della versione precedente vengono interpretate in modo diverso, skill che funzionavano smettono di attivarsi, loop che convergevano iniziano a divergere.
 

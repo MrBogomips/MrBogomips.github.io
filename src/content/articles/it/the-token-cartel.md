@@ -28,6 +28,10 @@ Chiunque utilizzi in modo estensivo un modello generativo conosce quella scarica
 
 Ogni prompt, poi, porta in sé il brivido di una piccola scommessa. A volte produce una banalità ma ben scritta, altre una risposta da una prospettiva non valutata adeguatamente. Lo stesso brivido delle slot machine: quello della ricompensa imprevedibile.
 
+:::sidenote
+**Ricompensa imprevedibile**: ogni prompt è una piccola scommessa, come una slot machine.
+:::
+
 Il paragone con le sostanze è ovviamente una provocazione, ma gratificazione immediata, abitudine e ricerca della dose successiva sono dinamiche comuni e riconoscibili per certi versi.
 
 L'AI, l'Abused Intelligence, è una droga cognitiva!
@@ -39,6 +43,10 @@ Spesso mi capita — quando rimango a secco e il timer del reset della quota tok
 ## Il pusher ha un business model
 
 Fin qui potrebbe sembrare soltanto la storia di un professionista con troppi abbonamenti e troppo poco autocontrollo. Il problema comincia quando allarghiamo l'inquadratura.
+
+:::sidenote
+**Eteronomia** (Ivan Illich): un sistema nato per aiutarci finisce per toglierci autonomia.
+:::
 
 La ricetta commerciale è quasi perfetta: ti faccio provare il potenziamento cognitivo, ti abitui alla nuova produttività e riorganizzi il lavoro (e quindi parte importante della tua vita) intorno allo strumento. A forza di delegare, rischi perfino di disimparare qualche passaggio. Il filosofo Ivan Illich parlava di eteronomia, cioè quando un sistema nato per aiutarci finisce per sottrarci autonomia e renderci dipendenti dal suo funzionamento.
 
@@ -52,7 +60,15 @@ Facciamo un piccolo esperimento mentale: immaginiamo uno sviluppatore che, assis
 
 A quel punto lavorare senza AI non è più una semplice scelta di metodo: rischia di diventare uno svantaggio competitivo. Non perché lo sviluppatore abbia dimenticato come si programma, ma perché <mark>l'azienda ha incorporato negli obiettivi una produttività acquistata da terzi</mark>.
 
+:::sidenote
+Jensen Huang, GTC 2026: un budget di token pari a circa **metà dello stipendio** di un ingegnere.
+:::
+
 Jensen Huang, CEO di NVIDIA — uno che vende i «fornelli» su cui si cucina buona parte dell'AI — sembra già ragionare così. Al GTC del marzo 2026 ha immaginato per gli ingegneri un budget annuo di token pari a circa metà del loro stipendio, in aggiunta alla retribuzione. Nell'All-In Podcast ha rincarato la dose: sarebbe molto preoccupato se un ingegnere da 500.000 dollari l'anno consumasse meno di 250.000 dollari in token. È una sua visione, non uno standard aziendale universale. Ma il cambio di prospettiva è notevole: e se domani il problema fosse non consumare abbastanza AI?
+
+:::sidenote
+Dalla dipendenza individuale a quella **strutturale**: i token entrano nel costo del lavoro.
+:::
 
 Ecco il salto di scala: <mark>la dipendenza non è più soltanto individuale, è strutturale</mark>. I token passano da accessorio del budget IT a componente ricorrente del costo del lavoro. Se cambiano prezzi, disponibilità o condizioni del servizio, cambiano margini, tempi di consegna e competitività. Non serve andare in astinenza: basta ricevere una nuova fattura.
 
@@ -60,7 +76,15 @@ Ecco il salto di scala: <mark>la dipendenza non è più soltanto individuale, è
 
 Ed eccoci alla domanda che mi interessa di più: se grazie agli LLM produciamo più valore, chi incassa il guadagno? I professionisti, le imprese, i clienti? O una quota crescente finirà in abbonamenti, API e capacità di calcolo, nelle casse di chi possiede l'infrastruttura?
 
+:::sidenote
+**Rendita cognitiva**: la quota dei benefici dell'automazione pagata, ogni mese, a chi fornisce il potenziamento.
+:::
+
 La chiamo «rendita cognitiva»: una quota dei benefici dell'automazione che rischia di trasformarsi in un pagamento ricorrente a chi ci fornisce il potenziamento. Il meccanismo non è misterioso: pochi fornitori dominanti, costi di migrazione, dati e workflow legati alle loro piattaforme, domanda che non può ridursi senza fermare il lavoro. A quel punto un aumento dei prezzi può mangiarsi una parte dei risparmi promessi dall'AI.
+
+:::sidenote
+Contro il lock-in: concorrenza, modelli aperti, inferenza locale, provider intercambiabili.
+:::
 
 Non è un destino scritto. Concorrenza, modelli aperti, inferenza locale e architetture capaci di cambiare provider possono limitare il lock-in. Ma <mark>l'autonomia va progettata prima che diventi troppo cara da recuperare</mark>.
 

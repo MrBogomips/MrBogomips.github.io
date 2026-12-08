@@ -21,6 +21,10 @@ Non se sia possibile realizzarlo: con gli agenti di oggi, tra un’idea e una di
 
 La domanda è più scomoda: <mark>**cosa aggiunge rispetto a quello che il modello sa già fare, o che l’harness mette già a disposizione?**</mark>
 
+:::sidenote
+Quick link: [`skill-new`](https://mrbogomips.github.io/skills/it/plugins/skill-maker/skill-new/), lo skill che decide se uno skill va scritto.
+:::
+
 Da questa domanda è nato [`skill-new`](https://mrbogomips.github.io/skills/it/plugins/skill-maker/skill-new/). Prima di aiutarmi a scrivere uno skill, prova a capire se dovrei scriverlo. E contempla un esito che, per uno strumento dedicato alla creazione, può sembrare un po’ controproducente: *lascia perdere*.
 
 Ho investito tempo e token per costruire uno strumento che potrebbe consigliarmi di non investire tempo e token per costruire uno strumento. Messa così, forse la persona a cui andrebbe tolto il terminale sono davvero io.
@@ -35,6 +39,10 @@ Ma cosa sarebbe successo se avessimo semplicemente chiesto al modello di svolger
 
 Magari avrebbe prodotto proprio ciò che ci serviva. Magari avrebbe sbagliato solo un passaggio o dato risposte corrette cambiando formato a ogni esecuzione. <mark>Sono problemi diversi, che meritano soluzioni diverse.</mark>
 
+:::sidenote
+Prima la prova: criteri di fallimento, poi il modello *senza* lo skill. Solo dopo il verdetto.
+:::
+
 Per questo `skill-new` parte da una prova: definisce richieste realistiche e criteri di fallimento, poi osserva il modello *senza* lo skill. Solo dopo arriva il verdetto:
 
 - **Go:** c’è un problema ricorrente e vale la pena affrontarlo con uno skill.
@@ -44,6 +52,10 @@ Per questo `skill-new` parte da una prova: definisce richieste realistiche e cri
 Quest’ultimo è il mio preferito. Soprattutto perché è quello che richiede meno file da mantenere.
 
 > Prima di insegnare qualcosa al modello, verifica che non sappia già farlo.
+
+:::sidenote
+La conoscenza generale in uno skill costa contesto e manutenzione. Al modello manca **il tuo contesto**.
+:::
 
 Uno skill che ripete conoscenze generali può occupare contesto e richiedere manutenzione senza aggiungere valore. Peggio: istruzioni nate per compensare i limiti di un modello potrebbero continuare a vincolare una versione successiva che non ne ha più bisogno.
 
@@ -61,6 +73,10 @@ Una volta stabilito che uno skill merita di esistere, rimane una domanda: **dobb
 
 Potrei copiare tutte le istruzioni di authoring nel mio skill e costruire un paio di script che facciano cose già disponibili altrove. Avrei la soddisfazione di un sistema completo. Poi Anthropic aggiornerebbe i suoi strumenti e io avrei un sistema completo da aggiornare.
 
+:::sidenote
+**Thin layer**: lo skill orienta capacità che esistono già, non le ricostruisce.
+:::
+
 Mi piace pensare allo skill come a un **thin layer**: uno strato sottile che orienta capacità già disponibili verso un obiettivo preciso. Nel caso di `skill-new`, quello strato contiene il mio criterio per verificare il bisogno, scegliere il percorso e controllare il risultato.
 
 > Uno skill non deve essere un’enciclopedia tascabile né un framework travestito da file Markdown. Deve aggiungere il necessario perché le capacità disponibili producano il risultato che ci serve.
@@ -68,6 +84,10 @@ Mi piace pensare allo skill come a un **thin layer**: uno strato sottile che ori
 Delegare richiede comunque di valutare dipendenze, compatibilità e aggiornamenti. Ma anche ciò che scriviamo noi ha un costo, e quel costo continua dopo il primo risultato funzionante.
 
 ## Cerca il divario, non il pretesto per costruire
+
+:::sidenote
+Cerca un **divario osservabile**: un errore ricorrente, un passaggio saltato, un formato incoerente, un contesto mancante.
+:::
 
 Come facciamo a capire dove intervenire? Cercando un divario osservabile tra il risultato che otteniamo e quello di cui abbiamo bisogno.
 
@@ -90,6 +110,10 @@ Gli skill non sono gli unici candidati a diventare superflui. Lo stesso vale per
 Manca una funzionalità, un passaggio è scomodo, un’informazione non è visibile come vorremmo. Realizziamo un tool, funziona e ci fa risparmiare tempo. Poi arriva un aggiornamento dell’harness e la funzionalità compare tra quelle native.
 
 Possiamo essere contenti perché il problema è stato risolto, oppure difendere per principio il nostro tool, aggiungendo un layer di compatibilità, un sistema di configurazione e magari una roadmap. Indovina quale opzione è più divertente per un builder.
+
+:::sidenote
+Un tool che colma un limite di UX: metti in conto di rivederlo o abbandonarlo entro **3-6 mesi**.
+:::
 
 Non è un invito a smettere di costruire: un tool utile per sei mesi può essere stato un ottimo investimento. Ma se compensiamo un limite di UX di un prodotto che evolve rapidamente, <mark>conviene mettere in conto di dover rivedere o abbandonare la soluzione anche nel giro di tre-sei mesi</mark>. Non è una previsione sulla prossima release; è un’ipotesi di lavoro che può guidare le nostre scelte.
 

@@ -2,9 +2,7 @@
 import Picture from "@mrbogomips/components/Picture.astro";
 import { render } from "astro:content";
 import Article from "@mrbogomips/theme/layouts/Article.astro";
-import { articleProject } from "@mrbogomips/theme/catalog";
-import { PROJECTS } from "../data/projects";
-import { articlePage, readingMinutes, site, type Article as BlogArticle } from "../lib/site";
+import { articlePage, readingMinutes, type Article as BlogArticle } from "../lib/site";
 
 interface Props {
   article: BlogArticle;
@@ -15,10 +13,9 @@ const { article, lang } = Astro.props;
 const page = await articlePage(article, lang);
 const { Content } = await render(article);
 const data = article.data;
-const project = articleProject(PROJECTS, { id: article.id, project: data.project }, lang, site);
 ---
 
-<Article page={page} title={data.title} emphasis={data.emphasis} published={data.published} updated={data.updated} topic={data.topic} minutes={readingMinutes(article)} project={project} source={article.filePath}>
+<Article page={page} title={data.title} emphasis={data.emphasis} published={data.published} updated={data.updated} topic={data.topic} minutes={readingMinutes(article)} source={article.filePath}>
   {data.hero && data.heroAlt && (
     <figure class="article-illustration">
       <Picture src={data.hero} alt={data.heroAlt} fetchpriority="high" />

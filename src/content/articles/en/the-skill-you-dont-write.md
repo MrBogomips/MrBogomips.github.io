@@ -21,6 +21,10 @@ Not whether it can be built: with today’s agents, an idea can turn into a dire
 
 The more awkward question is: <mark>**what does it add to what the model can already do, or to what the harness already provides?**</mark>
 
+:::sidenote
+Quick link: [`skill-new`](https://mrbogomips.github.io/skills/plugins/skill-maker/skill-new/), the skill that decides whether a skill should be written.
+:::
+
 That question led to [`skill-new`](https://mrbogomips.github.io/skills/plugins/skill-maker/skill-new/). Before helping me write a skill, it tries to work out whether I should write one at all. And it allows for an outcome that, for a tool devoted to creation, may look a little self-defeating: *don’t bother*.
 
 I spent time and tokens building a tool that might advise me not to spend time and tokens building a tool. Put like that, maybe I really am the one who should lose the terminal.
@@ -35,6 +39,10 @@ But what would have happened if we had simply asked the model to do the job?
 
 Maybe it would have produced exactly what we needed. Maybe it would have got just one step wrong, or given correct answers in a different format every run. <mark>These are different problems, and they deserve different solutions.</mark>
 
+:::sidenote
+Test first: failure criteria, then the model *without* the skill. Only then the verdict.
+:::
+
 That is why `skill-new` starts with a test: it sets out realistic requests and failure criteria, then watches the model *without* the skill. Only then comes the verdict:
 
 - **Go:** there is a recurring problem, and it is worth tackling with a skill.
@@ -44,6 +52,10 @@ That is why `skill-new` starts with a test: it sets out realistic requests and f
 That last one is my favourite. Mostly because it leaves the fewest files to maintain.
 
 > Before you teach the model something, check it doesn’t already know how to do it.
+
+:::sidenote
+General knowledge in a skill costs context and maintenance. **Your context** is what the model lacks.
+:::
 
 A skill that repeats general knowledge can take up context and need maintenance without adding value. Worse: instructions written to make up for the limits of one model may keep constraining a later version that no longer needs them.
 
@@ -61,6 +73,10 @@ Once we have established that a skill deserves to exist, one question remains: *
 
 I could copy all the authoring instructions into my skill and write a couple of scripts that do things already available elsewhere. I would have the satisfaction of a complete system. Then Anthropic would update its tools, and I would have a complete system to update.
 
+:::sidenote
+**Thin layer**: a skill steers capabilities that already exist, it doesn't rebuild them.
+:::
+
 I like to think of a skill as a **thin layer** that steers available capabilities towards a specific goal. In the case of `skill-new`, that layer holds my criteria for assessing the need, choosing the path and checking the result.
 
 > A skill shouldn’t be a pocket encyclopedia or a framework disguised as a Markdown file. It should add just what the available capabilities need to produce the result we want.
@@ -68,6 +84,10 @@ I like to think of a skill as a **thin layer** that steers available capabilitie
 Delegating still means weighing dependencies, compatibility and updates. But what we write ourselves has a cost too, and that cost continues after the first working result.
 
 ## Look for the gap, not an excuse to build
+
+:::sidenote
+Look for an **observable gap**: a recurring mistake, a skipped step, an inconsistent format, missing context.
+:::
 
 How do we work out where to step in? By looking for an observable gap between the result we get and the one we need.
 
@@ -90,6 +110,10 @@ Skills aren’t the only things that can become superfluous. The same goes for t
 A feature is missing, a step is awkward, a piece of information isn’t as visible as we would like. We build a tool; it works and saves us time. Then a harness update arrives and the feature shows up as a native one.
 
 We can be glad the problem has been solved, or defend our tool on principle, adding a compatibility layer, a configuration system and possibly a roadmap. Guess which option is more fun for a builder.
+
+:::sidenote
+A tool that fills a UX gap: expect to revise or retire it within **3–6 months**.
+:::
 
 This is not an invitation to stop building: a tool that was useful for six months may have been an excellent investment. But if we are filling a UX gap in a product that evolves quickly, <mark>we should expect to revise or abandon the solution within three to six months</mark>. It is not a prediction about the next release; it is a working assumption that can guide our choices.
 
