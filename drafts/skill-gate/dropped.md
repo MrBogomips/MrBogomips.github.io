@@ -9,3 +9,6 @@ reason. A drop holds for those models; a new model or a new failure reopens it.
   and the merge. The one repeated failure (title and description over the seo limits, caught only at the
   end of the build) went into `pnpm check:articles`; slug, topic and hero ratio, which varied, went into
   `AGENTS.md` as rules.
+  Reopened 2026-12-08: written as `publish-article` at the author's request without the gate, after a
+  session that failed on hero generation (backend picked without asking, retries) and on the draft's
+  subtitle and horizontal rule; no baseline recorded.

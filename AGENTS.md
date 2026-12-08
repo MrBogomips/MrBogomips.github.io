@@ -51,8 +51,12 @@ The site's id in the governed-site registry is `blog` (`astro.config.mjs`).
 - Publishing an article is done when every item of `DoD.md` holds; nothing is pushed or merged before
   the author approves the local preview.
 - A LinkedIn post that launches an article is prepared in `../output/linkedin-<slug>/` (text, image
-  1200×627 cropped from the hero, alt text, first comment with the link) and put on LinkedIn as a draft,
-  published or scheduled with the project skill `linkedin-post`.
+  1200×627 cropped from the hero, alt text, and two comments, one link each: `Full article: <en url>`
+  and `Versione italiana: <it url>`) and put on LinkedIn as a draft, published or scheduled with the
+  project skill `linkedin-post`. The reference for the shape of the post is the one the author
+  published: `../output/linkedin-harness-engineering-managing-the-genie/` (hook, thesis, the
+  `In the article:` list with `- ` items, the line pointing to the comments, a closing question,
+  hashtags).
 
 ## Project skills
 
