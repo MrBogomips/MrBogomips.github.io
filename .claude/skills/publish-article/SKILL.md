@@ -45,6 +45,8 @@ for rereading.
   author before the first commit; a title change before then renames the slug, the files and the image.
 - Translate from the revised text, never from the original. Offer the author three options when the
   English title is not a plain fit, each within the length limit.
+- Link every product, project, plugin or skill of the author the text names, as `AGENTS.md` says, in
+  both languages, before the preview; list for the author the names that have no page.
 - Run `pnpm check:articles` as soon as both files exist. A title or description outside its limits is
   the author's call (shorter text, the author's subtitle, or `seoTitle`): propose, do not trim silently.
 
