@@ -44,7 +44,7 @@ export const PROJECTS = defineProjects([
     tags: ["ai", "claude-code"],
     link: repository("MrBogomips/claude-plugins"),
     description: {
-      en: "This is the single Claude Code marketplace for my plugins, except AskStage, which has its own. Every plugin still lives in its own repository, and this repo only lists them so you don't have to hunt them down one by one.",
+      en: "This is the single Claude Code marketplace for my plugins. Every plugin still lives in its own repository, and this repo only lists them so you don't have to hunt them down one by one.",
       it: "I miei plugin per Claude Code vivono ognuno nel proprio repository. Questo progetto fa da marketplace e li raccoglie in un unico indice, così li trovi e li installi da un solo posto.",
     },
     stages: ["equip"],
@@ -232,7 +232,7 @@ export const PROJECTS = defineProjects([
       it: "Il terminale è un posto scomodo per rispondere a una domanda difficile. Con AskStage l'agente scrive ogni domanda come pagina, un documento HTML, e tu rispondi nel browser. Una bacheca locale tiene traccia delle domande, ti lascia correggere le risposte, mostra l'avanzamento e ha una chat con l'agente. Gira solo sulla tua macchina.",
     },
     stages: ["herd"],
-    install: "/plugin install askstage@askstage",
+    install: "/plugin install askstage@mrbogomips",
   },
   {
     id: "zsh-claude-oneshot",
