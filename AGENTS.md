@@ -41,7 +41,8 @@ The site's id in the governed-site registry is `blog` (`astro.config.mjs`).
   the author chooses between a shorter title and a `seoTitle` (the whole `<title>`, suffix included).
 - `topic` is a short English label, the same in both languages; reuse one already in use when it fits.
 - `tags` come from `src/data/tags.ts`; add a new tag there in the same change. `project` is an id from
-  `src/data/projects.ts`.
+  `src/data/projects.ts`. An article page never shows a project's mark: `src/components/ArticlePage.astro`
+  does not pass the project to the layout, and must not start to.
 - Hero image: one picture per article in `src/content/articles/images/<slug>.<ext>`, shared by both
   languages, referenced as `hero: ../images/<slug>.<ext>`, with `heroAlt` written in each file's language.
   Ratio 21:9, 1600 pixels wide, like `the-token-cartel.png` (`finish.mjs … --ratio 21:9 --width 1600`).
@@ -51,10 +52,14 @@ The site's id in the governed-site registry is `blog` (`astro.config.mjs`).
 - The author's own products, projects, plugins and skills named in an article are linked, in each
   language, at their first mention and in one format: the code name as a linked code span
   (`` [`skill-maker`](…) ``), even when the text abbreviates it (`ops-` becomes `ops-skills`). The link
-  points straight to the thing: its documentation page on the skills site
-  (`https://mrbogomips.github.io/skills/[it/]plugins/<plugin>/[<skill>/]`) when it has one, otherwise
-  its GitHub repository (`https://github.com/MrBogomips/<repo>`, the names in the `claude-plugins`
-  marketplace); each checked to answer 200. What has neither stays unlinked and is listed for the author.
+  points straight to its docsite, in the article's language: the plugin's own site
+  (`https://mrbogomips.github.io/<repo>/[it/]`) or its page on the skills site
+  (`https://mrbogomips.github.io/skills/[it/]plugins/<plugin>/[<skill>/]`). Only when no docsite exists
+  does it point to the GitHub repository (`https://github.com/MrBogomips/<repo>`, the names in the
+  `claude-plugins` marketplace). Each link is checked to answer 200. What has neither stays unlinked and is listed for the author.
+- Margin notes (`:::sidenote`, in the left margin) distil a quick memo where a strong concept first
+  appears, and gather quick links where the text first names sources or the author's projects: one or
+  two lines each, before the paragraph they accompany, the same notes in both languages.
 - The sentences that carry the thesis or a critical warning are highlighted with `<mark>…</mark>`, the
   same ones in both languages, about one per section.
 - Publishing an article is done when every item of `DoD.md` holds; nothing is pushed or merged before

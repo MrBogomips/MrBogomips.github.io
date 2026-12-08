@@ -13,15 +13,27 @@ Burning time and tokens to get mediocre code is the most common problem for anyo
 
 The naïve reaction is to change models. A new release comes out, the endpoint gets updated, and everyone hopes the generational leap will fix last week's failures. It works on a demo; on a real codebase the same symptoms come straight back: architectural drift, saturated context, loops that eat the budget without converging.
 
+:::sidenote
+**Harness**: the orchestration, context and verification around the model. That is where performance is won.
+:::
+
 <mark>Today the bottleneck is rarely the model.</mark> It is the orchestration, context and verification infrastructure we build around it: the **harness**.
 
 ## The terms of the question
+
+:::sidenote
+The outcome comes from at least three components: **LM**, **human**, **harness**.
+:::
 
 When we talk about agentic development we sometimes tend to give the model too much weight, forgetting that the outcome of a session comes from the interplay of at least three components:
 
 * **The LM** *(Opus, Fable, Astra, Neon…)*: sets the theoretical ceiling for reasoning and synthesis. On its own it has no persistent state, doesn't know the domain and verifies nothing outside its context window.
 * **The human** *(I, you, they…)*: defines intent, constraints and acceptance criteria. <mark>An ambiguous requirement handed to a frontier model only produces wrong code faster.</mark>
 * **The harness**: everything between the human and the model that turns a statistical completion into an engineering flow.
+
+:::sidenote
+Two levels of harness engineering: the agentic **runtime** (external) and the **project architecture** (internal).
+:::
 
 The harness, though, is not a mere wrapper but the object of **harness engineering** on two levels: one outside the project and one inside it.
 
@@ -42,12 +54,20 @@ Seen this way, the proportion should be clear: the LM is the most visible compon
 
 Anyone who works with agents on real codebases every day soon reaches an intuitive conclusion: in most failures the model didn't "reason wrong", it was set up to. Dirty context, implicit constraints, badly exposed tools, no verification downstream.
 
+:::sidenote
+Sources: [The Mismanaged Geniuses Hypothesis](https://alexzhang13.github.io/blog/2026/mgh/) · [Meta-Harness](https://arxiv.org/pdf/2603.28052). Same model, up to **6×** by changing only the harness.
+:::
+
 Today this intuition is no longer just war stories from the trenches: research is starting to formalise it and measure it.
 
 * **[The Mismanaged Geniuses Hypothesis](https://alexzhang13.github.io/blog/2026/mgh/) (Zhang, Li, Khattab):** frontier models are already capable of much more than we get out of them today. The limit is that we cage them in fragile scaffolds and rigid decompositions: when an agent fails, we are often measuring the inadequacy of the scaffold, not of the model.
 * **[Meta-Harness](https://arxiv.org/pdf/2603.28052) (Lee et al.):** treats the harness for what it is, stateful code that governs context, tools and the execution loop. With the same model, <mark>changing only the harness moves performance by up to **6×** on the same benchmark</mark>. The key point is the method: optimisation works by inspecting the **raw execution traces** (not scalar scores or compressed summaries) to trace back to the harness choice that caused the failure.
 
 Reading these two papers with the eyes of someone who builds software every day, the convergence is striking. The *mismanaged geniuses* metaphor captures a dynamic we know very well in engineering: drop a senior developer into a project with no clear conventions, fragmented context and a broken build pipeline, and the output will be mediocre, and nobody would blame the senior. Yet with LMs we do exactly that, expecting them to make up on their own for an environment nobody engineered.
+
+:::sidenote
+When the agent derails: read the **raw trace**, don't add rules blindly.
+:::
 
 The other point that matches my daily practice is *Meta-Harness*'s insistence on raw traces. When an agent derails, the most common reaction is to add yet another rule to the prompt or to the instruction files, groping in the dark. Inspecting the real trace instead (understanding *which* piece of information was missing from the context, *which* tool introduced noise, *at what point* the loop lost its grip) changes the job entirely: <mark>you stop doing alchemy and start debugging a system</mark>.
 
@@ -57,12 +77,20 @@ So the intuition from the field holds up against the facts: today you make the d
 
 For some time I have been bringing these principles into daily practice, building plugins and tools with a precise goal: to treat the harness as a modular engineering system, not as a collection of prompts piled up layer by layer.
 
+:::sidenote
+Quick links: [`claude-plugins`](https://github.com/MrBogomips/claude-plugins) · [`filierai`](https://mrbogomips.github.io/filierai/) · [`eng-skills`](https://mrbogomips.github.io/eng-skills/) · [`ops-skills`](https://github.com/MrBogomips/ops-skills) · [`ui-skills`](https://github.com/MrBogomips/ui-skills) · [`sec-skills`](https://github.com/MrBogomips/sec-skills)
+:::
+
 Today this work runs on two levels:
 
-* **[`claude-plugins`](https://github.com/MrBogomips/claude-plugins):** my marketplace of skills and plugins for Claude Code. It gathers technical domain plugins ([`eng-skills`](https://github.com/MrBogomips/eng-skills), [`ops-skills`](https://github.com/MrBogomips/ops-skills), [`ui-skills`](https://github.com/MrBogomips/ui-skills), [`sec-skills`](https://github.com/MrBogomips/sec-skills), …), all designed around one simple principle: **don't try to redo what the model already does well**. The harness must not stand in for the LM's reasoning, but fill the gaps in context, impose domain constraints and automate whatever is deterministic.
-* **[`filierai`](https://github.com/MrBogomips/filierai) (WIP):** a *harness-factory* still in development, distilled from the experience of several real cases. It builds on the domain plugins in a modular way and moves the attention to the level above: orchestration, steering and the quantified evolution of the agentic factory. The goal is to automate both the initial setup of the harness and its optimisation cycle.
+* **[`claude-plugins`](https://github.com/MrBogomips/claude-plugins):** my marketplace of skills and plugins for Claude Code. It gathers technical domain plugins ([`eng-skills`](https://mrbogomips.github.io/eng-skills/), [`ops-skills`](https://github.com/MrBogomips/ops-skills), [`ui-skills`](https://github.com/MrBogomips/ui-skills), [`sec-skills`](https://github.com/MrBogomips/sec-skills), …), all designed around one simple principle: **don't try to redo what the model already does well**. The harness must not stand in for the LM's reasoning, but fill the gaps in context, impose domain constraints and automate whatever is deterministic.
+* **[`filierai`](https://mrbogomips.github.io/filierai/) (WIP):** a *harness-factory* still in development, distilled from the experience of several real cases. It builds on the domain plugins in a modular way and moves the attention to the level above: orchestration, steering and the quantified evolution of the agentic factory. The goal is to automate both the initial setup of the harness and its optimisation cycle.
 
 ### The levers that really tipped the scales
+
+:::sidenote
+Three levers: clear intent ([`maieutic`](https://mrbogomips.github.io/skills/plugins/skills/maieutic/)), up-to-date skills ([`skill-maker`](https://mrbogomips.github.io/skills/plugins/skill-maker/)), **eval-first**.
+:::
 
 Over time, three mechanisms have proved far more effective than any cosmetic work on prompts:
 
@@ -78,6 +106,10 @@ On a project now under way, adopting a rigorous pipeline, with explicit tracking
 
 ## A practical framework to get started
 
+:::sidenote
+Five practices: traces · less is more · deterministic verification · eval-first and pruning · classic engineering.
+:::
+
 You don't need to build a *harness-factory* from day one. To raise the output of an agentic system right away, five operating practices are enough:
 
 1. **Look at the traces before touching the setup.** When a session fails or burns tokens without converging, don't change models or add yet another rule to the prompt. Analyse the raw execution trace and look for what was missing from the context, which tool introduced noise or where the loop lost its grip. It doesn't have to be a human who does it: a model may even be better at it. What matters is designing the harness on principles of visibility, so that the traces exist and can be read.
@@ -87,6 +119,10 @@ You don't need to build a *harness-factory* from day one. To raise the output of
 5. **Don't forget classic engineering.** The harness doesn't live in a vacuum: it runs on top of your development infrastructure. Monitor test pipelines, CI/CD and integration procedures; remove bottlenecks, cut useless tests and set up sensible testing hierarchies so you don't waste CI resources on every iteration of the agent. Much of the efficiency still comes from good old *human-driven* engineering.
 
 ## The risks to keep under control
+
+:::sidenote
+Every new model release can destabilise the harness: reference evals, trace comparison, rollback.
+:::
 
 A well-engineered harness is not immune to surprises. <mark>The most insidious risk is the degeneration of the reference model</mark>: a new release of a frontier model can destabilise the harness. Instructions calibrated on the previous version's behaviour get read differently, skills that worked stop triggering, loops that converged start to diverge.
 

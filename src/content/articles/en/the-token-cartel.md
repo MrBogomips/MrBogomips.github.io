@@ -28,6 +28,10 @@ Anyone who uses a generative model heavily knows the rush of satisfaction that c
 
 And every prompt carries the thrill of a small bet. Sometimes it produces a platitude, but a well-written one; other times an answer from an angle you hadn't properly weighed. The same thrill as a slot machine: the unpredictable reward.
 
+:::sidenote
+**Unpredictable reward**: every prompt is a small bet, like a slot machine.
+:::
+
 The comparison with drugs is obviously a provocation, but instant gratification, habit and chasing the next fix are, in some ways, common and recognisable dynamics.
 
 AI, as in Abused Intelligence, is a cognitive drug!
@@ -39,6 +43,10 @@ When I've run dry and the token-quota reset timer is feeling merciful, I often f
 ## The pusher has a business model
 
 So far this might look like nothing more than the story of a professional with too many subscriptions and too little self-control. The trouble starts when we widen the frame.
+
+:::sidenote
+**Heteronomy** (Ivan Illich): a system built to help us ends up taking away our autonomy.
+:::
 
 The commercial recipe is almost perfect: I give you a taste of the cognitive boost, you get used to the new productivity, and you reorganise your work (and so a big part of your life) around the tool. Delegate long enough and you may even unlearn a few steps. The philosopher Ivan Illich spoke of heteronomy, that is, when a system built to help us ends up taking away our autonomy and making us dependent on its functioning.
 
@@ -52,7 +60,15 @@ Let's run a small thought experiment: picture a developer who, with agents helpi
 
 At that point, working without AI is no longer just a choice of method: it risks becoming a competitive disadvantage. Not because the developer has forgotten how to program, but because <mark>the company has built into its targets a productivity it buys from third parties</mark>.
 
+:::sidenote
+Jensen Huang, GTC 2026: a token budget worth about **half an engineer's salary**.
+:::
+
 Jensen Huang, CEO of NVIDIA — a man who sells the "stoves" a good part of AI is cooked on — already seems to think this way. At GTC in March 2026 he imagined an annual token budget for engineers worth about half their salary, on top of their pay. On the All-In Podcast he upped the dose: he'd be deeply alarmed if a $500,000-a-year engineer consumed less than $250,000 worth of tokens. That's his vision, not a universal company standard. But the shift in perspective is remarkable: what if, tomorrow, the problem were not consuming enough AI?
+
+:::sidenote
+From individual to **structural** dependence: tokens become part of labour costs.
+:::
 
 Here's the jump in scale: <mark>dependence is no longer just individual, it's structural</mark>. Tokens go from an add-on in the IT budget to a recurring component of labour costs. If prices, availability or terms of service change, margins, delivery times and competitiveness change with them. No need to go into withdrawal: a new invoice will do.
 
@@ -60,7 +76,15 @@ Here's the jump in scale: <mark>dependence is no longer just individual, it's st
 
 Which brings us to the question I care about most: if LLMs help us produce more value, who pockets the gains? Professionals, businesses, customers? Or will a growing share end up in subscriptions, APIs and compute, in the coffers of whoever owns the infrastructure?
 
+:::sidenote
+**Cognitive rent**: the share of automation gains paid, every month, to whoever supplies the boost.
+:::
+
 I call it "cognitive rent": a share of the benefits of automation that risks turning into a recurring payment to whoever supplies the boost. The mechanism is no mystery: a few dominant vendors, migration costs, data and workflows tied to their platforms, demand that can't shrink without bringing work to a halt. At that point a price rise can eat up part of the savings AI promised.
+
+:::sidenote
+Against lock-in: competition, open models, local inference, switchable providers.
+:::
 
 It isn't fate. Competition, open models, local inference and architectures able to switch providers can all limit lock-in. But <mark>autonomy has to be designed in before it becomes too expensive to recover</mark>.
 
