@@ -17,7 +17,11 @@ on:
   schedule:
     - cron: "23 5 * * *" # daily, picks up registry releases
   workflow_dispatch:
-
+    inputs:
+      update_harness:
+        description: "Update @mrbogomips/* packages before building"
+        type: boolean
+        default: false
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -42,6 +46,11 @@ jobs:
           registry-url: https://npm.pkg.github.com
           scope: "@mrbogomips"
       - run: pnpm install --frozen-lockfile
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Update @mrbogomips/* packages
+        if: github.event_name == 'workflow_dispatch' && inputs.update_harness
+        run: pnpm update --latest '@mrbogomips/*'
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Fetch the registry of the latest seo release
