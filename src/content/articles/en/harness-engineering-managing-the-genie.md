@@ -59,15 +59,15 @@ For some time I have been bringing these principles into daily practice, buildin
 
 Today this work runs on two levels:
 
-* **[claude-plugins](https://github.com/MrBogomips/claude-plugins):** my marketplace of skills and plugins for Claude Code. It gathers technical domain plugins (`eng-skill`, `ops-`, `ui-`, `sec-`, …), all designed around one simple principle: **don't try to redo what the model already does well**. The harness must not stand in for the LM's reasoning, but fill the gaps in context, impose domain constraints and automate whatever is deterministic.
+* **[claude-plugins](/projects/claude-plugins/):** my marketplace of skills and plugins for Claude Code. It gathers technical domain plugins ([`eng-skills`](/projects/eng-skills/), `ops-`, `ui-`, `sec-`, …), all designed around one simple principle: **don't try to redo what the model already does well**. The harness must not stand in for the LM's reasoning, but fill the gaps in context, impose domain constraints and automate whatever is deterministic.
 * **FilierAI (WIP):** a *harness-factory* still in development, distilled from the experience of several real cases. It builds on the domain plugins in a modular way and moves the attention to the level above: orchestration, steering and the quantified evolution of the agentic factory. The goal is to automate both the initial setup of the harness and its optimisation cycle.
 
 ### The levers that really tipped the scales
 
 Over time, three mechanisms have proved far more effective than any cosmetic work on prompts:
 
-1. **Rigorous definition of intent (*maieutic skill*):** wrapping the process of defining prompts in a maieutic skill removes most of the ambiguity upstream. Before writing code or starting sub-agents, the skill guides the agent to bring out constraints, edge cases and acceptance criteria.
-2. **Skills calibrated on how models evolve (*skill-maker*):** LM capabilities grow fast. Producing and updating skills through a dedicated plugin (`skill-maker`) anchors them to what *current* models really need, instead of carrying around defensive instructions written for earlier generations.
+1. **Rigorous definition of intent (*maieutic skill*):** wrapping the process of defining prompts in [a maieutic skill](https://mrbogomips.github.io/skills/plugins/skills/maieutic/) removes most of the ambiguity upstream. Before writing code or starting sub-agents, the skill guides the agent to bring out constraints, edge cases and acceptance criteria.
+2. **Skills calibrated on how models evolve (*skill-maker*):** LM capabilities grow fast. Producing and updating skills through a dedicated plugin ([`skill-maker`](/projects/skill-maker/)) anchors them to what *current* models really need, instead of carrying around defensive instructions written for earlier generations.
 3. ***Eval-first* approach and periodic review of assumptions:** no rule, skill or hook enters the harness without an evaluation that proves it useful. Symmetrically, the theses the harness is built on must be questioned periodically: a guardrail that was precious six months ago may be nothing but noise in the context today.
 
 ### Closing the loop: measure the harness, not just the output

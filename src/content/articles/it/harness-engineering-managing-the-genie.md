@@ -59,15 +59,15 @@ Da tempo sto portando questi principi nella pratica quotidiana, sviluppando plug
 
 Questo lavoro oggi si articola su due livelli:
 
-* **[claude-plugins](https://github.com/MrBogomips/claude-plugins):** il mio marketplace di skill e plugin per Claude Code. Raccoglie plugin di dominio tecnico (`eng-skill`, `ops-`, `ui-`, `sec-`, …) progettati tutti attorno a un principio semplice: **non cercare di rifare ciò che il modello sa già fare bene**. L'harness non deve sostituirsi al ragionamento dell'LM, ma colmare i vuoti di contesto, imporre vincoli di dominio e automatizzare ciò che è deterministico.
+* **[claude-plugins](/it/projects/claude-plugins/):** il mio marketplace di skill e plugin per Claude Code. Raccoglie plugin di dominio tecnico ([`eng-skills`](/it/projects/eng-skills/), `ops-`, `ui-`, `sec-`, …) progettati tutti attorno a un principio semplice: **non cercare di rifare ciò che il modello sa già fare bene**. L'harness non deve sostituirsi al ragionamento dell'LM, ma colmare i vuoti di contesto, imporre vincoli di dominio e automatizzare ciò che è deterministico.
 * **FilierAI (WIP):** una *harness-factory* ancora in sviluppo, nata distillando l'esperienza di diversi casi concreti. Si appoggia in modo modulare ai plugin di dominio e sposta l'attenzione sul livello superiore: orchestrazione, steering ed evoluzione quantificata della factory agentica. L'obiettivo è automatizzare tanto l'impianto iniziale dell'harness quanto il suo ciclo di ottimizzazione.
 
 ### Le leve che hanno davvero spostato l'ago della bilancia
 
 Nel tempo, tre meccanismi si sono dimostrati molto più incisivi di qualsiasi intervento estetico sui prompt:
 
-1. **Definizione rigorosa dell'intento (*maieutic skill*):** incapsulare il processo di definizione dei prompt in una skill maieutica elimina gran parte dell'ambiguità a monte. Prima di scrivere codice o attivare sub-agent, la skill guida l'agente a far emergere vincoli, edge case e criteri di accettazione.
-2. **Skill calibrate sull'evoluzione dei modelli (*skill-maker*):** le capacità degli LM crescono rapidamente. Produrre e aggiornare le skill tramite un plugin dedicato (`skill-maker`) permette di ancorarle a ciò che i modelli *attuali* richiedono davvero, evitando di portarsi dietro istruzioni difensive scritte per generazioni precedenti.
+1. **Definizione rigorosa dell'intento (*maieutic skill*):** incapsulare il processo di definizione dei prompt in [una skill maieutica](https://mrbogomips.github.io/skills/it/plugins/skills/maieutic/) elimina gran parte dell'ambiguità a monte. Prima di scrivere codice o attivare sub-agent, la skill guida l'agente a far emergere vincoli, edge case e criteri di accettazione.
+2. **Skill calibrate sull'evoluzione dei modelli (*skill-maker*):** le capacità degli LM crescono rapidamente. Produrre e aggiornare le skill tramite un plugin dedicato ([`skill-maker`](/it/projects/skill-maker/)) permette di ancorarle a ciò che i modelli *attuali* richiedono davvero, evitando di portarsi dietro istruzioni difensive scritte per generazioni precedenti.
 3. **Approccio *eval-first* e revisione periodica delle ipotesi:** nessuna regola, skill o hook entra nell'harness senza una valutazione che ne dimostri l'utilità. Simmetricamente, le tesi su cui l'harness è costruito vanno rimesse in discussione periodicamente: un guardrail prezioso sei mesi fa oggi può essere solo rumore nel contesto.
 
 ### Chiudere il loop: misurare l'harness, non solo l'output
