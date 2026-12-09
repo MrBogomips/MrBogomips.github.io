@@ -10,10 +10,10 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@mrbogomips/components": "0.7.0",
-    "@mrbogomips/seo": "0.9.4",
-    "@mrbogomips/theme": "0.10.3",
-    "@mrbogomips/tokens": "0.2.0",
+    "@mrbogomips/components": "^0.7.0",
+    "@mrbogomips/seo": "^0.9.7",
+    "@mrbogomips/theme": "^0.10.4",
+    "@mrbogomips/tokens": "^0.2.0",
     "astro": "^7.4.13"
   },
   "packageManager": "pnpm@11.9.0"
