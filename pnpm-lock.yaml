@@ -12,8 +12,8 @@ importers:
         specifier: 0.7.0
         version: 0.7.0(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))
       '@mrbogomips/seo':
-        specifier: 0.9.4
-        version: 0.9.4(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1)))(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.65.1)
+        specifier: 0.9.10
+        version: 0.9.10(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1)))(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.65.1)
       '@mrbogomips/theme':
         specifier: 0.10.3
         version: 0.10.3(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1)))(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.65.1)
@@ -516,8 +516,8 @@ packages:
     peerDependencies:
       astro: ^7.4.13
 
-  '@mrbogomips/seo@0.9.4':
-    resolution: {integrity: sha512-YSswgL0QdqSJcLtVGnl6EmwWdKQWTHom1MjYBAXWdo+c0FjyLIlunWRa6dXp1DD8ljZ1eJ1krnnd5AcX9nHjRA==, tarball: https://npm.pkg.github.com/download/@mrbogomips/seo/0.9.4/b01e6f1970d58dfc72568536c797ac96e90fbade}
+  '@mrbogomips/seo@0.9.10':
+    resolution: {integrity: sha512-4fbXU4KL75qoD6MkQ0MMyykdGiULOe4bvBGKwhK9E+Rrmk5+DFE3O4qT7jLL0mRQpOYeQwvqbj3wLoXV5fV0FA==, tarball: https://npm.pkg.github.com/download/@mrbogomips/seo/0.9.10/ddf250b7be3374832e123a7c68a2bb7da534306a}
     hasBin: true
     peerDependencies:
       '@astrojs/starlight': ^0.43.2
@@ -532,6 +532,9 @@ packages:
 
   '@mrbogomips/tokens@0.2.0':
     resolution: {integrity: sha512-OGEVnSj3le+2PAmoHfFwVwhodHZSDpiwQCRWoDqbuS5jr7uqHVsZkqTrpae1F37CdLlyJ7byHEwv/JaO38Nfww==, tarball: https://npm.pkg.github.com/download/@mrbogomips/tokens/0.2.0/05ae1ec6a0b301e4de15a013e586959b6746519b}
+
+  '@mrbogomips/tokens@0.3.0':
+    resolution: {integrity: sha512-IEzLQmdiJ1/pokH/sN48eMxE1h23q6pHMbDBmnlfAfIK6TvK/0GIsittE/bUVxSpVJhfbnGfK1GwyMbucMHqDQ==, tarball: https://npm.pkg.github.com/download/@mrbogomips/tokens/0.3.0/c36733b7d9c9cf18abc5455ab61b4639bc702d44}
 
   '@napi-rs/wasm-runtime@1.2.6':
     resolution: {integrity: sha512-mRyDmEw9/fCDXCGfL1sbgIw/GUK0PVxRW4YwgPN61F3LQ+fSyoBFarJVzgGyhF6kRzEQZ0FejDqm4WLXSeqQmw==}
@@ -3081,11 +3084,11 @@ snapshots:
       '@mrbogomips/tokens': 0.2.0
       astro: 7.4.13(@types/node@26.6.11)(yaml@2.9.1)
 
-  '@mrbogomips/seo@0.9.4(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1)))(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.65.1)':
+  '@mrbogomips/seo@0.9.10(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1)))(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.65.1)':
     dependencies:
       '@astrojs/starlight': 0.43.2(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))
       '@axe-core/playwright': 4.14.1(playwright-core@1.65.1)
-      '@mrbogomips/tokens': 0.2.0
+      '@mrbogomips/tokens': 0.3.0
       '@resvg/resvg-js': 2.6.2
       ajv: 8.20.0
       astro: 7.4.13(@types/node@26.6.11)(yaml@2.9.1)
@@ -3107,7 +3110,7 @@ snapshots:
     dependencies:
       '@astrojs/starlight': 0.43.2(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))
       '@mrbogomips/components': 0.7.0(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))
-      '@mrbogomips/seo': 0.9.4(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1)))(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.65.1)
+      '@mrbogomips/seo': 0.9.10(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1)))(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.65.1)
       '@mrbogomips/tokens': 0.2.0
       '@resvg/resvg-js': 2.6.2
       astro: 7.4.13(@types/node@26.6.11)(yaml@2.9.1)
@@ -3120,6 +3123,8 @@ snapshots:
       - supports-color
 
   '@mrbogomips/tokens@0.2.0': {}
+
+  '@mrbogomips/tokens@0.3.0': {}
 
   '@napi-rs/wasm-runtime@1.2.6(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)':
     dependencies:

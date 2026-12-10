@@ -78,13 +78,13 @@ L'intuizione sul campo regge dunque alla prova dei fatti: oggi la differenza la 
 Da tempo sto portando questi principi nella pratica quotidiana, sviluppando plugin e strumenti con un obiettivo preciso: trattare l'harness come un sistema ingegneristico modulare, non come una collezione di prompt accumulati per stratificazione.
 
 :::sidenote
-Quick link: [`claude-plugins`](https://github.com/MrBogomips/claude-plugins) · [`filierai`](https://mrbogomips.github.io/filierai/it/) · [`eng-skills`](https://mrbogomips.github.io/eng-skills/it/) · [`ops-skills`](https://github.com/MrBogomips/ops-skills) · [`ui-skills`](https://github.com/MrBogomips/ui-skills) · [`sec-skills`](https://github.com/MrBogomips/sec-skills)
+Quick link: [`claude-plugins`](https://github.com/MrBogomips/claude-plugins) · [`filierai`](https://mrbogomips.github.io/filierai-docs/it/) · [`eng-skills`](https://mrbogomips.github.io/eng-skills/it/) · [`ops-skills`](https://github.com/MrBogomips/ops-skills) · [`ui-skills`](https://github.com/MrBogomips/ui-skills) · [`sec-skills`](https://github.com/MrBogomips/sec-skills)
 :::
 
 Questo lavoro oggi si articola su due livelli:
 
 * **[`claude-plugins`](https://github.com/MrBogomips/claude-plugins):** il mio marketplace di skill e plugin per Claude Code. Raccoglie plugin di dominio tecnico ([`eng-skills`](https://mrbogomips.github.io/eng-skills/it/), [`ops-skills`](https://github.com/MrBogomips/ops-skills), [`ui-skills`](https://github.com/MrBogomips/ui-skills), [`sec-skills`](https://github.com/MrBogomips/sec-skills), …) progettati tutti attorno a un principio semplice: **non cercare di rifare ciò che il modello sa già fare bene**. L'harness non deve sostituirsi al ragionamento dell'LM, ma colmare i vuoti di contesto, imporre vincoli di dominio e automatizzare ciò che è deterministico.
-* **[`filierai`](https://mrbogomips.github.io/filierai/it/) (WIP):** una *harness-factory* ancora in sviluppo, nata distillando l'esperienza di diversi casi concreti. Si appoggia in modo modulare ai plugin di dominio e sposta l'attenzione sul livello superiore: orchestrazione, steering ed evoluzione quantificata della factory agentica. L'obiettivo è automatizzare tanto l'impianto iniziale dell'harness quanto il suo ciclo di ottimizzazione.
+* **[`filierai`](https://mrbogomips.github.io/filierai-docs/it/) (WIP):** una *harness-factory* ancora in sviluppo, nata distillando l'esperienza di diversi casi concreti. Si appoggia in modo modulare ai plugin di dominio e sposta l'attenzione sul livello superiore: orchestrazione, steering ed evoluzione quantificata della factory agentica. L'obiettivo è automatizzare tanto l'impianto iniziale dell'harness quanto il suo ciclo di ottimizzazione.
 
 ### Le leve che hanno davvero spostato l'ago della bilancia
 
