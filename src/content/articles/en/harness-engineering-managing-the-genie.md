@@ -78,13 +78,13 @@ So the intuition from the field holds up against the facts: today you make the d
 For some time I have been bringing these principles into daily practice, building plugins and tools with a precise goal: to treat the harness as a modular engineering system, not as a collection of prompts piled up layer by layer.
 
 :::sidenote
-Quick links: [`claude-plugins`](https://github.com/MrBogomips/claude-plugins) · [`filierai`](https://mrbogomips.github.io/filierai/) · [`eng-skills`](https://mrbogomips.github.io/eng-skills/) · [`ops-skills`](https://github.com/MrBogomips/ops-skills) · [`ui-skills`](https://github.com/MrBogomips/ui-skills) · [`sec-skills`](https://github.com/MrBogomips/sec-skills)
+Quick links: [`claude-plugins`](https://github.com/MrBogomips/claude-plugins) · [`filierai`](https://mrbogomips.github.io/filierai-docs/) · [`eng-skills`](https://mrbogomips.github.io/eng-skills/) · [`ops-skills`](https://github.com/MrBogomips/ops-skills) · [`ui-skills`](https://github.com/MrBogomips/ui-skills) · [`sec-skills`](https://github.com/MrBogomips/sec-skills)
 :::
 
 Today this work runs on two levels:
 
 * **[`claude-plugins`](https://github.com/MrBogomips/claude-plugins):** my marketplace of skills and plugins for Claude Code. It gathers technical domain plugins ([`eng-skills`](https://mrbogomips.github.io/eng-skills/), [`ops-skills`](https://github.com/MrBogomips/ops-skills), [`ui-skills`](https://github.com/MrBogomips/ui-skills), [`sec-skills`](https://github.com/MrBogomips/sec-skills), …), all designed around one simple principle: **don't try to redo what the model already does well**. The harness must not stand in for the LM's reasoning, but fill the gaps in context, impose domain constraints and automate whatever is deterministic.
-* **[`filierai`](https://mrbogomips.github.io/filierai/) (WIP):** a *harness-factory* still in development, distilled from the experience of several real cases. It builds on the domain plugins in a modular way and moves the attention to the level above: orchestration, steering and the quantified evolution of the agentic factory. The goal is to automate both the initial setup of the harness and its optimisation cycle.
+* **[`filierai`](https://mrbogomips.github.io/filierai-docs/) (WIP):** a *harness-factory* still in development, distilled from the experience of several real cases. It builds on the domain plugins in a modular way and moves the attention to the level above: orchestration, steering and the quantified evolution of the agentic factory. The goal is to automate both the initial setup of the harness and its optimisation cycle.
 
 ### The levers that really tipped the scales
 
