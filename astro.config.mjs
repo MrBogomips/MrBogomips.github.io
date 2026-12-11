@@ -4,6 +4,7 @@
 import { defineSiteConfig } from "@mrbogomips/theme";
 
 export default defineSiteConfig("blog", {
+  zoomImages: true,
   valueProposition: {
     en: "Notes on software, technology and work",
     it: "Appunti su software, tecnologia e lavoro",
