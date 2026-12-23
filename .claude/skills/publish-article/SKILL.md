@@ -2,7 +2,7 @@
 name: publish-article
 description: >-
   Takes a new article from inbox/ to a pull request on this blog: reads what the inbox holds, turns the
-  draft into the English and Italian article files, prepares the hero image prompt and lets the author
+  draft into the English and Italian article files, prepares the prompt of its engraving and lets the author
   choose how the picture is made, places the finished picture, opens the static preview in Edge for the
   author's review and, after the author's approval, publishes through a pull request. Use when the
   author asks to publish the article in inbox: "pubblica l'articolo in inbox", "in inbox c'è un nuovo
@@ -38,9 +38,10 @@ for rereading.
 
 - Convert the draft's front matter to the schema of `src/content.config.ts`: `date` becomes
   `published`, the draft's `slug` key goes, tags map to `src/data/tags.ts`, `topic` reuses one in use,
-  `project` is an id from `src/data/projects.ts`, `emphasis` is a substring of each file's own title.
+  `project` is an id from `src/data/projects.ts`. A new topic needs the hue of its room in `src/data/topics.ts`, the author's
+  choice.
 - The body starts with the text, like the other articles: drop the H1, and drop an italic subtitle and
-  the horizontal rule under it (the page does not show `description`, but the layout has no lede).
+  the horizontal rule under it (the page shows `description` under the title: the subtitle usually belongs there).
 - The slug is English, at most five words, taken from the final English title, and confirmed by the
   author before the first commit; a title change before then renames the slug, the files and the image.
 - Translate from the revised text, never from the original. Offer the author three options when the
@@ -51,9 +52,9 @@ for rereading.
 - Run `pnpm check:articles` as soon as both files exist. A title or description outside its limits is
   the author's call (shorter text, the author's subtitle, or `seoTitle`): propose, do not trim silently.
 
-## 4. Hero image: the author chooses how
+## 4. The engraving: the author chooses how
 
-1. Run `site-kit:ds-images` step 2 (identity) and fill its prompt template for a new picture. Save the
+1. Run `site-kit:ds-images` step 2 (identity) with the hue of the article's topic, and fill its engraving prompt. Save the
    prompt in the session scratchpad and show it whole in the reply, in a code block the author can paste.
 2. Ask how to make it: the author generates it by hand (and says where the file is), or names a
    backend of `skills:image-gen`. Never pick a backend yourself: each one can be misconfigured, out of
@@ -65,11 +66,9 @@ for rereading.
 
 ## 5. Place the picture
 
-```bash
-node <ds-images scripts>/finish.mjs "<picture>" src/content/articles/images/<slug>.png --ratio 21:9 --width 1600 --colours 256
-```
-
-Look at the result, then write `heroAlt` in each language from what the picture shows.
+Finish it as `site-kit:ds-images` section 3 says, into `src/content/articles/images/<slug>.png`, then look at the result.
+Put it in the text of both files as an `:::engraving` block, with the centre of the yellow thing from the report, and
+write its text alternative and its caption in each language from what the picture shows.
 
 ## 6. Local review
 
