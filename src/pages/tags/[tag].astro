@@ -1,8 +1,11 @@
 ---
-import TagPage from "../../components/TagPage.astro";
-import { tagPaths } from "../../lib/site";
+import Tag from "@mrbogomips/theme/line/Tag.astro";
+import { tagLines } from "@mrbogomips/theme/line";
+import content from "../../lib/content";
 
-export const getStaticPaths = () => tagPaths("en");
+export const getStaticPaths = async () => tagLines(await content("en")).map(({ tag }) => ({ params: { tag } }));
+
+const { tag } = Astro.params;
 ---
 
-<TagPage {...Astro.props} lang="en" />
+<Tag lang="en" tag={tag} />

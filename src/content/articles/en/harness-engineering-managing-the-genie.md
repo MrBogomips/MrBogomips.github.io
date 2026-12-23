@@ -1,13 +1,10 @@
 ---
 title: 'Harness Engineering: managing the genie'
-description: "Why burning tokens doesn't depend on the LM you pick but on the system you build around it: research, plugins and good old engineering."
+description: "Why burning tokens doesn't depend on the LM but on the system built around it: research, plugins and good old engineering."
 published: 2026-12-08
 tags: [ai, claude-code, agents, harness]
 topic: 'Agentic Engineering'
-emphasis: 'managing the genie'
 project: claude-plugins
-hero: ../images/harness-engineering-managing-the-genie.png
-heroAlt: "A bearded engineer in an apron, an open book in his hand, points a pencil at a large, smiling violet genie. Risen from an oil lamp, the genie uses its four arms to turn the knobs and move the levers of a control desk with two dials, looking back at him as if confirming the instruction."
 ---
 Burning time and tokens to get mediocre code is the most common problem for anyone taking agents into production.
 
@@ -18,6 +15,10 @@ The naïve reaction is to change models. A new release comes out, the endpoint g
 :::
 
 <mark>Today the bottleneck is rarely the model.</mark> It is the orchestration, context and verification infrastructure we build around it: the **harness**.
+
+:::engraving{yellow="0.42,0.925"}
+![Engraving: an engineer in an apron holds the reins of a huge genie made of smoke; past the reins the smoke runs in order and turns a mill wheel. The lamp on the ground is yellow.](../images/harness-engineering-managing-the-genie.webp "The smoke turns a mill wheel once it runs in order.")
+:::
 
 ## The terms of the question
 

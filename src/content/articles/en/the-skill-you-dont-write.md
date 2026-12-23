@@ -1,13 +1,10 @@
 ---
 title: 'The best skill? The one you don’t write'
-description: 'I wrote a skill to decide whether a skill is worth writing. The easier it is to build, the more it matters to choose what to build.'
+description: 'A skill to decide whether a skill is worth writing. The easier it is to build, the more it matters to choose what to build.'
 published: 2026-11-29
 tags: [ai, claude-code, agents]
 topic: 'Agentic Engineering'
-emphasis: 'The one you don’t write'
 project: skill-maker
-hero: ../images/the-skill-you-dont-write.png
-heroAlt: "A bearded man at a workbench, his head resting on one hand, smiles as he sets a small violet cube into an open case of spare parts. On the bench, a mug, a loupe, a notebook with a sketch and a caliper. Beside him, a small device sends a long violet bar into an oversized machine of gears, a flywheel, hoses and a pressure gauge."
 ---
 I wrote a skill to decide whether a skill is worth writing.
 
@@ -16,6 +13,10 @@ Reading that sentence back, I realise it might be the first symptom of an agenti
 My initial idea was simple (and far from original): build something to help me create better skills, the skill of skills. Then I stopped to think about a question that, as a builder, I tend to ask myself suspiciously late:
 
 **But do I really need this skill?**
+
+:::engraving{yellow="0.5,0.94"}
+![Engraving: an inventor sits back, arms folded, in front of the plan of an absurdly elaborate machine that was never built. On the bench lies the one plain wrench that does the job, in yellow.](../images/the-skill-you-dont-write.webp "The machine stayed on paper. The wrench was enough.")
+:::
 
 Not whether it can be built: with today’s agents, an idea can turn into a directory full of Markdown in minutes. Not whether it is elegant, or comes with documentation that would make an enterprise project blush.
 

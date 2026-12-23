@@ -1,12 +1,9 @@
 ---
 title: 'Breaking-AI – The Token Cartel'
-description: 'La narco-economia cognitiva. La domanda non è più «Quanto vale questo modello?», ma «Quanto mi costa non averlo?».'
+description: 'La narco-economia cognitiva. La domanda non è più «Quanto vale questo modello?», ma «Quanto costa non averlo?».'
 published: 2026-11-08
 tags: [ai, society, culture]
 topic: 'AI & Society'
-emphasis: "The Token Cartel"
-hero: ../images/the-token-cartel.png
-heroAlt: "Un laboratorio a metà tra una raffineria e una sala server: un uomo in tuta protettiva gialla e guanti neri alza controluce un cristallo viola sopra altri cristalli viola. Alle sue spalle tre uomini osservano, uno da una balconata. Dalle vetrate, un deserto al tramonto con data center e camion."
 ---
 Mi interrogo da tempo su una curiosa contraddizione: se da un lato l'AI generativa ci rende straordinariamente produttivi, dall'altro rischia anche di renderci straordinariamente dipendenti.
 
@@ -21,6 +18,10 @@ Ho i miei pusher di fiducia, e le mie sostanze preferite. Una per scrivere, una 
 Scherzi a parte: conosco il valore di questi strumenti e non tornerei volentieri indietro. Ma proprio l'entusiasmo con cui li uso mi ha fatto notare un fenomeno interessante.
 
 <mark>E se il vero prodotto non fosse l'intelligenza artificiale, ma la nostra crescente incapacità di rinunciarvi?</mark>
+
+:::engraving{yellow="0.623,0.7"}
+![Incisione: una lunga coda di persone con la tazza vuota aspetta davanti a un solo rubinetto; accanto siede un uomo in giacca e cravatta con la mano sulla valvola. La goccia che cade è gialla.](../images/the-token-cartel.webp "Un rubinetto, una valvola e una mano sola.")
+:::
 
 ## La prossima dose è a un prompt di distanza
 

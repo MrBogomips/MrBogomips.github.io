@@ -1,0 +1,2132 @@
+{
+  "herdr-tools": [
+    {
+      "title": "herdr-tools — plugins for people with too many Herdr spaces",
+      "text": "Tools for the Herdr terminal multiplexer: a sidebar that sorts and colours spaces by customer, tabs that name themselves and waiting agents one key away.",
+      "href": "https://mrbogomips.github.io/herdr-tools/",
+      "lang": "en"
+    },
+    {
+      "title": "Install the herdr-tools plugins",
+      "text": "Install, update, pin or remove herdr-tools plugins for Herdr (Python standard library only) in one command each, and herdr-jump for macOS in one line.",
+      "href": "https://mrbogomips.github.io/herdr-tools/install/",
+      "lang": "en"
+    },
+    {
+      "title": "Space Herder: a sidebar that sorts itself",
+      "text": "Space Herder keeps Herdr's spaces sidebar sorted into groups, gives every space for a customer the same colour, and adds dialogs that preview the result.",
+      "href": "https://mrbogomips.github.io/herdr-tools/space-herder/",
+      "lang": "en"
+    },
+    {
+      "title": "auto-tab-name: Herdr tabs that name themselves",
+      "text": "auto-tab-name names each Herdr tab after its pane's folder, repository or branch, follows coding agents into worktrees, and leaves manually named tabs alone.",
+      "href": "https://mrbogomips.github.io/herdr-tools/auto-tab-name/",
+      "lang": "en"
+    },
+    {
+      "title": "herdr-jump: waiting agents, one key away",
+      "text": "herdr-jump is a Hammerspoon Spoon for macOS: one key lists your Herdr agents, blocked first, and the menu bar counts those waiting. No plugin needed.",
+      "href": "https://mrbogomips.github.io/herdr-tools/herdr-jump/",
+      "lang": "en"
+    },
+    {
+      "title": "herdr-tools — plugin per chi ha troppi spazi in Herdr",
+      "text": "Strumenti per il multiplexer di terminale Herdr: barra che ordina e colora gli spazi per cliente, schede con nome automatico e agenti in attesa a un tasto.",
+      "href": "https://mrbogomips.github.io/herdr-tools/it/",
+      "lang": "it"
+    },
+    {
+      "title": "Installare i plugin di herdr-tools",
+      "text": "Installa, aggiorna, fissa o rimuovi i plugin di herdr-tools per Herdr (solo libreria standard di Python) con un comando ciascuno, e herdr-jump in una riga.",
+      "href": "https://mrbogomips.github.io/herdr-tools/it/install/",
+      "lang": "it"
+    },
+    {
+      "title": "Space Herder: una barra che si ordina da sola",
+      "text": "Space Herder ordina in gruppi la barra degli spazi di Herdr, assegna lo stesso colore a tutti gli spazi di un cliente e offre finestre con anteprima.",
+      "href": "https://mrbogomips.github.io/herdr-tools/it/space-herder/",
+      "lang": "it"
+    },
+    {
+      "title": "auto-tab-name: nomi per le schede di Herdr",
+      "text": "auto-tab-name dà a ogni scheda di Herdr il nome di cartella, repository o branch del pannello, segue gli agenti nelle worktree e non tocca i tuoi nomi.",
+      "href": "https://mrbogomips.github.io/herdr-tools/it/auto-tab-name/",
+      "lang": "it"
+    },
+    {
+      "title": "herdr-jump: gli agenti in attesa, a un tasto",
+      "text": "herdr-jump, uno Spoon di Hammerspoon per macOS: elenca con un tasto gli agenti di Herdr (prima i bloccati) e conta nella barra dei menu quelli in attesa.",
+      "href": "https://mrbogomips.github.io/herdr-tools/it/herdr-jump/",
+      "lang": "it"
+    }
+  ],
+  "agent-orchestration": [
+    {
+      "title": "agent-orchestration — two plugins for Claude Code",
+      "text": "session-hub and model-router: two Claude Code plugins for teams that have outgrown a single session in a single repository.",
+      "href": "https://mrbogomips.github.io/agent-orchestration/",
+      "lang": "en"
+    },
+    {
+      "title": "Concepts",
+      "text": "Why one session is not enough, and the ideas behind session-hub and model-router: hub, master, child sessions, scope, routing, and measurement.",
+      "href": "https://mrbogomips.github.io/agent-orchestration/concept/",
+      "lang": "en"
+    },
+    {
+      "title": "Ways of working",
+      "text": "One person wearing two hats, AI pair programming, and an AI-mediated product team: how session-hub changes the way people work together.",
+      "href": "https://mrbogomips.github.io/agent-orchestration/scenarios/",
+      "lang": "en"
+    },
+    {
+      "title": "Quickstart",
+      "text": "Install the plugins, set up a hub, start your first child sessions, and see your first routing decisions.",
+      "href": "https://mrbogomips.github.io/agent-orchestration/quickstart/",
+      "lang": "en"
+    },
+    {
+      "title": "session-hub",
+      "text": "A master session leads multiple child sessions in parallel, one per repository, each with its own write root.",
+      "href": "https://mrbogomips.github.io/agent-orchestration/session-hub/",
+      "lang": "en"
+    },
+    {
+      "title": "model-router",
+      "text": "How model-router picks a model and effort level for every subagent, how the judge works, and how quality is measured.",
+      "href": "https://mrbogomips.github.io/agent-orchestration/model-router/",
+      "lang": "en"
+    },
+    {
+      "title": "Architecture",
+      "text": "How the two plugins are built: components, flows, child session boundary, grid, judge, and state on disk.",
+      "href": "https://mrbogomips.github.io/agent-orchestration/architecture/",
+      "lang": "en"
+    },
+    {
+      "title": "Changelog",
+      "text": "What changed in each release of session-hub and model-router. Each plugin has its own version; releases are listed newest first.",
+      "href": "https://mrbogomips.github.io/agent-orchestration/changelog/",
+      "lang": "en"
+    },
+    {
+      "title": "agent-orchestration — due plugin per Claude Code",
+      "text": "session-hub e model-router: due plugin per Claude Code pensati per i team a cui una sola sessione in un solo repository sta stretta.",
+      "href": "https://mrbogomips.github.io/agent-orchestration/it/",
+      "lang": "it"
+    },
+    {
+      "title": "Concetti di base",
+      "text": "Perché una sola sessione non basta e le idee alla base di session-hub e model-router: hub, master, sessioni figlie, scope, routing e misurazione.",
+      "href": "https://mrbogomips.github.io/agent-orchestration/it/concept/",
+      "lang": "it"
+    },
+    {
+      "title": "Modi di lavorare",
+      "text": "Una persona con due ruoli, pair programming con l'IA e un team di prodotto mediato dall'IA: come session-hub cambia il modo di lavorare insieme.",
+      "href": "https://mrbogomips.github.io/agent-orchestration/it/scenarios/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida rapida",
+      "text": "Installa i plugin, configura un hub, avvia le prime sessioni figlie e osserva le prime decisioni di routing.",
+      "href": "https://mrbogomips.github.io/agent-orchestration/it/quickstart/",
+      "lang": "it"
+    },
+    {
+      "title": "session-hub",
+      "text": "Una sessione master guida più sessioni figlie in parallelo, una per repository, ciascuna con la propria radice di scrittura.",
+      "href": "https://mrbogomips.github.io/agent-orchestration/it/session-hub/",
+      "lang": "it"
+    },
+    {
+      "title": "model-router",
+      "text": "Come model-router sceglie modello ed effort per ogni subagent, come funziona il judge e come si misura la qualità.",
+      "href": "https://mrbogomips.github.io/agent-orchestration/it/model-router/",
+      "lang": "it"
+    },
+    {
+      "title": "Architettura",
+      "text": "Come sono costruiti i due plugin: componenti, flussi, perimetro delle sessioni figlie, griglia, judge e stato su disco.",
+      "href": "https://mrbogomips.github.io/agent-orchestration/it/architecture/",
+      "lang": "it"
+    }
+  ],
+  "skills": [
+    {
+      "title": "skills — general-purpose skills for coding agents",
+      "text": "Small skills for daily work with coding agents: finish with evidence, hand off work, settle decisions first, and have a second model check your text.",
+      "href": "https://mrbogomips.github.io/skills/",
+      "lang": "en"
+    },
+    {
+      "title": "Install and use the skills",
+      "text": "Install the skills in any coding agent with the skills CLI, or in Claude Code as plugins from the mrbogomips marketplace.",
+      "href": "https://mrbogomips.github.io/skills/install/",
+      "lang": "en"
+    },
+    {
+      "title": "Workflows: skills that work in sequence",
+      "text": "Sequences of skills that work well together across plugins: writing an article, shaping a design, creating a skill, closing a session.",
+      "href": "https://mrbogomips.github.io/skills/workflows/",
+      "lang": "en"
+    },
+    {
+      "title": "skills plugin: standalone agent skills",
+      "text": "General-purpose skills for coding agents: session handoff, pause and close, plan stress-testing, shared AGENTS.md files, ghost-writing, web research…",
+      "href": "https://mrbogomips.github.io/skills/plugins/skills/",
+      "lang": "en"
+    },
+    {
+      "title": "handoff skill (skills plugin)",
+      "text": "Writes a handoff prompt that lets another agent session or a colleague continue a piece of work, with a patch or a zip for the material they cannot reach.",
+      "href": "https://mrbogomips.github.io/skills/plugins/skills/handoff/",
+      "lang": "en"
+    },
+    {
+      "title": "done skill (skills plugin)",
+      "text": "Checks on evidence whether a work session meets its Definition of Done, then tidies up temporary files, merged branches, the local integration branch and the…",
+      "href": "https://mrbogomips.github.io/skills/plugins/skills/done/",
+      "lang": "en"
+    },
+    {
+      "title": "pause skill (skills plugin)",
+      "text": "Pauses agentic work so that nothing runs or spends tokens while you are away, writes a checkpoint, and resumes the work later in the same session.",
+      "href": "https://mrbogomips.github.io/skills/plugins/skills/pause/",
+      "lang": "en"
+    },
+    {
+      "title": "tldr skill (skills plugin)",
+      "text": "Summarizes a reply in one fixed format, attention first, and can keep it as a footer on later long replies.",
+      "href": "https://mrbogomips.github.io/skills/plugins/skills/tldr/",
+      "lang": "en"
+    },
+    {
+      "title": "pr-status skill (skills plugin)",
+      "text": "Prints the live status of several pull requests at once, one line each with a status emoji, read from GitHub when you ask.",
+      "href": "https://mrbogomips.github.io/skills/plugins/skills/pr-status/",
+      "lang": "en"
+    },
+    {
+      "title": "maieutic skill (skills plugin)",
+      "text": "Interviews you about a plan or decision in short rounds of questions with recommended answers, and logs what you decided and what you discarded.",
+      "href": "https://mrbogomips.github.io/skills/plugins/skills/maieutic/",
+      "lang": "en"
+    },
+    {
+      "title": "solution-shaping skill (skills plugin)",
+      "text": "Designs a solution with you from an idea or a draft, level by level, in a design folder on disk; you keep scope and decisions.",
+      "href": "https://mrbogomips.github.io/skills/plugins/skills/solution-shaping/",
+      "lang": "en"
+    },
+    {
+      "title": "ghost-writer skill (skills plugin)",
+      "text": "Works with you like a ghost writer on a blog post, article, essay or short story you will publish as your own, settling what it is for before drafting it.",
+      "href": "https://mrbogomips.github.io/skills/plugins/skills/ghost-writer/",
+      "lang": "en"
+    },
+    {
+      "title": "optimize-agents-md skill (skills plugin)",
+      "text": "Slims down and restructures a project's AGENTS.md and CLAUDE.md without changing what they tell agents, with every change proposed as a diff you approve.",
+      "href": "https://mrbogomips.github.io/skills/plugins/skills/optimize-agents-md/",
+      "lang": "en"
+    },
+    {
+      "title": "gemini-web-research skill (skills plugin)",
+      "text": "Delegates web research to parallel Gemini workers through the agy CLI and returns an answer in which every fact was checked against the pages the workers read.",
+      "href": "https://mrbogomips.github.io/skills/plugins/skills/gemini-web-research/",
+      "lang": "en"
+    },
+    {
+      "title": "image-gen skill (skills plugin)",
+      "text": "Generates or edits raster images and saves them to a path, through the codex CLI on your Codex quota or, when you ask, the Google Gemini API on your key.",
+      "href": "https://mrbogomips.github.io/skills/plugins/skills/image-gen/",
+      "lang": "en"
+    },
+    {
+      "title": "gemini-translate skill (skills plugin)",
+      "text": "Translates text and Markdown files with Google Gemini into any language, in the register you choose, keeping code, links and placeholders intact.",
+      "href": "https://mrbogomips.github.io/skills/plugins/skills/gemini-translate/",
+      "lang": "en"
+    },
+    {
+      "title": "editorial-review skill (skills plugin)",
+      "text": "Has a second model revise your text or file as an editor, through agy, Claude Code or codex on your machine, fitted to purpose, audience and language, with…",
+      "href": "https://mrbogomips.github.io/skills/plugins/skills/editorial-review/",
+      "lang": "en"
+    },
+    {
+      "title": "kaizen plugin: session retrospectives",
+      "text": "Retrospective of a Claude Code session that links its errors, reworks and ambiguities to the skill, rule or setting behind each and applies only the small…",
+      "href": "https://mrbogomips.github.io/skills/plugins/kaizen/",
+      "lang": "en"
+    },
+    {
+      "title": "kaizen skill (kaizen plugin)",
+      "text": "Reviews the current Claude Code session and turns its errors, reworks and ambiguities into small fixes to the project's own files, applied only for the items…",
+      "href": "https://mrbogomips.github.io/skills/plugins/kaizen/kaizen/",
+      "lang": "en"
+    },
+    {
+      "title": "personal-voice plugin: write in your voice",
+      "text": "Keeps a profile of how you write, learns it from your revisions and your own texts, and applies it when Claude writes documents, emails and messages for you.",
+      "href": "https://mrbogomips.github.io/skills/plugins/personal-voice/",
+      "lang": "en"
+    },
+    {
+      "title": "voice-write skill (personal-voice plugin)",
+      "text": "Applies the tone and lexicon rules you approved in your voice profile when Claude writes documents, emails, messages and posts you will send as your own.",
+      "href": "https://mrbogomips.github.io/skills/plugins/personal-voice/voice-write/",
+      "lang": "en"
+    },
+    {
+      "title": "voice-learn skill (personal-voice plugin)",
+      "text": "Records how you write, from your revisions of Claude's drafts and from texts you wrote yourself, as observations that wait for your review in your voice…",
+      "href": "https://mrbogomips.github.io/skills/plugins/personal-voice/voice-learn/",
+      "lang": "en"
+    },
+    {
+      "title": "voice-maintain skill (personal-voice plugin)",
+      "text": "Reviews your voice profile on request, proposes which observations become rules and what to merge or remove, and switches a project store between personal and…",
+      "href": "https://mrbogomips.github.io/skills/plugins/personal-voice/voice-maintain/",
+      "lang": "en"
+    },
+    {
+      "title": "skill-maker plugin: skills that hold up",
+      "text": "Claude Code plugin that decides by trial whether a new skill should exist, checks skills and plugins against one rulebook, audits collections, and checks or…",
+      "href": "https://mrbogomips.github.io/skills/plugins/skill-maker/",
+      "lang": "en"
+    },
+    {
+      "title": "skill-new skill (skill-maker plugin)",
+      "text": "Decides by trial whether a new skill should exist, then gets it written thin with the official authoring tools.",
+      "href": "https://mrbogomips.github.io/skills/plugins/skill-maker/skill-new/",
+      "lang": "en"
+    },
+    {
+      "title": "skill-check skill (skill-maker plugin)",
+      "text": "Checks one skill or plugin against skill-maker's authoring rulebook and fixes only the findings you approve by ID.",
+      "href": "https://mrbogomips.github.io/skills/plugins/skill-maker/skill-check/",
+      "lang": "en"
+    },
+    {
+      "title": "skill-audit skill (skill-maker plugin)",
+      "text": "Audits a folder of skills or plugins and gives each skill a keep, improve, merge or retire verdict, without changing anything.",
+      "href": "https://mrbogomips.github.io/skills/plugins/skill-maker/skill-audit/",
+      "lang": "en"
+    },
+    {
+      "title": "skill-readme skill (skill-maker plugin)",
+      "text": "Checks and drafts the public README of a Claude Code plugin and of each skill it ships, against one fixed section contract.",
+      "href": "https://mrbogomips.github.io/skills/plugins/skill-maker/skill-readme/",
+      "lang": "en"
+    },
+    {
+      "title": "skills — skill di uso generale per agenti di coding",
+      "text": "Piccole skill per il lavoro quotidiano con agenti di coding: chiudere una sessione con prove, passare le consegne, decidere prima e far rivedere i testi.",
+      "href": "https://mrbogomips.github.io/skills/it/",
+      "lang": "it"
+    },
+    {
+      "title": "Installare e usare le skill",
+      "text": "Installa le skill in qualsiasi agente di coding con la CLI skills, o in Claude Code come plugin dal marketplace mrbogomips.",
+      "href": "https://mrbogomips.github.io/skills/it/install/",
+      "lang": "it"
+    },
+    {
+      "title": "Workflow: skill da usare in sequenza",
+      "text": "Sequenze di skill che funzionano bene insieme tra plugin diversi: scrivere un articolo, progettare, creare una skill, chiudere una sessione.",
+      "href": "https://mrbogomips.github.io/skills/it/workflows/",
+      "lang": "it"
+    },
+    {
+      "title": "plugin skills: skill autonome per agenti",
+      "text": "Skill di uso generale per agenti di coding: passaggio di consegne della sessione, pausa e chiusura, verifica della tenuta dei piani, file AGENTS.md condivisi…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/",
+      "lang": "it"
+    },
+    {
+      "title": "skill handoff (plugin skills)",
+      "text": "Scrive un prompt per il passaggio di consegne che permette a un'altra sessione dell'agente o a un collega di proseguire un lavoro, con una patch o uno zip per…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/handoff/",
+      "lang": "it"
+    },
+    {
+      "title": "skill done (plugin skills)",
+      "text": "Verifica in base a prove se una sessione di lavoro soddisfa la Definition of Done, poi sistema i file temporanei, i branch già uniti, il branch di…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/done/",
+      "lang": "it"
+    },
+    {
+      "title": "skill pause (plugin skills)",
+      "text": "Mette in pausa il lavoro dell'agente perché nulla resti in esecuzione o consumi token mentre non ci sei, scrive un checkpoint e riprende più tardi nella…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/pause/",
+      "lang": "it"
+    },
+    {
+      "title": "skill tldr (plugin skills)",
+      "text": "Riassume una risposta in un formato fisso, dando priorità a ciò che richiede attenzione, e può mantenerlo attivo come footer nelle risposte lunghe successive.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/tldr/",
+      "lang": "it"
+    },
+    {
+      "title": "skill pr-status (plugin skills)",
+      "text": "Stampa lo stato in tempo reale di più pull request alla volta, una per riga con un'emoji, leggendolo da GitHub quando lo chiedi.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/pr-status/",
+      "lang": "it"
+    },
+    {
+      "title": "skill maieutic (plugin skills)",
+      "text": "Ti intervista su un piano o una decisione in brevi cicli di domande con risposta consigliata e registra cosa hai deciso e cosa hai scartato.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/maieutic/",
+      "lang": "it"
+    },
+    {
+      "title": "skill solution-shaping (plugin skills)",
+      "text": "Progetta con te una soluzione a partire da un'idea o da una bozza, un livello alla volta, salvandola in una cartella di progetto su disco; il perimetro e le…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/solution-shaping/",
+      "lang": "it"
+    },
+    {
+      "title": "skill ghost-writer (plugin skills)",
+      "text": "Collabora con te come un ghostwriter alla stesura di un post per il blog, un articolo, un saggio o un racconto da pubblicare a tuo nome, definendone lo scopo…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/ghost-writer/",
+      "lang": "it"
+    },
+    {
+      "title": "skill optimize-agents-md (plugin skills)",
+      "text": "Snellisce e ristruttura i file AGENTS.md e CLAUDE.md di un progetto senza alterare le indicazioni per gli agenti; propone ogni modifica come diff da approvare.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/optimize-agents-md/",
+      "lang": "it"
+    },
+    {
+      "title": "skill gemini-web-research (plugin skills)",
+      "text": "Delega la ricerca web a worker Gemini in parallelo tramite la CLI agy e restituisce una risposta con ogni fatto verificato sulle pagine lette dai worker.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/gemini-web-research/",
+      "lang": "it"
+    },
+    {
+      "title": "skill image-gen (plugin skills)",
+      "text": "Genera o modifica immagini raster e le salva nel percorso indicato, usando la CLI codex con la tua quota Codex oppure, quando lo chiedi, l'API Google Gemini…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/image-gen/",
+      "lang": "it"
+    },
+    {
+      "title": "skill gemini-translate (plugin skills)",
+      "text": "Traduce testo e file Markdown con Google Gemini in qualsiasi lingua e nel registro scelto, lasciando intatti codice, link e segnaposto.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/gemini-translate/",
+      "lang": "it"
+    },
+    {
+      "title": "skill editorial-review (plugin skills)",
+      "text": "Fa rivedere il tuo testo o file a un secondo modello nel ruolo di editor, tramite agy, Claude Code o codex sulla tua macchina, adattando la revisione a scopo…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/editorial-review/",
+      "lang": "it"
+    },
+    {
+      "title": "plugin kaizen: retrospettive di sessione",
+      "text": "Retrospettiva di una sessione di Claude Code che riconduce errori, rilavorazioni e ambiguità alla skill, alla regola o all'impostazione da cui derivano e…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/kaizen/",
+      "lang": "it"
+    },
+    {
+      "title": "skill kaizen (plugin kaizen)",
+      "text": "Esamina la sessione corrente di Claude Code e trasforma errori, rilavorazioni e ambiguità in piccole correzioni ai file del progetto, ma applica solo gli…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/kaizen/kaizen/",
+      "lang": "it"
+    },
+    {
+      "title": "plugin personal-voice: scrivi con la tua voce",
+      "text": "Mantiene un profilo di come scrivi, lo costruisce dalle tue revisioni e dai tuoi testi e lo applica quando Claude scrive documenti, email e messaggi per te.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/personal-voice/",
+      "lang": "it"
+    },
+    {
+      "title": "skill voice-write (plugin personal-voice)",
+      "text": "Applica le regole di tono e lessico approvate nel tuo profilo di voce quando Claude scrive documenti, email, messaggi e post che invierai a tuo nome.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/personal-voice/voice-write/",
+      "lang": "it"
+    },
+    {
+      "title": "skill voice-learn (plugin personal-voice)",
+      "text": "Registra come scrivi, a partire dalle revisioni delle bozze di Claude e dai testi scritti in autonomia, salvando nel profilo di voce osservazioni in attesa…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/personal-voice/voice-learn/",
+      "lang": "it"
+    },
+    {
+      "title": "skill voice-maintain (plugin personal-voice)",
+      "text": "Rivede il profilo di voce quando lo chiedi, propone quali osservazioni trasformare in regole e cosa unire o rimuovere, e fa passare l'archivio di un progetto…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/personal-voice/voice-maintain/",
+      "lang": "it"
+    },
+    {
+      "title": "plugin skill-maker: skill che reggono alla prova",
+      "text": "Plugin per Claude Code che stabilisce con una prova pratica se una nuova skill debba esistere, verifica skill e plugin secondo un unico regolamento, esamina…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skill-maker/",
+      "lang": "it"
+    },
+    {
+      "title": "skill skill-new (plugin skill-maker)",
+      "text": "Verifica alla prova dei fatti se una nuova skill debba esistere, poi la fa scrivere ridotta all'essenziale con gli strumenti ufficiali di creazione.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skill-maker/skill-new/",
+      "lang": "it"
+    },
+    {
+      "title": "skill skill-check (plugin skill-maker)",
+      "text": "Controlla una skill o un plugin in base al regolamento di scrittura di skill-maker e risolve solo i rilievi che approvi per ID.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skill-maker/skill-check/",
+      "lang": "it"
+    },
+    {
+      "title": "skill skill-audit (plugin skill-maker)",
+      "text": "Esamina una cartella di skill o plugin e assegna a ogni skill un verdetto (mantenere, migliorare, unire o ritirare), senza modificare nulla.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skill-maker/skill-audit/",
+      "lang": "it"
+    },
+    {
+      "title": "skill skill-readme (plugin skill-maker)",
+      "text": "Verifica e prepara la bozza del README pubblico di un plugin di Claude Code e di ogni skill che include, secondo un contratto fisso per le sezioni.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/skill-maker/skill-readme/",
+      "lang": "it"
+    }
+  ],
+  "eng-skills": [
+    {
+      "title": "eng-skills — engineering skills for Claude Code",
+      "text": "A Claude Code plugin to help your agents write documentation that fits its readers, preserves technical facts and keeps up with the code.",
+      "href": "https://mrbogomips.github.io/eng-skills/",
+      "lang": "en"
+    },
+    {
+      "title": "Install and configure eng-skills",
+      "text": "Install the whole plugin: adr hands register reviews to the adr-reviewer agent, ddd-architect hands reviews to ddd-reviewer and decisions to adr,…",
+      "href": "https://mrbogomips.github.io/eng-skills/setup/",
+      "lang": "en"
+    },
+    {
+      "title": "adr skill for Claude Code",
+      "text": "Writes architecture decision records in the project's own template, or in a fixed structure when there is none, and keeps the register clean:",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/adr/",
+      "lang": "en"
+    },
+    {
+      "title": "api-design skill for Claude Code",
+      "text": "Keeps a REST service's contract as one committed OpenAPI file, generated from the code, and guards it in CI:",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/api-design/",
+      "lang": "en"
+    },
+    {
+      "title": "cicd-pipelines skill",
+      "text": "This skill is moving to delivery, in the ops-skills plugin. It stays here at least through 0.14, and the version that removes it will be announced in the…",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/cicd-pipelines/",
+      "lang": "en"
+    },
+    {
+      "title": "clean-architecture skill",
+      "text": "Reviews the architecture around a domain or a CRUD codebase against rules with fixed severities:",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/clean-architecture/",
+      "lang": "en"
+    },
+    {
+      "title": "ddd-architect skill",
+      "text": "Designs domain-driven architectures, from the bounded contexts of a system to the aggregates of one module, and reviews existing code against a catalogue of…",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/ddd-architect/",
+      "lang": "en"
+    },
+    {
+      "title": "design-simplifier skill",
+      "text": "A separate reviewer looks for what a design can do without: parts no requirement needs, parts bigger than their load, facts kept twice, long setups, files…",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/design-simplifier/",
+      "lang": "en"
+    },
+    {
+      "title": "docs-impact skill",
+      "text": "Checks, before a branch is delivered, whether its code changes affect the public documentation:",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/docs-impact/",
+      "lang": "en"
+    },
+    {
+      "title": "domain-kb-read skill",
+      "text": "Consults the entries of the domain knowledge base and holds them against the code.",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/domain-kb-read/",
+      "lang": "en"
+    },
+    {
+      "title": "domain-kb-write skill",
+      "text": "Writes down what is learned about the business, in entries that people, agents and scripts find again:",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/domain-kb-write/",
+      "lang": "en"
+    },
+    {
+      "title": "integration-design skill",
+      "text": "Settles how data moves between the parts of a system and to the systems around it, and keeps the answer in one file:",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/integration-design/",
+      "lang": "en"
+    },
+    {
+      "title": "persistence-design skill",
+      "text": "Settles how a system stores its data and keeps the answer in one file:",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/persistence-design/",
+      "lang": "en"
+    },
+    {
+      "title": "technical-writing skill",
+      "text": "Writes, revises, translates and reviews technical text for the reader it ends up with:",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/technical-writing/",
+      "lang": "en"
+    },
+    {
+      "title": "test-strategy skill",
+      "text": "Settles how a project tests and keeps the answer in one file with fixed keys.",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/test-strategy/",
+      "lang": "en"
+    },
+    {
+      "title": "adr-reviewer agent",
+      "text": "The adr-reviewer agent of eng-skills. Use to review a whole register of architecture decision records, read-only, in its own context:",
+      "href": "https://mrbogomips.github.io/eng-skills/agents/adr-reviewer/",
+      "lang": "en"
+    },
+    {
+      "title": "api-reviewer agent",
+      "text": "The api-reviewer agent of eng-skills. Use to review a service's HTTP API and messages against their contracts, read-only in its own context:",
+      "href": "https://mrbogomips.github.io/eng-skills/agents/api-reviewer/",
+      "lang": "en"
+    },
+    {
+      "title": "clean-architecture-reviewer agent",
+      "text": "The clean-architecture-reviewer agent of eng-skills. Use to review a codebase or module against clean architecture, application-layer and SOLID rules,…",
+      "href": "https://mrbogomips.github.io/eng-skills/agents/clean-architecture-reviewer/",
+      "lang": "en"
+    },
+    {
+      "title": "ddd-reviewer agent",
+      "text": "The ddd-reviewer agent of eng-skills. Use to review a codebase or module against domain-driven design and CQRS rules, read-only, in its own context:",
+      "href": "https://mrbogomips.github.io/eng-skills/agents/ddd-reviewer/",
+      "lang": "en"
+    },
+    {
+      "title": "documentation-reviewer agent",
+      "text": "A read-only subagent that reviews documentation independently of the writer and returns findings ranked by severity, leaks first, each with a fix.",
+      "href": "https://mrbogomips.github.io/eng-skills/agents/documentation-reviewer/",
+      "lang": "en"
+    },
+    {
+      "title": "documentation-writer agent",
+      "text": "A subagent that runs a scoped documentation pass in its own context: a module's public API, a guide section, release notes or comments after a change.",
+      "href": "https://mrbogomips.github.io/eng-skills/agents/documentation-writer/",
+      "lang": "en"
+    },
+    {
+      "title": "project-reviewer agent",
+      "text": "The project-reviewer agent of eng-skills. Reviews a project, a design or a branch against the rule catalog of one skill, read-only, in its own context.",
+      "href": "https://mrbogomips.github.io/eng-skills/agents/project-reviewer/",
+      "lang": "en"
+    },
+    {
+      "title": "simplicity-reviewer agent",
+      "text": "The simplicity-reviewer agent of eng-skills. Use to challenge a design, a specification, a plan or a file layout before it is built, read-only, in its own…",
+      "href": "https://mrbogomips.github.io/eng-skills/agents/simplicity-reviewer/",
+      "lang": "en"
+    },
+    {
+      "title": "test-reviewer agent",
+      "text": "The test-reviewer agent of eng-skills. Use to review the tests of a change or of a project against the strategy the project declares, in its own context:",
+      "href": "https://mrbogomips.github.io/eng-skills/agents/test-reviewer/",
+      "lang": "en"
+    },
+    {
+      "title": "delivery skill for Claude Code",
+      "text": "Designs, speeds up, describes and reviews CI/CD pipelines, GitHub Actions first.",
+      "href": "https://mrbogomips.github.io/eng-skills/ops-skills/skills/delivery/",
+      "lang": "en"
+    },
+    {
+      "title": "environments skill",
+      "text": "Settles the platform choices of a project, with their monthly cost, and leaves checks that compare what the code reads with what each environment gives.",
+      "href": "https://mrbogomips.github.io/eng-skills/ops-skills/skills/environments/",
+      "lang": "en"
+    },
+    {
+      "title": "incident-readiness skill",
+      "text": "Prepares the people an alarm wakes, and turns an incident that is over into actions somebody owns.",
+      "href": "https://mrbogomips.github.io/eng-skills/ops-skills/skills/incident-readiness/",
+      "lang": "en"
+    },
+    {
+      "title": "observability skill",
+      "text": "Sets up logs, correlation, metrics and service objectives for one or more services, and leaves checks that keep them true.",
+      "href": "https://mrbogomips.github.io/eng-skills/ops-skills/skills/observability/",
+      "lang": "en"
+    },
+    {
+      "title": "performance-engineering skill",
+      "text": "Decides how fast each thing has to be, measures it under the load of the busiest moment, and makes it faster one proven change at a time.",
+      "href": "https://mrbogomips.github.io/eng-skills/ops-skills/skills/performance-engineering/",
+      "lang": "en"
+    },
+    {
+      "title": "release-rollout skill",
+      "text": "Decides who gets a new version first, what stops it and how it is taken back, and keeps the feature flags in order.",
+      "href": "https://mrbogomips.github.io/eng-skills/ops-skills/skills/release-rollout/",
+      "lang": "en"
+    },
+    {
+      "title": "resilience skill for Claude Code",
+      "text": "Repairs and prevents outages, settles backups, restores and how long data is kept, and leaves two checks that compare the project with what was decided.",
+      "href": "https://mrbogomips.github.io/eng-skills/ops-skills/skills/resilience/",
+      "lang": "en"
+    },
+    {
+      "title": "delivery-reviewer agent",
+      "text": "The delivery-reviewer agent of ops-skills. Reviews, read-only and in its own context, one scope of a repository against that scope's rules:",
+      "href": "https://mrbogomips.github.io/eng-skills/ops-skills/agents/delivery-reviewer/",
+      "lang": "en"
+    },
+    {
+      "title": "access-control skill",
+      "text": "Every operation of a service says which permission it needs, a committed inventory shows who can call what, and every permission has a test in which it is…",
+      "href": "https://mrbogomips.github.io/eng-skills/sec-skills/skills/access-control/",
+      "lang": "en"
+    },
+    {
+      "title": "data-protection skill",
+      "text": "Every field of the data model is in a committed census: personal ones with a class, a purpose and a retention time, the others listed as not personal.",
+      "href": "https://mrbogomips.github.io/eng-skills/sec-skills/skills/data-protection/",
+      "lang": "en"
+    },
+    {
+      "title": "supply-chain skill",
+      "text": "Lists what a .NET, Maven or Gradle project depends on (version, source, license, where each is declared), and checks in CI that versions are fixed and package…",
+      "href": "https://mrbogomips.github.io/eng-skills/sec-skills/skills/supply-chain/",
+      "lang": "en"
+    },
+    {
+      "title": "threat-modeling skill",
+      "text": "The skill keeps a product's threat model in one file: where outside data gets in, text an AI agent reads included, what could go wrong, which invariant in the…",
+      "href": "https://mrbogomips.github.io/eng-skills/sec-skills/skills/threat-modeling/",
+      "lang": "en"
+    },
+    {
+      "title": "security-design-reviewer agent",
+      "text": "The security-design-reviewer agent of sec-skills. Use to review a project against the security rules it adopted, read-only, in its own context:",
+      "href": "https://mrbogomips.github.io/eng-skills/sec-skills/agents/security-design-reviewer/",
+      "lang": "en"
+    },
+    {
+      "title": "ui-check skill for Claude Code",
+      "text": "Runs the two levels of checks that ui-setup installs: a fast one before a change is done, a slow one in CI.",
+      "href": "https://mrbogomips.github.io/eng-skills/ui-skills/skills/ui-check/",
+      "lang": "en"
+    },
+    {
+      "title": "ui-feature skill for Claude Code",
+      "text": "Builds a page, a form or a list from the components of your kit. You get a list of the states users can see, for a person to approve, then the screen with a…",
+      "href": "https://mrbogomips.github.io/eng-skills/ui-skills/skills/ui-feature/",
+      "lang": "en"
+    },
+    {
+      "title": "ui-kit skill for Claude Code",
+      "text": "Adds a component to your kit, or changes how an existing one behaves. You get a short proposal to approve, a contract of what the component does, and the…",
+      "href": "https://mrbogomips.github.io/eng-skills/ui-skills/skills/ui-kit/",
+      "lang": "en"
+    },
+    {
+      "title": "ui-prototype skill",
+      "text": "Lets people try two or three versions of a flow on a clickable grey page before anyone builds it, and records who decides and when the trial ends.",
+      "href": "https://mrbogomips.github.io/eng-skills/ui-skills/skills/ui-prototype/",
+      "lang": "en"
+    },
+    {
+      "title": "ui-setup skill for Claude Code",
+      "text": "Installs the checks that keep an interface consistent, one step at a time, on a new project or on one that has already drifted.",
+      "href": "https://mrbogomips.github.io/eng-skills/ui-skills/skills/ui-setup/",
+      "lang": "en"
+    },
+    {
+      "title": "ui-tokens skill for Claude Code",
+      "text": "Changes a color, a spacing, a radius or a theme in the token files that define them, and rebuilds the style sheets that use it.",
+      "href": "https://mrbogomips.github.io/eng-skills/ui-skills/skills/ui-tokens/",
+      "lang": "en"
+    },
+    {
+      "title": "ui-reviewer agent",
+      "text": "The ui-reviewer agent of ui-skills. Use on a pull request of a frontend project that adds or changes kit components, feature screens or their state matrices,…",
+      "href": "https://mrbogomips.github.io/eng-skills/ui-skills/agents/ui-reviewer/",
+      "lang": "en"
+    },
+    {
+      "title": "eng-skills — skill di ingegneria per Claude Code",
+      "text": "Un plugin per Claude Code che aiuta i tuoi agenti a scrivere documentazione adatta a chi la legge, tecnicamente accurata e al passo con il codice.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill adr: registri delle decisioni",
+      "text": "Scrive gli ADR nel modello del progetto e tiene pulito il registro: archivio per le decisioni superate e un indice di una riga per ADR.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/adr/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill clean-architecture: architettura pulita",
+      "text": "Rivede l'architettura applicativa (regola di dipendenza, SOLID) e orienta il nuovo codice lontano dagli anti-pattern della casa.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/clean-architecture/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill ddd-architect: architetture domain-driven",
+      "text": "Progetta architetture domain-driven, dai bounded context agli aggregati, e rivede il codice con un catalogo di regole DDD in report confrontabili.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/ddd-architect/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill docs-impact: impatto sulla documentazione",
+      "text": "Prima della consegna di un branch, indica quali sezioni della documentazione pubblica le sue modifiche rendono errate, incomplete o irraggiungibili.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/docs-impact/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill technical-writing: testi tecnici chiari",
+      "text": "Scrive, rivede e controlla testi tecnici per il pubblico di ciascuno: commenti doc, API, manuali, note di rilascio, senza far trapelare ID di progetto.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/technical-writing/",
+      "lang": "it"
+    },
+    {
+      "title": "Agente documentation-reviewer",
+      "text": "Un subagent in sola lettura che rivede la documentazione senza averla scritta: rilievi per gravità, prima le fughe di informazioni, ognuno con la correzione.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/agents/documentation-reviewer/",
+      "lang": "it"
+    },
+    {
+      "title": "Agente documentation-writer",
+      "text": "Un subagent che svolge nel proprio contesto un lavoro di documentazione circoscritto: l'API pubblica di un modulo, una guida o i commenti dopo una modifica.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/agents/documentation-writer/",
+      "lang": "it"
+    }
+  ],
+  "pm-skills": [
+    {
+      "title": "pm-skills — project management skills for Claude Code",
+      "text": "pm-skills keeps project state in small registers under git and drafts recurring project documents from them. Nothing changes without your approval.",
+      "href": "https://mrbogomips.github.io/pm-skills/",
+      "lang": "en"
+    },
+    {
+      "title": "Install and get started",
+      "text": "Install pm-skills from the mrbogomips marketplace, set up a project's registers and start using the skills in your own words.",
+      "href": "https://mrbogomips.github.io/pm-skills/start/",
+      "lang": "en"
+    },
+    {
+      "title": "Every skill, by domain",
+      "text": "The skills of pm-skills, each with its performance domain and what it does: registers, plans, reports, meetings, metrics and forecasts.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/",
+      "lang": "en"
+    },
+    {
+      "title": "The project-setup skill",
+      "text": "Sets up and reviews the project's configuration for pm-skills (PROJECT.md and TOOLS.md), one section at a time, and migrates projects from earlier versions.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/project-setup/",
+      "lang": "en"
+    },
+    {
+      "title": "The decision-log skill",
+      "text": "Keeps DECISIONS.md, the log of decisions with their context, options and who took them, and answers what was decided and why.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/decision-log/",
+      "lang": "en"
+    },
+    {
+      "title": "The action-log skill",
+      "text": "Keeps ACTIONS.md, the log of actions with owner and due date, and shows the project manager's backlog by due date across the registers.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/action-log/",
+      "lang": "en"
+    },
+    {
+      "title": "The inbox-triage skill",
+      "text": "Sorts the files that land in the project's inbox folder, says what each one is and which skill should process it.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/inbox-triage/",
+      "lang": "en"
+    },
+    {
+      "title": "The status-report skill",
+      "text": "Drafts the status report for the reporting period from the project's registers and tools, outcomes first.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/status-report/",
+      "lang": "en"
+    },
+    {
+      "title": "The change-request skill",
+      "text": "Keeps CHANGES.md, the change log, with each change request's impact on scope, schedule, cost and risk, a critical review of the analysis, who decided and when.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/change-request/",
+      "lang": "en"
+    },
+    {
+      "title": "The retrospective skill",
+      "text": "Prepares a retrospective with the facts of the period and the state of the previous actions, then records keep, change and try with owned, dated actions.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/retrospective/",
+      "lang": "en"
+    },
+    {
+      "title": "The product-roadmap skill",
+      "text": "Drafts and revises the product roadmap (Product Goal, themes, horizons) linked to epics and releases, keeping committed apart from intended.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/product-roadmap/",
+      "lang": "en"
+    },
+    {
+      "title": "The project-charter skill",
+      "text": "Drafts the project charter from the registers, has it challenged, and seeds the risk, stakeholder and gate registers on your confirmation.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/project-charter/",
+      "lang": "en"
+    },
+    {
+      "title": "The phase-gate-review skill",
+      "text": "Keeps GATES.md and prepares gate reviews that assess each criterion against evidence, recording the outcome only once the deciders have decided.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/phase-gate-review/",
+      "lang": "en"
+    },
+    {
+      "title": "The lessons-learned skill",
+      "text": "Writes the lessons learned of a project or phase from retrospectives, gates, decisions and risks, each backed by a fact, never about people.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/lessons-learned/",
+      "lang": "en"
+    },
+    {
+      "title": "The sprint-planning skill",
+      "text": "Drafts the sprint plan with a Sprint Goal tied to the Product Goal and a selection checked against computed capacity, recent throughput and readiness.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/sprint-planning/",
+      "lang": "en"
+    },
+    {
+      "title": "The sprint-review skill",
+      "text": "Drafts the sprint review, with what was delivered against the Sprint Goal and the Definition of Done, what was not and why.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/sprint-review/",
+      "lang": "en"
+    },
+    {
+      "title": "The backlog-refinement skill",
+      "text": "Checks the readiness of the top of the backlog, proposes splits and an order with reasons, flags stale and duplicate items.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/backlog-refinement/",
+      "lang": "en"
+    },
+    {
+      "title": "The release-plan skill",
+      "text": "Drafts the release plan with its goal, a scope cut into likely, at risk and unlikely by a throughput forecast, 50/85/95% dates.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/release-plan/",
+      "lang": "en"
+    },
+    {
+      "title": "The wbs-builder skill",
+      "text": "Builds the work breakdown structure and its dictionary from the charter or roadmap, checked against the 100% rule.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/wbs-builder/",
+      "lang": "en"
+    },
+    {
+      "title": "The flow-metrics skill",
+      "text": "Computes the team's cycle time, throughput, WIP and work item age against the SLE from a saved snapshot of the transition history, compares snapshots over time.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/flow-metrics/",
+      "lang": "en"
+    },
+    {
+      "title": "The delivery-forecast skill",
+      "text": "Forecasts when a number of items will be done, or how many by a date, with a Monte Carlo simulation of the team's weekly throughput.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/delivery-forecast/",
+      "lang": "en"
+    },
+    {
+      "title": "The schedule-check skill",
+      "text": "Critical path, float and slip against the approved baseline, computed over the project's working calendar from the schedule tool or SCHEDULE.md.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/schedule-check/",
+      "lang": "en"
+    },
+    {
+      "title": "The estimate skill",
+      "text": "Three-point (PERT) and analogous estimates of effort and cost, every number from a script, cost from the rates per role in BUDGET.md.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/estimate/",
+      "lang": "en"
+    },
+    {
+      "title": "The budget-tracker skill",
+      "text": "Keeps BUDGET.md, the budget lines, reserves, rates per role and approved changes, and tracks spend with earned value and the forecast at completion.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/budget-tracker/",
+      "lang": "en"
+    },
+    {
+      "title": "The meeting-prep skill",
+      "text": "Guides the preparation of a steering, client or any meeting from the registers and previous minutes, writing a brief with agenda.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/meeting-prep/",
+      "lang": "en"
+    },
+    {
+      "title": "The meeting-minutes skill",
+      "text": "Turns notes, a transcript or others' minutes into minutes with decisions, actions, risks and change requests, handed to the registers' keepers.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/meeting-minutes/",
+      "lang": "en"
+    },
+    {
+      "title": "The publish-deliverable skill",
+      "text": "Renders a Markdown deliverable into Word, PDF, slides, email or an artifact with the renderer the project declares.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/publish-deliverable/",
+      "lang": "en"
+    },
+    {
+      "title": "The actionable-message skill",
+      "text": "Writes or rewrites emails and chat messages where every request has an owner, an ask, a deadline, references and a contact; sends only on your confirmation.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/actionable-message/",
+      "lang": "en"
+    },
+    {
+      "title": "The stakeholder-register skill",
+      "text": "Keeps STAKEHOLDERS.md, the register of stakeholders as roles and groups, with interest, influence and engagement levels you decide.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/stakeholder-register/",
+      "lang": "en"
+    },
+    {
+      "title": "The communication-plan skill",
+      "text": "Drafts the communication plan from the stakeholder register, the RACI matrix and the reporting cadence.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/communication-plan/",
+      "lang": "en"
+    },
+    {
+      "title": "The team-register skill",
+      "text": "Keeps TEAMS.md, the list of current and former team members with accounts, roles and areas, in step with the project's tools.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/team-register/",
+      "lang": "en"
+    },
+    {
+      "title": "The assignment-advisor skill",
+      "text": "Suggests who should take a task or review a pull request or document, with reasons, from the team register, and assigns only on your agreement.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/assignment-advisor/",
+      "lang": "en"
+    },
+    {
+      "title": "The capacity-register skill",
+      "text": "Keeps CAPACITY.md, the project calendar and each member's allocation and absences with no reasons.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/capacity-register/",
+      "lang": "en"
+    },
+    {
+      "title": "The raci-matrix skill",
+      "text": "Keeps RACI.md, the responsibility matrix by role with one accountable role per deliverable, built from the WBS or charter and checked against the registers.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/raci-matrix/",
+      "lang": "en"
+    },
+    {
+      "title": "The team-charter skill",
+      "text": "Prepares a team charter workshop with a draft and open questions, then records the team's agreements, never about individuals.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/team-charter/",
+      "lang": "en"
+    },
+    {
+      "title": "The risk-register skill",
+      "text": "Keeps RISKS.md, the register of threats and opportunities with their assessment, response, owner and review date, and reviews it against the project's facts.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/risk-register/",
+      "lang": "en"
+    },
+    {
+      "title": "The pm-tailoring skill",
+      "text": "Adapts pm-skills to the project's way of working with the lightest change that does it.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/pm-tailoring/",
+      "lang": "en"
+    },
+    {
+      "title": "The pm-coach skill",
+      "text": "A coach that reads your project's registers, asks a few questions and gives reasoned advice, a straight answer or Socratic questions.",
+      "href": "https://mrbogomips.github.io/pm-skills/skills/pm-coach/",
+      "lang": "en"
+    },
+    {
+      "title": "The project-activity-scout agent",
+      "text": "Summarizes recent activity from the project's tools by team member or for the project as a whole.",
+      "href": "https://mrbogomips.github.io/pm-skills/agents/project-activity-scout/",
+      "lang": "en"
+    },
+    {
+      "title": "The pm-critical-reviewer agent",
+      "text": "Reviews project plans, estimates and deliverables using the supplied evidence and ranks findings by severity.",
+      "href": "https://mrbogomips.github.io/pm-skills/agents/pm-critical-reviewer/",
+      "lang": "en"
+    },
+    {
+      "title": "The flow-data-scout agent",
+      "text": "Collects work item transitions in a CSV snapshot for flow metrics, delivery forecasts and release plans.",
+      "href": "https://mrbogomips.github.io/pm-skills/agents/flow-data-scout/",
+      "lang": "en"
+    },
+    {
+      "title": "The register-reviewer agent",
+      "text": "Checks project registers against each other or against collected facts and names the skill that can address each finding.",
+      "href": "https://mrbogomips.github.io/pm-skills/agents/register-reviewer/",
+      "lang": "en"
+    },
+    {
+      "title": "pm-skills — skill di project management per Claude Code",
+      "text": "pm-skills mantiene lo stato del progetto in piccoli registri sotto git e prepara le bozze dei documenti ricorrenti, sempre con la tua approvazione.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/",
+      "lang": "it"
+    },
+    {
+      "title": "Installazione e primi passi",
+      "text": "Installa pm-skills dal marketplace mrbogomips, configura i registri di un progetto e inizia a usare le skill con parole tue.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/start/",
+      "lang": "it"
+    },
+    {
+      "title": "Tutte le skill, per dominio",
+      "text": "Le skill di pm-skills coprono registri, piani, report, riunioni, metriche e previsioni; per ciascuna sono indicati il dominio di prestazione e la funzione.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill project-setup",
+      "text": "Imposta e rivede la configurazione del progetto per pm-skills (PROJECT.md e TOOLS.md), una sezione alla volta, e migra i progetti dalle versioni precedenti.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/project-setup/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill decision-log",
+      "text": "Gestisce DECISIONS.md, il registro delle decisioni con il contesto, le opzioni e chi le ha prese, e risponde alle domande su cosa è stato deciso e perché.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/decision-log/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill action-log",
+      "text": "Gestisce ACTIONS.md, il registro delle azioni con owner e scadenza, e mostra il backlog del PM raccolto dai registri, ordinato per scadenza.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/action-log/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill inbox-triage",
+      "text": "Smista i file che arrivano nella cartella inbox del progetto, identifica cos'è ciascuno e indica quale skill deve occuparsene.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/inbox-triage/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill status-report",
+      "text": "Redige il report di avanzamento per il periodo di rendicontazione a partire dai registri e dagli strumenti del progetto, mettendo in primo piano i risultati.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/status-report/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill change-request",
+      "text": "Gestisce CHANGES.md, registro delle modifiche: documenta impatto su ambito, cronoprogramma, costi e rischi, revisione critica e chi decide e quando.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/change-request/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill retrospective",
+      "text": "Prepara retrospettive con fatti del periodo e stato delle azioni precedenti; annota azioni con owner e scadenza e cosa mantenere, cambiare e provare.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/retrospective/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill product-roadmap",
+      "text": "Redige e aggiorna la roadmap di prodotto (Product Goal, temi, orizzonti temporali) collegata a epic e rilasci, distinguendo gli impegni dalle intenzioni.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/product-roadmap/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill project-charter",
+      "text": "Redige il project charter dai registri con revisione critica e, su tua conferma, popola i registri dei rischi, degli stakeholder e dei gate.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/project-charter/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill phase-gate-review",
+      "text": "Gestisce GATES.md, prepara le revisioni dei gate valutando ogni criterio in base alle evidenze e registra l'esito solo dopo che chi decide si è espresso.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/phase-gate-review/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill lessons-learned",
+      "text": "Scrive le lezioni apprese di un progetto o di una fase da retrospettive, gate, decisioni e rischi; sono basate su fatti, mai riferite alle persone.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/lessons-learned/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill sprint-planning",
+      "text": "Pianifica lo Sprint con Sprint Goal legato al Product Goal e work item verificati su capacità calcolata, throughput recente e stato di preparazione.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/sprint-planning/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill sprint-review",
+      "text": "Redige la Sprint Review, indicando cosa è stato consegnato rispetto allo Sprint Goal e alla Definition of Done, cosa non è stato consegnato e perché.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/sprint-review/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill backlog-refinement",
+      "text": "Verifica che gli elementi in cima al backlog siano pronti, propone come suddividerli, suggerisce un ordine motivato e segnala quelli obsoleti o duplicati.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/backlog-refinement/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill release-plan",
+      "text": "Crea il piano di rilascio con obiettivo, date al 50/85/95% e ambito diviso in probabile, a rischio e improbabile secondo la previsione del throughput.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/release-plan/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill wbs-builder",
+      "text": "Costruisce la WBS e il suo dizionario a partire dal project charter o dalla roadmap, verificandoli secondo la regola del 100%.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/wbs-builder/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill flow-metrics",
+      "text": "Calcola cycle time, throughput, WIP ed età dei work item del team rispetto all'SLE da snapshot salvati delle transizioni e li confronta nel tempo.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/flow-metrics/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill delivery-forecast",
+      "text": "Prevede quando il team completerà un certo numero di work item, o quanti ne chiuderà entro una data, con una simulazione Monte Carlo del throughput settimanale.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/delivery-forecast/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill schedule-check",
+      "text": "Da SCHEDULE.md o dallo strumento di cronoprogramma calcola cammino critico, margine e slittamento sulla baseline approvata col calendario di progetto.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/schedule-check/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill estimate",
+      "text": "Stime di effort e costo a tre punti (PERT) e per analogia, con ogni numero calcolato da uno script e i costi ricavati dalle tariffe per ruolo in BUDGET.md.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/estimate/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill budget-tracker",
+      "text": "Gestisce BUDGET.md (voci di budget, riserve, tariffe per ruolo e modifiche approvate) e monitora la spesa con l'earned value e la previsione a finire.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/budget-tracker/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill meeting-prep",
+      "text": "Prepara steering committee, incontri col cliente o altri da registri e verbali passati, con scheda di preparazione della riunione e ordine del giorno.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/meeting-prep/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill meeting-minutes",
+      "text": "Crea verbali di riunione da note, trascrizioni o verbali importati; propone ai custodi dei registri decisioni, azioni, rischi e richieste di modifica.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/meeting-minutes/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill publish-deliverable",
+      "text": "Converte un deliverable Markdown in Word, PDF, slide, email o in un artefatto tramite il renderer dichiarato dal progetto.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/publish-deliverable/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill actionable-message",
+      "text": "Scrive o riscrive email e messaggi di chat in cui ogni richiesta indica owner, azione, scadenza, riferimenti e contatto; invia solo dopo conferma.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/actionable-message/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill stakeholder-register",
+      "text": "Gestisce STAKEHOLDERS.md, il registro degli stakeholder intesi come ruoli e gruppi, con i livelli di interesse, influenza e coinvolgimento che definisci.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/stakeholder-register/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill communication-plan",
+      "text": "Redige il piano di comunicazione a partire dal registro degli stakeholder, dalla matrice RACI e dalla cadenza di reporting.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/communication-plan/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill team-register",
+      "text": "Mantiene TEAMS.md, l'elenco dei membri attuali e precedenti del team con account, ruoli e aree, allineato agli strumenti del progetto.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/team-register/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill assignment-advisor",
+      "text": "Suggerisce a chi affidare un'attività o la revisione di pull request o documenti, motivando in base al registro del team; assegna solo dopo conferma.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/assignment-advisor/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill capacity-register",
+      "text": "Gestisce CAPACITY.md, il calendario di progetto, l'allocazione e le assenze di ciascun membro, senza registrarne il motivo.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/capacity-register/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill raci-matrix",
+      "text": "Gestisce RACI.md, la matrice RACI per ruoli con un unico responsabile per deliverable, costruita da WBS o project charter e verificata sui registri.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/raci-matrix/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill team-charter",
+      "text": "Prepara un workshop per la carta del team con una bozza e le questioni aperte, poi registra gli accordi del team senza mai riferirsi a singole persone.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/team-charter/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill risk-register",
+      "text": "Gestisce RISKS.md, il registro di minacce e opportunità con valutazione, risposta, owner e data di revisione, e lo riesamina alla luce dei fatti del progetto.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/risk-register/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill pm-tailoring",
+      "text": "Adatta pm-skills al modo di lavorare del progetto con la modifica più leggera che basti allo scopo.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/pm-tailoring/",
+      "lang": "it"
+    },
+    {
+      "title": "Guida alla skill pm-coach",
+      "text": "Un coach che legge i registri del progetto, fa qualche domanda e offre consigli ragionati, una risposta diretta o domande socratiche.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/skills/pm-coach/",
+      "lang": "it"
+    },
+    {
+      "title": "L'agente project-activity-scout",
+      "text": "Riepiloga le attività recenti rilevate negli strumenti, per membro del team o per l’intero progetto.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/agents/project-activity-scout/",
+      "lang": "it"
+    },
+    {
+      "title": "L'agente pm-critical-reviewer",
+      "text": "Esamina piani, stime e deliverable alla luce dei fatti disponibili e restituisce i rilievi in ordine di gravità.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/agents/pm-critical-reviewer/",
+      "lang": "it"
+    },
+    {
+      "title": "L'agente flow-data-scout",
+      "text": "Raccoglie i passaggi di stato dei work item in un CSV per metriche di flusso, previsioni di consegna e piani di rilascio.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/agents/flow-data-scout/",
+      "lang": "it"
+    },
+    {
+      "title": "L'agente register-reviewer",
+      "text": "Verifica la coerenza dei registri o il loro allineamento ai fatti e indica la skill a cui rivolgerti per ogni rilievo.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/agents/register-reviewer/",
+      "lang": "it"
+    }
+  ],
+  "askstage": [
+    {
+      "title": "AskStage — better questions, better answers, better work",
+      "text": "AskStage gives your coding agent's questions a stage: pages you see, click and discuss in your browser, with the spec and the code beside them.",
+      "href": "https://mrbogomips.github.io/askstage/",
+      "lang": "en"
+    },
+    {
+      "title": "Installing the AskStage plugin for Claude Code",
+      "text": "Requirements, installing AskStage as a Claude Code plugin, checking that it works, its settings, and updating or removing it.",
+      "href": "https://mrbogomips.github.io/askstage/install/",
+      "lang": "en"
+    },
+    {
+      "title": "A first session on the AskStage board",
+      "text": "Start AskStage with one prompt, work the page your agent builds, send your answers, and push the agent from the chat when the page is not right yet.",
+      "href": "https://mrbogomips.github.io/askstage/first-session/",
+      "lang": "en"
+    },
+    {
+      "title": "Prompt gallery: boards worth asking for",
+      "text": "Prompts that start AskStage with /askstage and build interactive boards: roadmaps, sequence diagrams, reviews and what-ifs, and why only you can start it.",
+      "href": "https://mrbogomips.github.io/askstage/prompts/",
+      "lang": "en"
+    },
+    {
+      "title": "Answering questions on the AskStage board",
+      "text": "Answer on a page or a plain question, check what will be sent in the review, then send, postpone or decline, or ask the agent to change the question first.",
+      "href": "https://mrbogomips.github.io/askstage/answering/",
+      "lang": "en"
+    },
+    {
+      "title": "Links to documents and web pages on the board",
+      "text": "Read a specification the agent points to, open a document in its application or a web page in a new tab, from the AskStage board's Links dialog.",
+      "href": "https://mrbogomips.github.io/askstage/links/",
+      "lang": "en"
+    },
+    {
+      "title": "Chat and the agent's status in AskStage",
+      "text": "Write to your agent from the AskStage board, read its replies, and follow what it is doing through the agent's status and its activity line.",
+      "href": "https://mrbogomips.github.io/askstage/chat/",
+      "lang": "en"
+    },
+    {
+      "title": "Layout, themes and preferences in AskStage",
+      "text": "Arrange the AskStage board with its View menu, read the progress meter, add your own colours and fonts with token files, and manage kept preferences.",
+      "href": "https://mrbogomips.github.io/askstage/look/",
+      "lang": "en"
+    },
+    {
+      "title": "Closing the AskStage board and sending feedback",
+      "text": "How an AskStage session ends, what happens to unsent answers, what the Help menu holds, and where to report a bug or give feedback from the board.",
+      "href": "https://mrbogomips.github.io/askstage/closing-and-feedback/",
+      "lang": "en"
+    },
+    {
+      "title": "Opening the AskStage board from your network",
+      "text": "Turn on LAN access to open the AskStage board from another device on your network: the risk, the setting, what it does and what it leaves out.",
+      "href": "https://mrbogomips.github.io/askstage/lan/",
+      "lang": "en"
+    },
+    {
+      "title": "Writing question pages for AskStage",
+      "text": "The AskStage page contract for authors: declaring an ask, the page file, what a page can do, its six messages and the limits.",
+      "href": "https://mrbogomips.github.io/askstage/page-authors/",
+      "lang": "en"
+    },
+    {
+      "title": "Contributing to AskStage",
+      "text": "Report a bug or give feedback from inside the AskStage board, open an Issue on GitHub, propose a feature, or send a pull request with a change.",
+      "href": "https://mrbogomips.github.io/askstage/contributing/",
+      "lang": "en"
+    },
+    {
+      "title": "AskStage — domande migliori, risposte e lavoro migliori",
+      "text": "AskStage dà un palcoscenico alle domande del tuo agente: pagine da vedere, cliccare e discutere nel browser, con la specifica e il codice accanto.",
+      "href": "https://mrbogomips.github.io/askstage/it/",
+      "lang": "it"
+    },
+    {
+      "title": "Installare il plugin AskStage per Claude Code",
+      "text": "Requisiti, installazione di AskStage come plugin di Claude Code, verifica del funzionamento, impostazioni, aggiornamento e rimozione.",
+      "href": "https://mrbogomips.github.io/askstage/it/install/",
+      "lang": "it"
+    },
+    {
+      "title": "Una prima sessione sulla bacheca di AskStage",
+      "text": "Avvia AskStage con un prompt, lavora sulla pagina che l'agente costruisce, invia le risposte e spingi l'agente dalla chat se la pagina non va ancora.",
+      "href": "https://mrbogomips.github.io/askstage/it/first-session/",
+      "lang": "it"
+    },
+    {
+      "title": "Galleria di prompt: bacheche da chiedere",
+      "text": "Prompt che avviano AskStage con /askstage e costruiscono bacheche interattive: roadmap, diagrammi di sequenza, revisioni, simulazioni, e perché li avvii tu.",
+      "href": "https://mrbogomips.github.io/askstage/it/prompts/",
+      "lang": "it"
+    },
+    {
+      "title": "Rispondere alle domande sulla bacheca di AskStage",
+      "text": "Rispondi su una pagina o a una domanda semplice, controlla nella revisione che cosa verrà inviato, poi invia, rimanda o declina, o chiedi prima una modifica.",
+      "href": "https://mrbogomips.github.io/askstage/it/answering/",
+      "lang": "it"
+    },
+    {
+      "title": "Link a documenti e pagine web sulla bacheca",
+      "text": "Leggi una specifica a cui l'agente rimanda, apri un documento nella sua applicazione o una pagina web in una nuova scheda, dalla finestra Links di AskStage.",
+      "href": "https://mrbogomips.github.io/askstage/it/links/",
+      "lang": "it"
+    },
+    {
+      "title": "La chat e lo stato dell'agente in AskStage",
+      "text": "Scrivi al tuo agente dalla bacheca di AskStage, leggi le sue risposte e segui che cosa sta facendo con lo stato dell'agente e la sua riga di attività.",
+      "href": "https://mrbogomips.github.io/askstage/it/chat/",
+      "lang": "it"
+    },
+    {
+      "title": "Disposizione, temi e preferenze in AskStage",
+      "text": "Disponi la bacheca di AskStage con il menu View, leggi l'avanzamento, aggiungi colori e font con i file di token di design e gestisci le preferenze.",
+      "href": "https://mrbogomips.github.io/askstage/it/look/",
+      "lang": "it"
+    },
+    {
+      "title": "Chiudere la bacheca e inviare feedback",
+      "text": "Come finisce una sessione di AskStage, che fine fanno le risposte non inviate, che cosa offre il menu Help e dove segnalare un bug o dare un feedback.",
+      "href": "https://mrbogomips.github.io/askstage/it/closing-and-feedback/",
+      "lang": "it"
+    },
+    {
+      "title": "Aprire la bacheca di AskStage dalla tua rete",
+      "text": "Attiva l'accesso LAN per aprire la bacheca di AskStage da un altro dispositivo della tua rete: il rischio, l'impostazione, che cosa fa e che cosa no.",
+      "href": "https://mrbogomips.github.io/askstage/it/lan/",
+      "lang": "it"
+    },
+    {
+      "title": "Scrivere pagine di domande per AskStage",
+      "text": "Il contratto delle pagine di AskStage: dichiarare una richiesta, il file della pagina, cosa può fare, i sei messaggi e i limiti.",
+      "href": "https://mrbogomips.github.io/askstage/it/page-authors/",
+      "lang": "it"
+    },
+    {
+      "title": "Contribuire ad AskStage",
+      "text": "Segnala un bug o dai un feedback dalla bacheca di AskStage, apri una Issue su GitHub, proponi una funzione o invia una pull request con una modifica.",
+      "href": "https://mrbogomips.github.io/askstage/it/contributing/",
+      "lang": "it"
+    }
+  ],
+  "filierai": [
+    {
+      "title": "FilierAI — agentic coding you can see, steer and speed up",
+      "text": "FilierAI is a Claude Code plugin that builds the workflow around your coding agents: every task visible, the routine automated, the risk weighed first.",
+      "href": "https://mrbogomips.github.io/filierai-docs/",
+      "lang": "en"
+    },
+    {
+      "title": "Why a project needs an engineering harness",
+      "text": "What a coding agent cannot know about a project unless the project records it, and how an engineering harness surrounds each change, before and after.",
+      "href": "https://mrbogomips.github.io/filierai-docs/concepts/why/",
+      "lang": "en"
+    },
+    {
+      "title": "The quality cycle of a FilierAI project",
+      "text": "The five steps that keep a project's engineering harness current: decide, point, check, close and learn, each with what it records and who acts.",
+      "href": "https://mrbogomips.github.io/filierai-docs/concepts/quality-cycle/",
+      "lang": "en"
+    },
+    {
+      "title": "Who decides: people, agents and reviewers",
+      "text": "What only a person decides in a FilierAI project, what agents may and may not do, what makes a reviewer independent, and how the tool keeps the roles apart.",
+      "href": "https://mrbogomips.github.io/filierai-docs/concepts/who-decides/",
+      "lang": "en"
+    },
+    {
+      "title": "The suite: FilierAI, domain plugins and the hub",
+      "text": "Why FilierAI holds no engineering method of its own, where the methods come from, and how the domain plugins, the hub and FilierAI depend on each other.",
+      "href": "https://mrbogomips.github.io/filierai-docs/concepts/suite/",
+      "lang": "en"
+    },
+    {
+      "title": "Glossary of FilierAI terms",
+      "text": "One definition for each term of FilierAI, from harness and decision to gate, verdict and hub, with a link to the page that explains it or lists its format.",
+      "href": "https://mrbogomips.github.io/filierai-docs/concepts/glossary/",
+      "lang": "en"
+    },
+    {
+      "title": "V1: the laboratory equipment register",
+      "text": "The simplest reference case of the FilierAI suite: a layered CRUD backend, where the setup skips the branches of the taxonomy it does not need and records why.",
+      "href": "https://mrbogomips.github.io/filierai-docs/cases/v1/",
+      "lang": "en"
+    },
+    {
+      "title": "Install FilierAI in Claude Code",
+      "text": "Install the FilierAI plugin and eng-skills in Claude Code from the mrbogomips marketplace, and check that the filierai command answers.",
+      "href": "https://mrbogomips.github.io/filierai-docs/manual/install/",
+      "lang": "en"
+    },
+    {
+      "title": "Check the installation with the doctor",
+      "text": "How the FilierAI doctor checks Node, the filierai command, git, gh, the domain plugins, the contract, the hooks and the filierai/ folder, and proposes fixes.",
+      "href": "https://mrbogomips.github.io/filierai-docs/manual/doctor/",
+      "lang": "en"
+    },
+    {
+      "title": "Set up a project with FilierAI",
+      "text": "How the setup skill interviews the people who own a project, records each choice with its author or the reason it was skipped, and writes the filierai/ folder.",
+      "href": "https://mrbogomips.github.io/filierai-docs/manual/setup/",
+      "lang": "en"
+    },
+    {
+      "title": "Close a change with FilierAI",
+      "text": "How the close skill checks a finished change against the project's decisions: the checks the map selects, independent reviewers, and a closure report.",
+      "href": "https://mrbogomips.github.io/filierai-docs/manual/close/",
+      "lang": "en"
+    },
+    {
+      "title": "Record frictions in commits",
+      "text": "How FilierAI records a friction, an agent departing from a pattern or a decision, as commit trailers and a pull request section, and shows the signals.",
+      "href": "https://mrbogomips.github.io/filierai-docs/manual/frictions/",
+      "lang": "en"
+    },
+    {
+      "title": "Reference of the filierai command",
+      "text": "Reference of the filierai command: its three groups, the options every command accepts, the exit statuses and the version it prints.",
+      "href": "https://mrbogomips.github.io/filierai-docs/reference/cli/",
+      "lang": "en"
+    },
+    {
+      "title": "Reference of filierai project",
+      "text": "Reference of the filierai project commands: validate the filierai/ folder, show the interview coverage, select checks, read plugins, traces and frictions.",
+      "href": "https://mrbogomips.github.io/filierai-docs/reference/cli/project/",
+      "lang": "en"
+    },
+    {
+      "title": "Reference of filierai doctor",
+      "text": "Reference of the filierai doctor command: what it checks, the outcome of each check, its options and its exit status.",
+      "href": "https://mrbogomips.github.io/filierai-docs/reference/cli/doctor/",
+      "lang": "en"
+    },
+    {
+      "title": "The filierai/ folder",
+      "text": "Reference of the files FilierAI keeps in a project: index, role map, decisions, patterns, interview answers and checks map, with their fields.",
+      "href": "https://mrbogomips.github.io/filierai-docs/reference/project-folder/",
+      "lang": "en"
+    },
+    {
+      "title": "FilierAI — coding agentico da vedere, guidare e accelerare",
+      "text": "FilierAI è un plugin per Claude Code che costruisce il flusso di lavoro dei tuoi agenti: ogni task visibile, la routine automatica, il rischio pesato prima.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/",
+      "lang": "it"
+    },
+    {
+      "title": "Perché un progetto ha bisogno di un harness",
+      "text": "Che cosa un agente di programmazione non può sapere di un progetto se il progetto non lo registra, e come un harness circonda ogni modifica, prima e dopo.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/concepts/why/",
+      "lang": "it"
+    },
+    {
+      "title": "Il ciclo della qualità di un progetto FilierAI",
+      "text": "I cinque passi che tengono aggiornato l'harness di un progetto: decidere, puntare, controllare, chiudere e imparare, con ciò che registrano e chi agisce.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/concepts/quality-cycle/",
+      "lang": "it"
+    },
+    {
+      "title": "Chi decide: persone, agenti e revisori",
+      "text": "Che cosa decide solo una persona in un progetto FilierAI, che cosa fanno gli agenti, quando un revisore è indipendente e come lo strumento separa i ruoli.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/concepts/who-decides/",
+      "lang": "it"
+    },
+    {
+      "title": "La suite: FilierAI, plugin di dominio e hub",
+      "text": "Perché FilierAI non ha un metodo di ingegneria proprio, da dove vengono i metodi, e come plugin di dominio, hub e FilierAI dipendono l'uno dall'altro.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/concepts/suite/",
+      "lang": "it"
+    },
+    {
+      "title": "Glossario dei termini di FilierAI",
+      "text": "Una definizione per ogni termine di FilierAI, da harness e decisione a gate, verdetto e hub, con il termine inglese e un rimando alla pagina che lo spiega.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/concepts/glossary/",
+      "lang": "it"
+    },
+    {
+      "title": "V1: il registro degli strumenti di laboratorio",
+      "text": "Il caso di riferimento più semplice della suite FilierAI: un backend CRUD a strati, dove il setup salta i rami che non gli servono e dice perché.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/cases/v1/",
+      "lang": "it"
+    },
+    {
+      "title": "Installare FilierAI",
+      "text": "Installa in Claude Code il plugin FilierAI ed eng-skills dal marketplace mrbogomips, e verifica che il comando filierai risponda.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/manual/install/",
+      "lang": "it"
+    },
+    {
+      "title": "Verificare l'installazione con il doctor",
+      "text": "Come il doctor di FilierAI verifica Node, il comando filierai, git, gh, i plugin di dominio, il contratto, gli hook e la cartella filierai/, e propone i rimedi.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/manual/doctor/",
+      "lang": "it"
+    },
+    {
+      "title": "Configurare un progetto",
+      "text": "Come lo skill di setup intervista i responsabili di un progetto, registra ogni scelta con l'autore o la ragione del salto, e scrive la cartella filierai/.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/manual/setup/",
+      "lang": "it"
+    },
+    {
+      "title": "Chiudere una modifica",
+      "text": "Come lo skill close verifica una modifica finita contro le decisioni del progetto: i controlli scelti dalla mappa, revisori indipendenti e un rapporto.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/manual/close/",
+      "lang": "it"
+    },
+    {
+      "title": "Registrare le frizioni",
+      "text": "Come FilierAI registra una frizione, un agente che si scosta da un pattern o da una decisione, con i trailer del commit e una sezione della pull request.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/manual/frictions/",
+      "lang": "it"
+    },
+    {
+      "title": "Riferimento del comando filierai",
+      "text": "Riferimento del comando filierai: i suoi tre gruppi, le opzioni che ogni comando accetta, i codici di uscita e la versione che stampa.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/reference/cli/",
+      "lang": "it"
+    },
+    {
+      "title": "Riferimento di filierai project",
+      "text": "Riferimento dei comandi filierai project: validare la cartella filierai/, copertura dell'intervista, controlli da eseguire, plugin, tracce e frizioni.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/reference/cli/project/",
+      "lang": "it"
+    },
+    {
+      "title": "Riferimento di filierai doctor",
+      "text": "Riferimento del comando filierai doctor: che cosa verifica, l'esito di ogni controllo, le sue opzioni e il suo codice di uscita.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/reference/cli/doctor/",
+      "lang": "it"
+    },
+    {
+      "title": "La cartella filierai/",
+      "text": "Riferimento dei file che FilierAI tiene in un progetto: indice, mappa dei ruoli, decisioni, pattern, risposte dell'intervista e mappa dei controlli.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/reference/project-folder/",
+      "lang": "it"
+    }
+  ],
+  "monads": [
+    {
+      "title": "Monads — Maybe and Result monads for C#",
+      "text": "Composable Result and Maybe monads for C# that replace exceptions with explicit, chainable pipelines on .NET Standard 2.1 and .NET 8 to 10.",
+      "href": "https://bogoware.github.io/Monads/",
+      "lang": "en"
+    },
+    {
+      "title": "Installing Bogoware.Monads",
+      "text": "Install Bogoware.Monads via NuGet and start using Result and Maybe monads in your C# projects.",
+      "href": "https://bogoware.github.io/Monads/getting-started/installation/",
+      "lang": "en"
+    },
+    {
+      "title": "The Result<T> Monad for Error Handling",
+      "text": "Use Result<T> to model operations that can fail with explicit, composable error handling in C#.",
+      "href": "https://bogoware.github.io/Monads/concepts/result-monad/",
+      "lang": "en"
+    },
+    {
+      "title": "The Maybe<T> Monad for Optional Values",
+      "text": "Use Maybe<T> to safely handle optional values in C# with chainable functional operations.",
+      "href": "https://bogoware.github.io/Monads/concepts/maybe-monad/",
+      "lang": "en"
+    },
+    {
+      "title": "Error Types in Bogoware.Monads",
+      "text": "Model application errors with a structured hierarchy of LogicError, RuntimeError, and AggregateError types.",
+      "href": "https://bogoware.github.io/Monads/concepts/error-types/",
+      "lang": "en"
+    },
+    {
+      "title": "Async Programming with Monads",
+      "text": "Full async/await support for Result and Maybe operations including Map, Bind, Match, and side effects.",
+      "href": "https://bogoware.github.io/Monads/concepts/async-programming/",
+      "lang": "en"
+    },
+    {
+      "title": "Railway-Oriented Programming",
+      "text": "Chain operations along success and failure tracks using Result monads for clean, composable pipelines.",
+      "href": "https://bogoware.github.io/Monads/guides/railway-oriented-programming/",
+      "lang": "en"
+    },
+    {
+      "title": "Working with Collections",
+      "text": "Extension methods for working with sequences of Result and Maybe values including MapEach, BindEach, and AggregateResults.",
+      "href": "https://bogoware.github.io/Monads/guides/working-with-collections/",
+      "lang": "en"
+    },
+    {
+      "title": "Bogoware.Monads API reference",
+      "text": "Reference of every public type of Bogoware.Monads: Result, Maybe, errors and their extension methods, generated from the XML documentation.",
+      "href": "https://bogoware.github.io/Monads/api/",
+      "lang": "en"
+    },
+    {
+      "title": "AggregateError class API reference",
+      "text": "API reference for the AggregateError class of Bogoware.Monads: An error that aggregates multiple errors.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsaggregateerror/",
+      "lang": "en"
+    },
+    {
+      "title": "Error class API reference",
+      "text": "API reference for the Error class of Bogoware.Monads: Base class for all errors.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadserror/",
+      "lang": "en"
+    },
+    {
+      "title": "IMaybe interface API reference",
+      "text": "API reference for the IMaybe interface of Bogoware.Monads: Generic interface for Maybe<TValue>.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsimaybe/",
+      "lang": "en"
+    },
+    {
+      "title": "IMaybe<TValue> interface API reference",
+      "text": "API reference for the IMaybe<TValue> interface of Bogoware.Monads. Members, signatures and parameters.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsimaybe-1/",
+      "lang": "en"
+    },
+    {
+      "title": "IResult interface API reference",
+      "text": "API reference for the IResult interface of Bogoware.Monads. Members, signatures and parameters.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsiresult/",
+      "lang": "en"
+    },
+    {
+      "title": "IResult<TValue> interface API reference",
+      "text": "API reference for the IResult<TValue> interface of Bogoware.Monads. Members, signatures and parameters.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsiresult-1/",
+      "lang": "en"
+    },
+    {
+      "title": "LogicError class API reference",
+      "text": "API reference for the LogicError class of Bogoware.Monads: Represents a logic error, that is an error that is caused by a logical flaw in the application. A…",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadslogicerror/",
+      "lang": "en"
+    },
+    {
+      "title": "Maybe class API reference",
+      "text": "API reference for the Maybe class of Bogoware.Monads. Members, signatures and parameters.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsmaybe/",
+      "lang": "en"
+    },
+    {
+      "title": "Maybe<TValue> struct API reference",
+      "text": "API reference for the Maybe<TValue> struct of Bogoware.Monads: Represents an optional value.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsmaybe-1/",
+      "lang": "en"
+    },
+    {
+      "title": "MaybeAsyncExtensions class API reference",
+      "text": "API reference for the MaybeAsyncExtensions class of Bogoware.Monads. Members, signatures and parameters.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsmaybeasyncextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "MaybeEnumerableExtensions class API reference",
+      "text": "API reference for the MaybeEnumerableExtensions class of Bogoware.Monads.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsmaybeenumerableextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "MaybeExtensions class API reference",
+      "text": "API reference for the MaybeExtensions class of Bogoware.Monads. Members, signatures and parameters.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsmaybeextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "MaybeNoneError class API reference",
+      "text": "API reference for the MaybeNoneError class of Bogoware.Monads. Members, signatures and parameters.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsmaybenoneerror/",
+      "lang": "en"
+    },
+    {
+      "title": "MaybeNoneException class API reference",
+      "text": "API reference for the MaybeNoneException class of Bogoware.Monads: Thrown when attempting to instantiate a Maybe<TValue> from an empty value.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsmaybenoneexception/",
+      "lang": "en"
+    },
+    {
+      "title": "Result class API reference",
+      "text": "API reference for the Result class of Bogoware.Monads. Members, signatures and parameters.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresult/",
+      "lang": "en"
+    },
+    {
+      "title": "Result<TValue> struct API reference",
+      "text": "API reference for the Result<TValue> struct of Bogoware.Monads: Represents the result of an operation that may fail.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresult-1/",
+      "lang": "en"
+    },
+    {
+      "title": "ResultBindAsyncExtensions class API reference",
+      "text": "API reference for the ResultBindAsyncExtensions class of Bogoware.Monads.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresultbindasyncextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "ResultEnsureExtensions class API reference",
+      "text": "API reference for the ResultEnsureExtensions class of Bogoware.Monads.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresultensureextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "ResultEnumerableExtensions class API reference",
+      "text": "API reference for the ResultEnumerableExtensions class of Bogoware.Monads.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresultenumerableextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "ResultExecuteExtensions class API reference",
+      "text": "API reference for the ResultExecuteExtensions class of Bogoware.Monads.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresultexecuteextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "ResultFailedException class API reference",
+      "text": "API reference for the ResultFailedException class of Bogoware.Monads: Exception thrown when attempting to get the value of a Result<TValue> where…",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresultfailedexception/",
+      "lang": "en"
+    },
+    {
+      "title": "ResultInvalidOperationException class API reference",
+      "text": "API reference for the ResultInvalidOperationException class of Bogoware.Monads: Base exception for invalid operation performed against a Result<TValue>.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresultinvalidoperationexception/",
+      "lang": "en"
+    },
+    {
+      "title": "ResultMapErrorAsyncExtensions class API reference",
+      "text": "API reference for the ResultMapErrorAsyncExtensions class of Bogoware.Monads.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresultmaperrorasyncextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "ResultMapExtensions class API reference",
+      "text": "API reference for the ResultMapExtensions class of Bogoware.Monads. Members, signatures and parameters.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresultmapextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "ResultMatchAsyncExtensions class API reference",
+      "text": "API reference for the ResultMatchAsyncExtensions class of Bogoware.Monads.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresultmatchasyncextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "ResultMatchExtensions class API reference",
+      "text": "API reference for the ResultMatchExtensions class of Bogoware.Monads. Members, signatures and parameters.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresultmatchextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "ResultRecoverWithExtensions class API reference",
+      "text": "API reference for the ResultRecoverWithExtensions class of Bogoware.Monads.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresultrecoverwithextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "ResultSatisfyExtensions class API reference",
+      "text": "API reference for the ResultSatisfyExtensions class of Bogoware.Monads.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresultsatisfyextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "ResultSuccessException class API reference",
+      "text": "API reference for the ResultSuccessException class of Bogoware.Monads: Exception thrown when attempting to get the error of a Result<TValue> where…",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresultsuccessexception/",
+      "lang": "en"
+    },
+    {
+      "title": "ResultThrowIfFailureExtensions class API reference",
+      "text": "API reference for the ResultThrowIfFailureExtensions class of Bogoware.Monads.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsresultthrowiffailureextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "RuntimeError class API reference",
+      "text": "API reference for the RuntimeError class of Bogoware.Monads: Runtime errors are errors that depends on external factors and are to be considered as…",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsruntimeerror/",
+      "lang": "en"
+    },
+    {
+      "title": "Unit class API reference",
+      "text": "API reference for the Unit class of Bogoware.Monads: The Unit type is used to represent the absence of a specific value.",
+      "href": "https://bogoware.github.io/Monads/api/bogowaremonadsunit/",
+      "lang": "en"
+    },
+    {
+      "title": "Changelog of Bogoware.Monads",
+      "text": "All notable changes to Bogoware.Monads, following Keep a Changelog and Semantic Versioning.",
+      "href": "https://bogoware.github.io/Monads/changelog/",
+      "lang": "en"
+    },
+    {
+      "title": "Monads — Le monadi Maybe e Result per C#",
+      "text": "Le monadi Result e Maybe per C#, componibili, che sostituiscono le eccezioni con pipeline esplicite e concatenabili, su .NET Standard 2.1 e .NET 8, 9 e 10.",
+      "href": "https://bogoware.github.io/Monads/it/",
+      "lang": "it"
+    },
+    {
+      "title": "Installare Bogoware.Monads",
+      "text": "Installa Bogoware.Monads da NuGet e comincia a usare le monadi Result e Maybe nei tuoi progetti C#.",
+      "href": "https://bogoware.github.io/Monads/it/getting-started/installation/",
+      "lang": "it"
+    }
+  ],
+  "localization": [
+    {
+      "title": "Localization — FQDN-keyed localization for .NET",
+      "text": "Type-safe localization for .NET where each message is a class, keyed by its full type name, with culture fallback, DI and ASP.NET Core support.",
+      "href": "https://bogoware.github.io/Localization/",
+      "lang": "en"
+    },
+    {
+      "title": "Changelog of Bogoware.Localization",
+      "text": "All notable changes to Bogoware.Localization, following Keep a Changelog and Semantic Versioning.",
+      "href": "https://bogoware.github.io/Localization/changelog/",
+      "lang": "en"
+    },
+    {
+      "title": "Installing Bogoware.Localization",
+      "text": "Install and configure Bogoware.Localization for .NET 8 or .NET 10 projects",
+      "href": "https://bogoware.github.io/Localization/getting-started/installation/",
+      "lang": "en"
+    },
+    {
+      "title": "Localizable Types",
+      "text": "Define localizable types using the ILocalizable marker interface for type-safe localization",
+      "href": "https://bogoware.github.io/Localization/concepts/localizable-types/",
+      "lang": "en"
+    },
+    {
+      "title": "Localization Registry",
+      "text": "Store and load localized template mappings using JSON or in-memory registries",
+      "href": "https://bogoware.github.io/Localization/concepts/localization-registry/",
+      "lang": "en"
+    },
+    {
+      "title": "The Provider Resolution Chain",
+      "text": "How the localization formatter resolves strings through a four-step provider chain",
+      "href": "https://bogoware.github.io/Localization/concepts/provider-chain/",
+      "lang": "en"
+    },
+    {
+      "title": "Culture Fallback",
+      "text": "How the localization registry walks up the culture hierarchy to resolve templates",
+      "href": "https://bogoware.github.io/Localization/concepts/culture-fallback/",
+      "lang": "en"
+    },
+    {
+      "title": "JSON Template Files",
+      "text": "Create, organize, and load JSON template files for type-safe localization",
+      "href": "https://bogoware.github.io/Localization/guides/json-templates/",
+      "lang": "en"
+    },
+    {
+      "title": "Custom Providers",
+      "text": "Implement custom localization providers for dynamic content, DI-based logic, and generic types",
+      "href": "https://bogoware.github.io/Localization/guides/custom-providers/",
+      "lang": "en"
+    },
+    {
+      "title": "JSON Serialization",
+      "text": "Automatically localize ILocalizable properties during JSON serialization with three configurable modes",
+      "href": "https://bogoware.github.io/Localization/guides/json-serialization/",
+      "lang": "en"
+    },
+    {
+      "title": "ASP.NET Core Integration",
+      "text": "Wire Bogoware.Localization into the ASP.NET Core pipeline with per-request culture and automatic JSON localization",
+      "href": "https://bogoware.github.io/Localization/guides/aspnetcore-integration/",
+      "lang": "en"
+    },
+    {
+      "title": "Additive Configuration",
+      "text": "Layer localization templates from multiple sources with last-loaded-wins override semantics",
+      "href": "https://bogoware.github.io/Localization/guides/additive-configuration/",
+      "lang": "en"
+    },
+    {
+      "title": "Nested Localization",
+      "text": "Recursive formatting of nested ILocalizable properties through the full resolution chain",
+      "href": "https://bogoware.github.io/Localization/guides/nested-localization/",
+      "lang": "en"
+    },
+    {
+      "title": "Bogoware.Localization API reference",
+      "text": "Reference of every public type of Bogoware.Localization: formatter, providers, registries, serialization attributes and exceptions, from the XML docs.",
+      "href": "https://bogoware.github.io/Localization/api/",
+      "lang": "en"
+    },
+    {
+      "title": "ILocalizable interface API reference",
+      "text": "API reference for the ILocalizable interface of Bogoware.Localization: Marker interface — opt-in for localization. Any type implementing this interface can be…",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationilocalizable/",
+      "lang": "en"
+    },
+    {
+      "title": "ILocalizationFormatter API reference",
+      "text": "API reference for the ILocalizationFormatter interface of Bogoware.Localization: Formats ILocalizable instances and arbitrary values into culture-aware…",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationilocalizationformatter/",
+      "lang": "en"
+    },
+    {
+      "title": "ILocalizationProvider interface API reference",
+      "text": "API reference for the ILocalizationProvider interface of Bogoware.Localization: Self-localizing types that can produce their own localized string…",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationilocalizationprovider/",
+      "lang": "en"
+    },
+    {
+      "title": "ILocalizationProvider<T> API reference",
+      "text": "API reference for the ILocalizationProvider<T> interface of Bogoware.Localization: External DI provider that can localize instances of . No constraint on T —…",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationilocalizationprovider-1/",
+      "lang": "en"
+    },
+    {
+      "title": "ILocalizationRegistry interface API reference",
+      "text": "API reference for the ILocalizationRegistry interface of Bogoware.Localization: Represents a contract for managing culture-specific message templates…",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationilocalizationregistry/",
+      "lang": "en"
+    },
+    {
+      "title": "InMemoryLocalizationRegistry API reference",
+      "text": "API reference for the InMemoryLocalizationRegistry class of Bogoware.Localization: A simple in-memory registry backed by a flat dictionary (FQDN → format…",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationinmemorylocalizationregistry/",
+      "lang": "en"
+    },
+    {
+      "title": "InMemoryLocalizationRegistryBuilder class",
+      "text": "API reference for the InMemoryLocalizationRegistryBuilder class of Bogoware.Localization: Fluent builder for InMemoryLocalizationRegistry. Uses…",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationinmemorylocalizationregistrybuilder/",
+      "lang": "en"
+    },
+    {
+      "title": "JsonLocalizationRegistry class API reference",
+      "text": "API reference for the JsonLocalizationRegistry class of Bogoware.Localization: JSON-backed registry for managing localized message templates with culture…",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationjsonlocalizationregistry/",
+      "lang": "en"
+    },
+    {
+      "title": "JsonLocalizationRegistryBuilder API reference",
+      "text": "API reference for the JsonLocalizationRegistryBuilder class of Bogoware.Localization: Builder for JsonLocalizationRegistry with assembly scanning, file…",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationjsonlocalizationregistrybuilder/",
+      "lang": "en"
+    },
+    {
+      "title": "LocalizationConfigurationException class",
+      "text": "API reference for the LocalizationConfigurationException class of Bogoware.Localization: Thrown when localization setup or resource loading fails (e.g.,…",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationlocalizationconfigurationexception/",
+      "lang": "en"
+    },
+    {
+      "title": "LocalizationException class API reference",
+      "text": "API reference for the LocalizationException class of Bogoware.Localization: Abstract base exception for all Bogoware.Localization failures.",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationlocalizationexception/",
+      "lang": "en"
+    },
+    {
+      "title": "LocalizationFormatter class API reference",
+      "text": "API reference for the LocalizationFormatter class of Bogoware.Localization: Unified formatter with resolution chain for ILocalizable and arbitrary values.",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationlocalizationformatter/",
+      "lang": "en"
+    },
+    {
+      "title": "LocalizationFormattingException API reference",
+      "text": "API reference for the LocalizationFormattingException class of Bogoware.Localization: Thrown when formatting a localizable value fails at runtime, including…",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationlocalizationformattingexception/",
+      "lang": "en"
+    },
+    {
+      "title": "LocalizationServiceCollectionExtensions class",
+      "text": "API reference for the LocalizationServiceCollectionExtensions class of Bogoware.Localization: Extension methods for registering the Bogoware.Localization…",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationlocalizationservicecollectionextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "DoNotLocalizeAttribute class API reference",
+      "text": "API reference for the DoNotLocalizeAttribute class of Bogoware.Localization: Prevents a property from being localized during JSON serialization, overriding…",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationserializationdonotlocalizeattribute/",
+      "lang": "en"
+    },
+    {
+      "title": "LocalizableJsonOptionsExtensions class",
+      "text": "API reference for the LocalizableJsonOptionsExtensions class of Bogoware.Localization: Extension methods for configuring localized JSON serialization on .",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationserializationlocalizablejsonoptionsextensions/",
+      "lang": "en"
+    },
+    {
+      "title": "LocalizationSerializationException class",
+      "text": "API reference for the LocalizationSerializationException class of Bogoware.Localization: Thrown when a localization serialization or deserialization operation…",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationserializationlocalizationserializationexception/",
+      "lang": "en"
+    },
+    {
+      "title": "LocalizationSerializationMode API reference",
+      "text": "API reference for the LocalizationSerializationMode enum of Bogoware.Localization: Controls which properties are localized during JSON serialization.",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationserializationlocalizationserializationmode/",
+      "lang": "en"
+    },
+    {
+      "title": "LocalizeAttribute class API reference",
+      "text": "API reference for the LocalizeAttribute class of Bogoware.Localization: Marks a property for localized serialization. When applied, the property value is…",
+      "href": "https://bogoware.github.io/Localization/api/bogowarelocalizationserializationlocalizeattribute/",
+      "lang": "en"
+    },
+    {
+      "title": "Localization — Localizzazione per .NET con chiavi FQDN",
+      "text": "Localizzazione tipizzata per .NET in cui ogni messaggio è una classe, con il nome completo del tipo come chiave, fallback di cultura, DI e ASP.NET Core.",
+      "href": "https://bogoware.github.io/Localization/it/",
+      "lang": "it"
+    },
+    {
+      "title": "Installare Bogoware.Localization",
+      "text": "Installa Bogoware.Localization da NuGet e configuralo nei tuoi progetti .NET 8 o .NET 10, con i template JSON e la dependency injection.",
+      "href": "https://bogoware.github.io/Localization/it/getting-started/installation/",
+      "lang": "it"
+    }
+  ]
+}

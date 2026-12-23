@@ -1,13 +1,10 @@
 ---
 title: 'Lo skill migliore? Quello che non scrivi'
-description: 'Ho scritto uno skill per decidere se valga la pena scrivere uno skill. Più è facile costruire, più conta scegliere che cosa costruire.'
+description: 'Uno skill per decidere se valga la pena scrivere uno skill. Più è facile costruire, più conta scegliere che cosa costruire.'
 published: 2026-11-29
 tags: [ai, claude-code, agents]
 topic: 'Agentic Engineering'
-emphasis: 'Quello che non scrivi'
 project: skill-maker
-hero: ../images/the-skill-you-dont-write.png
-heroAlt: "Un uomo con la barba, a un banco da lavoro, la testa appoggiata a una mano, sorride mentre sistema un piccolo cubo viola in una valigetta aperta di pezzi di ricambio. Sul banco, una tazza, una lente, un taccuino con uno schizzo e un calibro. Accanto a lui, un piccolo dispositivo spinge una lunga barra viola dentro una macchina enorme di ingranaggi, un volano, tubi e un manometro."
 ---
 Ho scritto uno skill per decidere se valga la pena scrivere uno skill.
 
@@ -16,6 +13,10 @@ Rileggendo la frase, mi rendo conto che potrebbe essere il primo sintomo di una 
 La mia idea iniziale era semplice (e tutt’altro che originale): costruire uno strumento per creare skill migliori, lo skill degli skill. Poi mi sono fermato a riflettere su una domanda che, da builder, tendo a pormi con sospetto ritardo:
 
 **Ma questo skill serve davvero?**
+
+:::engraving{yellow="0.5,0.94"}
+![Incisione: un inventore siede a braccia conserte davanti al progetto di una macchina assurdamente elaborata, mai costruita. Sul banco c’è la semplice chiave inglese che basta a fare il lavoro, in giallo.](../images/the-skill-you-dont-write.webp "La macchina è rimasta sulla carta. È bastata la chiave inglese.")
+:::
 
 Non se sia possibile realizzarlo: con gli agenti di oggi, tra un’idea e una directory piena di Markdown possono passare pochi minuti. Non se sia elegante o corredato da una documentazione che farebbe arrossire un progetto enterprise.
 

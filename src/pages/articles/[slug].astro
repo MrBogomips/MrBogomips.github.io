@@ -1,13 +1,13 @@
 ---
-import ArticlePage from "../../components/ArticlePage.astro";
-import { articles, slugOf, type Article } from "../../lib/site";
+import Article from "@mrbogomips/theme/line/Article.astro";
+import { countWords } from "@mrbogomips/seo";
+import { render } from "astro:content";
+import { articleEntries, slugOf } from "../../lib/content";
 
-export async function getStaticPaths() {
-  const list = await articles("en");
-  return list.map((article) => ({ params: { slug: slugOf(article) }, props: { article } }));
-}
+export const getStaticPaths = async () => (await articleEntries("en")).map((entry) => ({ params: { slug: slugOf(entry) }, props: { entry } }));
 
-const { article } = Astro.props as { article: Article };
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
 ---
 
-<ArticlePage article={article} lang="en" />
+<Article lang="en" slug={slugOf(entry)} headings={headings} words={countWords(entry.body ?? "")} source={entry.filePath}><Content /></Article>
