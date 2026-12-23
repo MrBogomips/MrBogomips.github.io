@@ -1,6 +1,6 @@
 // The catalog of the projects, in the order of the way of working; the libraries and the toy come last. Each project is a
 // room: `hue` is its colour, the registry's for a project with a docs site of its own. `stages` are ids of stages.ts, the
-// first one its home; `tags` are of tags.ts. src/lib/catalog.ts checks them in the build. The drawings are in
+// first one its home; `tags` are of tags.ts. The theme checks them in the build. The drawings are in
 // src/lib/figures.ts and turns.ts.
 import type { LineProject } from "@mrbogomips/theme/line";
 import type { Tag } from "./tags";

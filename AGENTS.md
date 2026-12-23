@@ -55,7 +55,7 @@ repository gives them their content, and changes nothing of the look.
 - The slug is English, kebab-case, shared by both languages, and never changes after publication (a
   change needs an entry in `redirects.json`). Take it from the English title, at most five words, and
   have the author confirm it before the first commit.
-- Front matter: the schema in `src/content.config.ts` is the contract (`title`, `description`,
+- Front matter: the schema in `src/content.config.ts` is the contract (`title`, `seoTitle`, `description`,
   `published`, `updated`, `tags`, `topic`, `project`). No `# H1` in the body: the page renders `title`,
   and `description` under it.
 - The seo checks of the build limit the page `<title>` (`title` + ` · MrBogomips`) to 30–60 characters

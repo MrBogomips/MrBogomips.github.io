@@ -7,7 +7,6 @@ import { PROJECTS } from "../data/projects";
 import { STAGES } from "../data/stages";
 import { TAGS } from "../data/tags";
 import { TOPIC_HUES } from "../data/topics";
-import { assertCatalog } from "./catalog";
 import { engravingOf } from "./engraving";
 import { drawingOf } from "./figures";
 import { asLang, LANGS, type Lang } from "./languages";
@@ -41,17 +40,17 @@ async function articleOf(entry: ArticleEntry, lang: Lang): Promise<LineArticle> 
   const slug = slugOf(entry);
   return {
     slug, hue, body,
-    title: data.title, description: data.description, date: data.published, updated: data.updated, topic: data.topic, tags: data.tags, project: data.project,
+    title: data.title, seoTitle: data.seoTitle, description: data.description, date: data.published, updated: data.updated, topic: data.topic, tags: data.tags, project: data.project,
     picture: engravingOf(id, body), opening: openingOf(slug, lang), headings: headings.map(({ text }) => text),
   };
 }
 
 async function contentIn(lang: Lang): Promise<LineContent> {
-  assertCatalog(PROJECTS, TAGS, STAGES.map(({ id }) => id));
   const entries = await articleEntries(lang);
   return {
     articles: await Promise.all(entries.map((entry) => articleOf(entry, lang))),
     projects: PROJECTS.map((project) => ({ ...project, description: project.description[lang], drawing: drawingOf(project.id) })),
+    tags: TAGS,
     stages: STAGES.map(({ id, scene, words }) => ({ id, scene, ...words[lang] })),
   };
 }
