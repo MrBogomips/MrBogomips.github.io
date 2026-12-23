@@ -18,37 +18,61 @@ pnpm dev      # development server, http://localhost:4321/, opened in Microsoft 
 pnpm preview  # serves dist/ locally: the preview the author approves before every publication
 pnpm check:articles   # article conventions the schema cannot express (scripts/check-articles.mjs)
 pnpm exec mrbogomips-seo check:links dist --site blog
-pnpm exec mrbogomips-seo check:browser dist --site blog   # accessibility in the four themes (Playwright)
+pnpm exec mrbogomips-seo check:previews dist --site blog
+pnpm exec mrbogomips-seo check:performance dist --site blog   # alone: nothing else running
+pnpm exec mrbogomips-seo check:browser dist --site blog   # accessibility in light and dark (Playwright)
 pnpm exec mrbogomips-seo site-kit check                   # is the site-kit plugin installed?
 ```
 
 The site's id in the governed-site registry is `blog` (`astro.config.mjs`).
 
+## The line design
+
+The blog has the line design of the harness: one drawn line runs through the pages, and each project and each article is a
+room with a colour of its own, in light and in dark. The pages are the theme's (`@mrbogomips/theme/line/*.astro`); this
+repository gives them their content, and changes nothing of the look.
+
+| File | What it holds |
+|---|---|
+| `src/lib/content.ts` | What every page and the search read: articles, projects, stages (option `content`) |
+| `src/lib/home.ts`, `src/lib/about.ts` | The words of the home and of the About page |
+| `src/data/projects.ts` | The catalog: hue, kind, tags, stages, repository, documentation, description |
+| `src/data/stages.ts`, `tags.ts`, `topics.ts` | The way of working, the tags, the hue of each topic |
+| `src/lib/figures.ts`, `turns.ts` | The drawing of each project, and how it acts out its idea |
+| `src/lib/openings.ts` | The drawing at the top of an article, by slug |
+| `src/data/documentation.json` | The pages of the docs sites, for the search. A build rewrites it from their `llms.txt`: commit it |
+
+- A project has a hue no other project uses (the registry's, when it has a docs site of its own), the `owner/name` of its
+  repository, its docsite when there is one, a figure and turns. `signature` belongs to Monads only.
+- The home, the AI and Projects pages, the descriptions of the projects and the summaries of the articles are impersonal:
+  no "I", and in Italian no "tu". The articles and the About page speak in the first person.
+
 ## Articles
 
 - One Markdown file per article and language: `src/content/articles/<lang>/<slug>.md`, with `<lang>` in
   `en`, `it`. The same file name in both folders is one article and its translation.
-- **Every article has an English file.** The Italian pages are generated from the English list
-  (`src/pages/it/articles/[slug].astro`): an Italian file without its English twin gets no page.
+- **Every article has both files**: the build stops when one language is missing.
 - The slug is English, kebab-case, shared by both languages, and never changes after publication (a
   change needs an entry in `redirects.json`). Take it from the English title, at most five words, and
   have the author confirm it before the first commit.
 - Front matter: the schema in `src/content.config.ts` is the contract (`title`, `description`,
-  `published`, `updated`, `tags`, `topic`, `emphasis`, `project`, `hero`, `heroAlt`). No `# H1` in the
-  body: the layout renders `title`, with `emphasis` (a substring of the title) set in weight 900.
+  `published`, `updated`, `tags`, `topic`, `project`). No `# H1` in the body: the page renders `title`,
+  and `description` under it.
 - The seo checks of the build limit the page `<title>` (`title` + ` · MrBogomips`) to 30–60 characters
   and `description` to 70–160; `pnpm check:articles` checks both early. When the author's title is longer,
   the author chooses between a shorter title and a `seoTitle` (the whole `<title>`, suffix included).
-- `topic` is a short English label, the same in both languages; reuse one already in use when it fits.
+- `topic` is a short English label, the same in both languages; reuse one already in use when it fits. It gives the article
+  the hue of its room: a new topic needs one in `src/data/topics.ts`, chosen by the author.
 - `tags` come from `src/data/tags.ts`; add a new tag there in the same change. `project` is an id from
-  `src/data/projects.ts`. An article page never shows a project's mark: `src/components/ArticlePage.astro`
-  does not pass the project to the layout, and must not start to.
-- Hero image: one picture per article in `src/content/articles/images/<slug>.<ext>`, shared by both
-  languages, referenced as `hero: ../images/<slug>.<ext>`, with `heroAlt` written in each file's language.
-  Ratio 21:9, 1600 pixels wide, like `the-token-cartel.png` (`finish.mjs … --ratio 21:9 --width 1600`).
-  It is drawn in the house style (comics, flat colour, the site's palette, dark ground) with the
-  `site-kit:ds-images` skill; photographs and pictures in other styles are redrawn, not published as
-  they are. Diagrams in the text are Mermaid, as that skill says.
+  `src/data/projects.ts`, whose page then lists the article.
+- Picture: one steel engraving per article, 16:9, in `src/content/articles/images/<slug>.<ext>`, shared by both languages,
+  drawn with the `site-kit:ds-images` skill in the colours of the article's room, with one yellow thing. It stands in the
+  text, never in the opening, as an `:::engraving{yellow="x,y"}` block with its text alternative and a caption in the
+  file's language; the lists take the picture from there. `yellow` is the centre of the yellow thing, as shares of the
+  width and the height. Photographs and pictures in other styles are redrawn, not published as they are.
+- Opening: an article may open on a drawing of its argument made with the line (`src/lib/openings.ts`, 1440×330 and
+  600×330); without one it opens on a line that wanders.
+- Diagrams in the text are made with `site-kit:ds-diagrams`, in Mermaid first, with the labels in the file's language.
 - The author's own products, projects, plugins and skills named in an article are linked, in each
   language, at their first mention and in one format: the code name as a linked code span
   (`` [`skill-maker`](…) ``), even when the text abbreviates it (`ops-` becomes `ops-skills`). The link
@@ -57,7 +81,7 @@ The site's id in the governed-site registry is `blog` (`astro.config.mjs`).
   (`https://mrbogomips.github.io/skills/[it/]plugins/<plugin>/[<skill>/]`). Only when no docsite exists
   does it point to the GitHub repository (`https://github.com/MrBogomips/<repo>`, the names in the
   `claude-plugins` marketplace). Each link is checked to answer 200. What has neither stays unlinked and is listed for the author.
-- Margin notes (`:::sidenote`, in the left margin) distil a quick memo where a strong concept first
+- Margin notes (`:::sidenote`, in the margin beside the text) distil a quick memo where a strong concept first
   appears, and gather quick links where the text first names sources or the author's projects: one or
   two lines each, before the paragraph they accompany, the same notes in both languages.
 - The sentences that carry the thesis or a critical warning are highlighted with `<mark>…</mark>`, the
@@ -65,7 +89,7 @@ The site's id in the governed-site registry is `blog` (`astro.config.mjs`).
 - Publishing an article is done when every item of `DoD.md` holds; nothing is pushed or merged before
   the author approves the local preview.
 - A LinkedIn post that launches an article is prepared in `../output/linkedin-<slug>/` (text, image
-  1200×627 cropped from the hero, alt text, and two comments, one link each: `Full article: <en url>`
+  1200×627 cropped from the engraving, alt text, and two comments, one link each: `Full article: <en url>`
   and `Versione italiana: <it url>`) and put on LinkedIn as a draft, published or scheduled with the
   project skill `linkedin-post`. The reference for the shape of the post is the one the author
   published: `../output/linkedin-harness-engineering-managing-the-genie/` (hook, thesis, the
@@ -116,5 +140,5 @@ Branches are `feature/<slug>` for articles and features, `fix/<slug>`, `chore/<s
 ## The site-kit plugin
 
 The `site-kit` Claude Code plugin (from the `web-platform` marketplace, declared in `.claude/settings.json`)
-provides `ds-images`. Each checkout installs it once with `pnpm exec mrbogomips-seo site-kit install`,
+provides `ds-images` and `ds-diagrams`. Each checkout installs it once with `pnpm exec mrbogomips-seo site-kit install`,
 then restarts the session.
