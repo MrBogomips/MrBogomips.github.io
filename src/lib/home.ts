@@ -3,7 +3,7 @@ import type { HomeCopy } from "@mrbogomips/theme/line";
 
 export const HOME: Readonly<Record<"en" | "it", HomeCopy>> = {
   en: {
-    description: "Notes on software, architecture, technology and artificial intelligence: ideas to explore and experiences to share, from an architect in Milan.",
+    description: "Notes on software, architecture and AI by Giovanni Costagliola, software architect in Milan: ideas to explore and experiences to share.",
     statement: "Ideas to explore, experiences to share.",
     who: "Notes on software, technology and work.",
     caption: '<i lang="la">Errare</i> means both to err and to wander.',
@@ -37,7 +37,7 @@ export const HOME: Readonly<Record<"en" | "it", HomeCopy>> = {
     },
   },
   it: {
-    description: "Appunti su software, architettura, tecnologia e AI: idee da esplorare ed esperienze da condividere, scritti da un software architect a Milano.",
+    description: "Appunti su software, architettura e AI di Giovanni Costagliola, software architect a Milano: idee da esplorare ed esperienze da condividere.",
     statement: "Idee da esplorare e qualche esperienza da condividere.",
     who: "Appunti su software, tecnologia e lavoro.",
     caption: '<i lang="la">Errare</i> vuol dire sia sbagliare sia vagare.',
