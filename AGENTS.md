@@ -49,7 +49,7 @@ repository gives them their content, and changes nothing of the look.
 
 ## Articles
 
-- One Markdown file per article and language: `src/content/articles/<lang>/<slug>.md`, with `<lang>` in
+- One Markdown file per article and language: `src/content/articles/<lang>/<slug>.md` (`.mdx` with a drawn diagram), `<lang>` in
   `en`, `it`. The same file name in both folders is one article and its translation.
 - **Every article has both files**: the build stops when one language is missing.
 - The slug is English, kebab-case, shared by both languages, and never changes after publication (a
@@ -72,7 +72,9 @@ repository gives them their content, and changes nothing of the look.
   width and the height. Photographs and pictures in other styles are redrawn, not published as they are.
 - Opening: an article may open on a drawing of its argument made with the line (`src/lib/openings.ts`, 1440×330 and
   600×330); without one it opens on a line that wanders.
-- Diagrams in the text are made with `site-kit:ds-diagrams`, in Mermaid first, with the labels in the file's language.
+- Diagrams in the text are made with `site-kit:ds-diagrams`, in Mermaid first, with the labels in the file's language. One
+  that cannot be read on a phone is drawn: a component in `src/components/` on the theme's `line/Diagram.astro`, with a wide
+  and a tall drawing and the labels of both languages, and the article's two files are `.mdx` to import it.
 - The author's own products, projects, plugins and skills named in an article are linked, in each
   language, at their first mention and in one format: the code name as a linked code span
   (`` [`skill-maker`](…) ``), even when the text abbreviates it (`ops-` becomes `ops-skills`). The link
@@ -121,7 +123,7 @@ takes, prompts and other scratch go to the session scratchpad, never into the re
 - The author's text is final unless the author asks for a revision: do not rewrite it. An editorial
   review, when asked, goes through `skills:editorial-review`.
 - The reviewed copy and the editor's notes go to `drafts/`, never next to the article: the collection
-  loads every `*/*.md` under `src/content/articles/`, so a copy there is built as a page. Delete them
+  loads every `*/*.md` and `*/*.mdx` under `src/content/articles/`, so a copy there is built as a page. Delete them
   once the revision is applied to the article.
 - Translations keep the author's register, irony and structure (headings, quotes, lists, emphasis).
   Code names (`skill-new`) and product names stay as they are.

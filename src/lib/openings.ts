@@ -1,6 +1,7 @@
 // The drawing at the top of an article, by slug: its argument, told with the line. An article without one opens on a line
 // that wanders.
-import type { ArticleOpening } from "@mrbogomips/theme/line";
+import { weighted, type ArticleOpening } from "@mrbogomips/theme/line";
+import { box, dot, DRAWN, path, route, stop, type Point } from "@mrbogomips/theme/line/drawing";
 import { cartelDrawing, harnessDrawing, skillDrawing } from "@mrbogomips/theme/line/samples";
 import type { Lang } from "./languages";
 
@@ -13,7 +14,38 @@ const HEIGHT = 330;
 const WIDE = { width: 1440, weight: 11 } as const;
 const NARROW = { width: 600, weight: 9 } as const;
 
+const SERVICES = 12;
+
+/** The distributed monolith: twelve separate boxes, and one line that has to go through every one of them. */
+function servicesDrawing({ width, weight }: { readonly width: number; readonly weight: number }): string {
+  const [first, last] = [width * 0.08, width * 0.84];
+  const pitch = (last - first) / SERVICES;
+  const side = pitch * 0.72;
+  const [top, bottom] = [HEIGHT * 0.3, HEIGHT * 0.72];
+  const centres = Array.from({ length: SERVICES }, (_, i) => ({ x: first + pitch * (i + 0.5), y: i % 2 === 0 ? bottom : top }));
+  const turns = centres.flatMap(({ x, y }, i): Point[] => {
+    const next = centres[i + 1];
+    return next ? [[x + pitch / 2, y], [x + pitch / 2, next.y]] : [];
+  });
+  const boxes = centres.map(({ x, y }) => box(x - side / 2, y - side / 2, side, side, "bx"));
+  const line = route([[-weight * 2, bottom], ...turns, [width + weight * 2, top]], pitch * 0.2);
+  return weighted(weight, [...boxes, path(line, "ln draw", DRAWN), ...centres.map(({ x, y }) => stop(x, y, weight * 0.8)), dot(width * 0.89, top, weight * 1.5)].join(""));
+}
+
 const OPENINGS: Readonly<Record<string, Opening>> = {
+  "when-to-use-microservices": {
+    drawing: { wide: servicesDrawing(WIDE), narrow: servicesDrawing(NARROW) },
+    words: {
+      en: {
+        label: "Twelve separate boxes on two levels. A single unbroken line goes up and down through every one of them before it comes out on the right.",
+        caption: "Twelve boxes, one line through them all: still a monolith.",
+      },
+      it: {
+        label: "Dodici riquadri separati su due livelli. Una sola linea continua sale e scende e li attraversa tutti prima di uscire a destra.",
+        caption: "Dodici riquadri, una sola linea che li attraversa: è ancora un monolite.",
+      },
+    },
+  },
   "the-skill-you-dont-write": {
     drawing: { wide: skillDrawing(WIDE.width, HEIGHT, WIDE.weight, 0.76), narrow: skillDrawing(NARROW.width, HEIGHT, NARROW.weight, 0.78) },
     words: {

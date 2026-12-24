@@ -1,5 +1,6 @@
 // The personal blog: a plain Astro site at the host root. Its whole configuration comes from its
 // registry entry through the theme's site helper; its pages read the content module.
+import mdx from "@astrojs/mdx";
 import { defineSiteConfig } from "@mrbogomips/theme";
 
 export default defineSiteConfig("blog", {
@@ -7,6 +8,8 @@ export default defineSiteConfig("blog", {
   content: "src/lib/content.ts",
   // The pages of the docs sites, for the search. A build rewrites the file from each site's llms.txt: commit it.
   documentation: "src/data/documentation.json",
+  // An article with a drawn diagram is an .mdx file.
+  astro: { integrations: [mdx()] },
   valueProposition: {
     en: "Notes on software, technology and work",
     it: "Appunti su software, tecnologia e lavoro",

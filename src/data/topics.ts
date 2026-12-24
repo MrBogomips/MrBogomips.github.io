@@ -2,4 +2,5 @@
 export const TOPIC_HUES: Readonly<Record<string, number>> = {
   "Agentic Engineering": 284,
   "AI & Society": 352,
+  "Software Architecture": 184,
 };

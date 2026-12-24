@@ -11,6 +11,7 @@ export const TAGS = [
   "dotnet",
   "functional",
   "ddd",
+  "architecture",
   "macos",
   "society",
   "culture",
