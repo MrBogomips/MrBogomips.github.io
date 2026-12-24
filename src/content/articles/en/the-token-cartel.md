@@ -1,12 +1,9 @@
 ---
 title: 'Breaking-AI – The Token Cartel'
-description: 'The cognitive narco-economy. The question is no longer "What is this model worth?" but "What does it cost me not to have it?"'
+description: 'The cognitive narco-economy. The question is no longer "What is this model worth?" but "What does it cost not to have it?"'
 published: 2026-11-08
 tags: [ai, society, culture]
 topic: 'AI & Society'
-emphasis: "The Token Cartel"
-hero: ../images/the-token-cartel.png
-heroAlt: "A lab halfway between a refinery and a server room: a man in a yellow protective suit and black gloves holds a violet crystal up to the light above a heap of violet crystals. Behind him three men look on, one from a balcony. Through the windows, a desert at sunset with data centres and trucks."
 ---
 For a while now I've been puzzling over a curious contradiction: while generative AI makes us extraordinarily productive, it also risks making us extraordinarily dependent.
 
@@ -21,6 +18,10 @@ I've got my trusted pushers, and my drugs of choice. One for writing, one for de
 Joking aside: I know what these tools are worth, and I wouldn't willingly go back. But it's the very enthusiasm with which I use them that made me notice an interesting phenomenon.
 
 <mark>What if the real product isn't artificial intelligence, but our growing inability to give it up?</mark>
+
+:::engraving{yellow="0.623,0.7"}
+![Engraving: a long queue of people with empty cups waits at one tap; a man in a suit sits beside it with his hand on the valve. The drop that falls is yellow.](../images/the-token-cartel.webp "One tap, one valve, and one hand on it.")
+:::
 
 ## The next fix is one prompt away
 

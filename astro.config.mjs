@@ -1,10 +1,12 @@
 // The personal blog: a plain Astro site at the host root. Its whole configuration comes from its
-// registry entry through the theme's site helper; its content is prepared in web-platform's
-// prototype/blog.
+// registry entry through the theme's site helper; its pages read the content module.
 import { defineSiteConfig } from "@mrbogomips/theme";
 
 export default defineSiteConfig("blog", {
-  zoomImages: true,
+  // What every page and the search show: the articles, the projects and the way of working.
+  content: "src/lib/content.ts",
+  // The pages of the docs sites, for the search. A build rewrites the file from each site's llms.txt: commit it.
+  documentation: "src/data/documentation.json",
   valueProposition: {
     en: "Notes on software, technology and work",
     it: "Appunti su software, tecnologia e lavoro",

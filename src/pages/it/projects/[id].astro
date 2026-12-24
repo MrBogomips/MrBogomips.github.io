@@ -1,12 +1,10 @@
 ---
-import ProjectPage from "../../../components/ProjectPage.astro";
+import Project from "@mrbogomips/theme/line/Project.astro";
 import { PROJECTS } from "../../../data/projects";
 
-export function getStaticPaths() {
-  return PROJECTS.map((project) => ({ params: { id: project.id }, props: { project } }));
-}
+export const getStaticPaths = () => PROJECTS.map(({ id }) => ({ params: { id } }));
 
-const { project } = Astro.props;
+const { id } = Astro.params;
 ---
 
-<ProjectPage project={project} lang="it" />
+<Project lang="it" id={id} />

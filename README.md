@@ -9,7 +9,7 @@ private web-platform repository only seeded it. `redirects.json` keeps the addre
 ## Publishing an article
 
 An article is one Markdown file per language in `src/content/articles/<lang>/<slug>.md` (English and
-Italian, same slug), with its hero image in `src/content/articles/images/`. The conventions are in
+Italian, same slug), with its engraving in `src/content/articles/images/`. The conventions are in
 `AGENTS.md`, the checklist every publication meets is `DoD.md`. Before the merge on `master`:
 
 ```bash

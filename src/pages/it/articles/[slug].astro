@@ -1,15 +1,13 @@
 ---
-// Each English article has an Italian URL with its translation or an in-place, noindex fallback.
-import ArticlePage from "../../../components/ArticlePage.astro";
-import { articles, slugOf, type Article } from "../../../lib/site";
+import Article from "@mrbogomips/theme/line/Article.astro";
+import { countWords } from "@mrbogomips/seo";
+import { render } from "astro:content";
+import { articleEntries, slugOf } from "../../../lib/content";
 
-export async function getStaticPaths() {
-  const italian = new Map((await articles("it")).map((a) => [slugOf(a), a]));
-  const english = await articles("en");
-  return english.map((en) => ({ params: { slug: slugOf(en) }, props: { article: italian.get(slugOf(en)) ?? en } }));
-}
+export const getStaticPaths = async () => (await articleEntries("it")).map((entry) => ({ params: { slug: slugOf(entry) }, props: { entry } }));
 
-const { article } = Astro.props as { article: Article };
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
 ---
 
-<ArticlePage article={article} lang="it" />
+<Article lang="it" slug={slugOf(entry)} headings={headings} words={countWords(entry.body ?? "")} source={entry.filePath}><Content /></Article>

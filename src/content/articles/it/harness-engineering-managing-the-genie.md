@@ -1,13 +1,10 @@
 ---
 title: 'Harness Engineering: gestire meglio il genio'
-description: "Perché bruciare token non dipende dall'LM che scegli, ma dal sistema che ci costruisci attorno, tra ricerca, plugin e buona vecchia ingegneria."
+description: 'Perché bruciare token non dipende dall’LM scelto, ma dal sistema che gli si costruisce attorno, tra ricerca, plugin e buona vecchia ingegneria.'
 published: 2026-12-08
 tags: [ai, claude-code, agents, harness]
 topic: 'Agentic Engineering'
-emphasis: 'gestire meglio il genio'
 project: claude-plugins
-hero: ../images/harness-engineering-managing-the-genie.png
-heroAlt: "Un ingegnere con la barba e il grembiule, un libro aperto in mano, indica con una matita un grande genio viola sorridente. Il genio, uscito da una lampada a olio, con quattro braccia gira le manopole e muove le leve di un banco di controllo con due quadranti, e lo guarda come per confermare l'istruzione."
 ---
 Bruciare tempo e token per ottenere codice di qualità medio-bassa è il problema più diffuso tra chi sta portando gli agenti in produzione.
 
@@ -18,6 +15,10 @@ La reazione ingenua è cambiare modello. Esce una nuova release, si aggiorna l'e
 :::
 
 <mark>Oggi il collo di bottiglia raramente è il modello.</mark> È l'infrastruttura di orchestrazione, contesto e verifica che gli costruiamo attorno: l'**harness**.
+
+:::engraving{yellow="0.42,0.925"}
+![Incisione: un ingegnere in grembiule tiene le redini di un enorme genio fatto di fumo; oltre le redini il fumo scorre ordinato e fa girare la ruota di un mulino. La lampada a terra è gialla.](../images/harness-engineering-managing-the-genie.webp "Quando scorre ordinato, il fumo fa girare la ruota del mulino.")
+:::
 
 ## I termini della questione
 
