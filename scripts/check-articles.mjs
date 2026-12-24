@@ -12,6 +12,7 @@ import { dirname, join, resolve } from "node:path";
 const ARTICLES = "src/content/articles";
 const LANGS = ["en", "it"];
 const ENGRAVING = /^:::engraving\{yellow="([^"]*)"\}\s*\n!\[([^\]]*)\]\(([^\s)]+)(?:\s+"([^"]*)")?\)/m;
+const ARTICLE_FILE = /\.mdx?$/;
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 // From @mrbogomips/seo (checks/rules/metadata.js): the page <title> is "<title> · MrBogomips".
 const TITLE_SUFFIX = " · MrBogomips";
@@ -65,9 +66,9 @@ function loadArticles() {
   for (const lang of LANGS) {
     const folder = join(ARTICLES, lang);
     if (!existsSync(folder)) continue;
-    for (const name of readdirSync(folder).filter((file) => file.endsWith(".md"))) {
+    for (const name of readdirSync(folder).filter((file) => ARTICLE_FILE.test(file))) {
       const file = join(folder, name);
-      const slug = name.slice(0, -3);
+      const slug = name.replace(ARTICLE_FILE, "");
       const entry = articles.get(slug) ?? {};
       entry[lang] = { file, ...frontMatter(readFileSync(file, "utf8"), file) };
       articles.set(slug, entry);
