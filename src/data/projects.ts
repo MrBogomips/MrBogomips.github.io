@@ -39,8 +39,8 @@ export const PROJECTS: readonly CatalogProject[] = [
     repository: "MrBogomips/agent-orchestration/tree/main/session-hub",
     documentation: "https://mrbogomips.github.io/agent-orchestration/session-hub/",
     description: {
-      en: "Working across repos from one session skips each repo's rules, while parallel sessions step on each other. session-hub lets a master coordinate one child session per repository, each with a written scope. A hook blocks writes outside that repo, and anything else goes back to the master.",
-      it: "Un agente carica solo le regole del repository in cui parte, e più sessioni parallele hanno bisogno di limiti chiari. Con session-hub una sessione master avvia una figlia per repository, con un hook che blocca le scritture fuori ambito. Le figlie parlano solo con la master.",
+      en: "Working across repos from one session skips each repo's rules, while parallel sessions step on each other. With session-hub, a master session starts one child per repository, each with a written task and scope. The children talk only to the master.",
+      it: "Un agente carica solo le regole del repository in cui parte, e più sessioni parallele hanno bisogno di limiti chiari. Con session-hub una sessione master avvia una figlia per repository, ciascuna con un compito e un ambito scritti. Le figlie parlano solo con la master.",
     },
   },
   {
