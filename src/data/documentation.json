@@ -571,6 +571,12 @@
       "lang": "en"
     },
     {
+      "title": "safe-migration skill",
+      "text": "Changes what others use without stopping them: one plan for each change says who uses the old form, what each phase brings, how to go back, and who removes…",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/safe-migration/",
+      "lang": "en"
+    },
+    {
       "title": "technical-writing skill",
       "text": "Writes, revises, translates and reviews technical text for the reader it ends up with:",
       "href": "https://mrbogomips.github.io/eng-skills/skills/technical-writing/",
