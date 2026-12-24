@@ -1,12 +1,14 @@
 // The catalog of the projects, in the order of the way of working; the libraries and the toy come last. Each project is a
 // room: `hue` is its colour, the registry's for a project with a docs site of its own. `stages` are ids of stages.ts, the
-// first one its home; `tags` are of tags.ts. The theme checks them in the build. The drawings are in
+// first one its home; `tags` are of tags.ts and `purpose` is of purposes.ts. The theme checks them in the build. The drawings are in
 // src/lib/figures.ts and turns.ts.
 import type { LineProject } from "@mrbogomips/theme/line";
+import type { Purpose } from "./purposes";
 import type { Tag } from "./tags";
 
-export interface CatalogProject extends Omit<LineProject, "description" | "drawing" | "tags"> {
+export interface CatalogProject extends Omit<LineProject, "description" | "drawing" | "purpose" | "tags"> {
   readonly tags: readonly Tag[];
+  readonly purpose: Purpose;
   /** What it solves, in an impersonal voice. */
   readonly description: Readonly<Record<"en" | "it", string>>;
 }
@@ -14,7 +16,7 @@ export interface CatalogProject extends Omit<LineProject, "description" | "drawi
 export const PROJECTS: readonly CatalogProject[] = [
   {
     id: "claude-plugins", name: "claude-plugins", kind: "marketplace", hue: 232,
-    tags: ["ai", "claude-code"], stages: ["equip"],
+    tags: ["ai", "claude-code"], stages: ["equip"], purpose: "ready",
     install: "/plugin install harness-maker@mrbogomips",
     repository: "MrBogomips/claude-plugins",
     description: {
@@ -24,7 +26,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "harness-maker", name: "harness-maker", kind: "plugin", hue: 152,
-    tags: ["ai", "claude-code", "harness"], stages: ["setup"],
+    tags: ["ai", "claude-code", "harness"], stages: ["setup"], purpose: "ready",
     install: "/plugin install harness-maker@mrbogomips",
     repository: "MrBogomips/harness-maker",
     description: {
@@ -34,7 +36,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "session-hub", name: "session-hub", kind: "plugin", hue: 290,
-    tags: ["ai", "claude-code", "agents"], stages: ["herd"],
+    tags: ["ai", "claude-code", "agents"], stages: ["herd"], purpose: "lead",
     install: "/plugin install session-hub@mrbogomips",
     repository: "MrBogomips/agent-orchestration/tree/main/session-hub",
     documentation: "https://mrbogomips.github.io/agent-orchestration/session-hub/",
@@ -45,7 +47,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "agent-orchestration", name: "agent-orchestration", kind: "tool", hue: 274,
-    tags: ["ai", "claude-code"], stages: ["herd", "route"],
+    tags: ["ai", "claude-code"], stages: ["herd", "route"], purpose: "lead",
     repository: "MrBogomips/agent-orchestration",
     documentation: "https://mrbogomips.github.io/agent-orchestration/",
     description: {
@@ -55,7 +57,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "herdr-tools", name: "herdr-tools", kind: "tool", hue: 306,
-    tags: ["ai", "herdr"], stages: ["herd"],
+    tags: ["ai", "herdr"], stages: ["herd"], purpose: "lead",
     repository: "MrBogomips/herdr-tools",
     documentation: "https://mrbogomips.github.io/herdr-tools/",
     description: {
@@ -65,7 +67,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "askstage", name: "AskStage", kind: "plugin", hue: 356,
-    tags: ["ai", "claude-code", "agents"], stages: ["herd"],
+    tags: ["ai", "claude-code", "agents"], stages: ["herd"], purpose: "lead",
     install: "/plugin install askstage@mrbogomips",
     repository: "MrBogomips/askstage",
     documentation: "https://mrbogomips.github.io/askstage/",
@@ -76,7 +78,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "model-router", name: "model-router", kind: "plugin", hue: 262,
-    tags: ["ai", "claude-code", "agents"], stages: ["route"],
+    tags: ["ai", "claude-code", "agents"], stages: ["route"], purpose: "lead",
     install: "/plugin install model-router@mrbogomips",
     repository: "MrBogomips/agent-orchestration/tree/main/model-router",
     documentation: "https://mrbogomips.github.io/agent-orchestration/model-router/",
@@ -87,7 +89,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "zsh-claude-oneshot", name: "zsh-claude-oneshot", kind: "tool", hue: 12,
-    tags: ["ai", "claude-code", "zsh"], stages: ["route"],
+    tags: ["ai", "claude-code", "zsh"], stages: ["route"], purpose: "lead",
     repository: "MrBogomips/zsh-claude-oneshot",
     description: {
       en: "Sometimes you want one quick Claude Code prompt without opening a session or fighting shell quotes. This zsh plugin makes the model the command, so you type plain words right in your shell. Your hooks and project rules stay active, and the final answer goes straight to stdout for piping.",
@@ -96,7 +98,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "skills", name: "skills", kind: "plugin", hue: 176,
-    tags: ["ai", "claude-code"], stages: ["make"],
+    tags: ["ai", "claude-code"], stages: ["make"], purpose: "work",
     install: "/plugin install skills@mrbogomips",
     repository: "MrBogomips/skills",
     documentation: "https://mrbogomips.github.io/skills/",
@@ -107,7 +109,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "eng-skills", name: "eng-skills", kind: "plugin", hue: 190,
-    tags: ["ai", "docs"], stages: ["make"],
+    tags: ["ai", "docs"], stages: ["make"], purpose: "work",
     install: "/plugin install eng-skills@mrbogomips",
     repository: "MrBogomips/eng-skills",
     documentation: "https://mrbogomips.github.io/eng-skills/",
@@ -118,7 +120,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "pm-skills", name: "pm-skills", kind: "plugin", hue: 216,
-    tags: ["ai", "claude-code"], stages: ["make"],
+    tags: ["ai", "claude-code"], stages: ["make"], purpose: "work",
     install: "/plugin install pm-skills@mrbogomips",
     repository: "MrBogomips/pm-skills",
     documentation: "https://mrbogomips.github.io/pm-skills/",
@@ -129,7 +131,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "personal-voice", name: "personal-voice", kind: "plugin", hue: 318,
-    tags: ["ai", "writing"], stages: ["make"],
+    tags: ["ai", "writing"], stages: ["make"], purpose: "work",
     install: "/plugin install personal-voice@mrbogomips",
     repository: "MrBogomips/skills/tree/main/personal-voice",
     documentation: "https://mrbogomips.github.io/skills/plugins/personal-voice/",
@@ -140,9 +142,10 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "artifacts", name: "artifacts", kind: "plugin", hue: 136,
-    tags: ["ai", "diagrams"], stages: ["make"],
+    tags: ["ai", "diagrams"], stages: ["make"], purpose: "work",
     install: "/plugin install artifacts@mrbogomips",
     repository: "MrBogomips/artifacts",
+    documentation: "https://mrbogomips.github.io/artifacts/",
     description: {
       en: "The artifacts engineers keep drawing, like UML and ERD diagrams, sprint plans, Gantt charts, risk boards or status reports, burn time and tokens when an agent starts from a blank page. This plugin has a single goal: produce them efficiently in one consistent visual language, as pages you can review, comment on and theme.",
       it: "Diagrammi UML ed ERD, piani degli sprint, Gantt, registri dei rischi, report di avanzamento: gli artifact che si ridisegnano di continuo costano tempo e token se l’agente parte da zero. Questo plugin li produce in modo efficiente, con un linguaggio visivo coerente, in pagine da rivedere e commentare.",
@@ -150,7 +153,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "skill-maker", name: "skill-maker", kind: "plugin", hue: 342,
-    tags: ["ai", "claude-code"], stages: ["learn"],
+    tags: ["ai", "claude-code"], stages: ["learn"], purpose: "improve",
     install: "/plugin install skill-maker@mrbogomips",
     repository: "MrBogomips/skills/tree/main/skill-maker",
     documentation: "https://mrbogomips.github.io/skills/plugins/skill-maker/",
@@ -161,7 +164,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "kaizen", name: "kaizen", kind: "plugin", hue: 164,
-    tags: ["ai", "claude-code"], stages: ["learn"],
+    tags: ["ai", "claude-code"], stages: ["learn"], purpose: "improve",
     install: "/plugin install kaizen@mrbogomips",
     repository: "MrBogomips/skills/tree/main/kaizen",
     documentation: "https://mrbogomips.github.io/skills/plugins/kaizen/",
@@ -173,7 +176,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   {
     id: "monads", name: "Monads", kind: "library", hue: 200,
     signature: "T → Maybe<T> | Result<T>",
-    tags: ["dotnet", "functional"], stages: [],
+    tags: ["dotnet", "functional"], stages: [], purpose: "dotnet",
     repository: "bogoware/Monads",
     documentation: "https://bogoware.github.io/Monads/",
     description: {
@@ -183,7 +186,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "localization", name: "Localization", kind: "library", hue: 246,
-    tags: ["dotnet"], stages: [],
+    tags: ["dotnet"], stages: [], purpose: "dotnet",
     repository: "bogoware/Localization",
     documentation: "https://bogoware.github.io/Localization/",
     description: {
@@ -193,7 +196,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "moneta", name: "Moneta", kind: "library", hue: 146,
-    tags: ["dotnet", "ddd"], stages: [],
+    tags: ["dotnet", "ddd"], stages: [], purpose: "dotnet",
     repository: "bogoware/Moneta",
     description: {
       en: "Silent rounding errors in financial code can create or erase money without anyone noticing. Moneta is a C# library built around monetary value conservation: it tracks every rounding difference in a context and throws if you leave it unhandled, so no cent vanishes quietly.",
@@ -202,7 +205,7 @@ export const PROJECTS: readonly CatalogProject[] = [
   },
   {
     id: "kb-fx", name: "kb-fx", kind: "other", hue: 330,
-    tags: ["macos"], stages: [],
+    tags: ["macos"], stages: [], purpose: "fun",
     repository: "MrBogomips/kb-fx",
     description: {
       en: "kb-fx is a macOS keyboard toy that plays a sound on every keystroke, from typewriter clicks to notes from imported MIDI melodies, on any keyboard. On VIA-compatible mechanical boards it drives the backlight too without writing to EEPROM, restoring your original color when you stop it.",
