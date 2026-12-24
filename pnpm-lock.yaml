@@ -12,14 +12,14 @@ importers:
         specifier: ^8.2.1
         version: 8.2.1(@astrojs/markdown-satteri@0.4.10)(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1))
       '@mrbogomips/components':
-        specifier: ^0.14.2
-        version: 0.14.2(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1))
+        specifier: ^0.15.0
+        version: 0.15.0(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1))
       '@mrbogomips/seo':
         specifier: ^0.16.1
         version: 0.16.1(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1)))(@types/node@26.6.12)(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.66.1)
       '@mrbogomips/theme':
-        specifier: ^0.21.1
-        version: 0.21.1(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1)))(@types/node@26.6.12)(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.66.1)
+        specifier: ^0.21.2
+        version: 0.21.2(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1)))(@types/node@26.6.12)(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.66.1)
       '@mrbogomips/tokens':
         specifier: ^0.5.0
         version: 0.5.0
@@ -678,8 +678,8 @@ packages:
   '@jridgewell/sourcemap-codec@1.6.0':
     resolution: {integrity: sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==}
 
-  '@mrbogomips/components@0.14.2':
-    resolution: {integrity: sha512-Z0I7HY+uZD2B6voWFfutdVxgHDqOraNzWjM/Po65oDYwnfXQX7vSL2lJdTun4e5/9BTqI2ZCgff0hVDehZoNBA==, tarball: https://npm.pkg.github.com/download/@mrbogomips/components/0.14.2/57e72fe8f869118082903a4442476abf01f9c50d}
+  '@mrbogomips/components@0.15.0':
+    resolution: {integrity: sha512-tm4bUYaJ69/3nL2uRmDRazNLavTxjoaavvgAZcVjCwbrTgab1nqWO4iZslMk8oeAMI5ScsEJdPktMdl3OkhGNw==, tarball: https://npm.pkg.github.com/download/@mrbogomips/components/0.15.0/56335776850908b63e70a8aa2f198687830f4c02}
     peerDependencies:
       astro: ^7.4.13
 
@@ -691,8 +691,8 @@ packages:
       astro: ^7.4.13
       lighthouse: ^13.6.0
 
-  '@mrbogomips/theme@0.21.1':
-    resolution: {integrity: sha512-TvLy7WwERq+7PCz9sXon3QCEadS/KUrxRxGCCOxSlipZ7nNkImQCtSOkXm9/Cyeb+3c5IC/Wj1KUJag2gq90Pg==, tarball: https://npm.pkg.github.com/download/@mrbogomips/theme/0.21.1/00a94500c07e62105ca2e812fe5504e5900fa600}
+  '@mrbogomips/theme@0.21.2':
+    resolution: {integrity: sha512-8xvvujr9T7rIztinWCtOVZ5uPtDrHs2om0a+LgrGbrKWe5XgzGR8W2VbA072N9j1nmRweq9I2KUFGU1es75irQ==, tarball: https://npm.pkg.github.com/download/@mrbogomips/theme/0.21.2/c490f3000110be4c0b0665ca6c232ae70183058a}
     peerDependencies:
       '@astrojs/starlight': '>=0.43.2 <0.44.0'
       astro: ^7.4.13
@@ -3395,7 +3395,7 @@ snapshots:
 
   '@jridgewell/sourcemap-codec@1.6.0': {}
 
-  '@mrbogomips/components@0.14.2(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1))':
+  '@mrbogomips/components@0.15.0(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1))':
     dependencies:
       '@mrbogomips/tokens': 0.5.0
       astro: 7.4.13(@types/node@26.6.12)(yaml@2.9.1)
@@ -3423,10 +3423,10 @@ snapshots:
       - playwright-core
       - supports-color
 
-  '@mrbogomips/theme@0.21.1(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1)))(@types/node@26.6.12)(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.66.1)':
+  '@mrbogomips/theme@0.21.2(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1)))(@types/node@26.6.12)(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.66.1)':
     dependencies:
       '@astrojs/starlight': 0.43.2(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1))
-      '@mrbogomips/components': 0.14.2(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1))
+      '@mrbogomips/components': 0.15.0(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1))
       '@mrbogomips/seo': 0.16.1(@astrojs/starlight@0.43.2(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1)))(@types/node@26.6.12)(astro@7.4.13(@types/node@26.6.12)(yaml@2.9.1))(lighthouse@13.6.0(ajv@8.20.0))(playwright-core@1.66.1)
       '@mrbogomips/tokens': 0.5.0
       '@resvg/resvg-js': 2.6.2
