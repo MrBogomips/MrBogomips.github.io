@@ -1,7 +1,7 @@
 {
   "herdr-tools": [
     {
-      "title": "herdr-tools — plugins for people with too many Herdr spaces",
+      "title": "herdr-tools — the waiting agent, one key away",
       "text": "Tools for the Herdr terminal multiplexer: a sidebar that sorts and colours spaces by customer, tabs that name themselves and waiting agents one key away.",
       "href": "https://mrbogomips.github.io/herdr-tools/",
       "lang": "en"
@@ -31,7 +31,7 @@
       "lang": "en"
     },
     {
-      "title": "herdr-tools — plugin per chi ha troppi spazi in Herdr",
+      "title": "herdr-tools — l’agente che aspetta, a un tasto",
       "text": "Strumenti per il multiplexer di terminale Herdr: barra che ordina e colora gli spazi per cliente, schede con nome automatico e agenti in attesa a un tasto.",
       "href": "https://mrbogomips.github.io/herdr-tools/it/",
       "lang": "it"
@@ -63,8 +63,8 @@
   ],
   "agent-orchestration": [
     {
-      "title": "agent-orchestration — two plugins for Claude Code",
-      "text": "session-hub and model-router: two Claude Code plugins for teams that have outgrown a single session in a single repository.",
+      "title": "agent-orchestration — decide once, spend where it counts",
+      "text": "session-hub runs a job across several repositories with one place to decide. model-router gives each task the right model and measures whether it worked.",
       "href": "https://mrbogomips.github.io/agent-orchestration/",
       "lang": "en"
     },
@@ -111,8 +111,8 @@
       "lang": "en"
     },
     {
-      "title": "agent-orchestration — due plugin per Claude Code",
-      "text": "session-hub e model-router: due plugin per Claude Code pensati per i team a cui una sola sessione in un solo repository sta stretta.",
+      "title": "agent-orchestration — una decisione, la spesa dove conta",
+      "text": "session-hub gestisce più repository con un solo punto di controllo. model-router assegna il modello adatto a ogni attività e verifica i risultati.",
       "href": "https://mrbogomips.github.io/agent-orchestration/it/",
       "lang": "it"
     },
@@ -124,7 +124,7 @@
     },
     {
       "title": "Modi di lavorare",
-      "text": "Una persona con due ruoli, pair programming con l'IA e un team di prodotto mediato dall'IA: come session-hub cambia il modo di lavorare insieme.",
+      "text": "Una persona con due ruoli, pair programming con l’IA e un team di prodotto mediato dall’IA: come session-hub cambia il modo di lavorare insieme.",
       "href": "https://mrbogomips.github.io/agent-orchestration/it/scenarios/",
       "lang": "it"
     },
@@ -1373,6 +1373,12 @@
       "lang": "en"
     },
     {
+      "title": "Privacy and security in AskStage",
+      "text": "What AskStage keeps local, why the board's link must stay private, how pages are sandboxed, what is stored where, and what can leave your machine.",
+      "href": "https://mrbogomips.github.io/askstage/security/",
+      "lang": "en"
+    },
+    {
       "title": "Writing question pages for AskStage",
       "text": "The AskStage page contract for authors: declaring an ask, the page file, what a page can do, its six messages and the limits.",
       "href": "https://mrbogomips.github.io/askstage/page-authors/",
@@ -1386,7 +1392,7 @@
     },
     {
       "title": "AskStage — domande migliori, risposte e lavoro migliori",
-      "text": "AskStage dà un palcoscenico alle domande del tuo agente: pagine da vedere, cliccare e discutere nel browser, con la specifica e il codice accanto.",
+      "text": "AskStage dà un palcoscenico alle domande di un agente: pagine da vedere, provare e discutere nel browser, con la specifica e il codice accanto.",
       "href": "https://mrbogomips.github.io/askstage/it/",
       "lang": "it"
     },
@@ -1398,7 +1404,7 @@
     },
     {
       "title": "Una prima sessione sulla bacheca di AskStage",
-      "text": "Avvia AskStage con un prompt, lavora sulla pagina che l'agente costruisce, invia le risposte e spingi l'agente dalla chat se la pagina non va ancora.",
+      "text": "Avvia AskStage con un prompt, lavora sulla pagina che l’agente costruisce, invia le risposte e spingi l’agente dalla chat se la pagina non va ancora.",
       "href": "https://mrbogomips.github.io/askstage/it/first-session/",
       "lang": "it"
     },
@@ -1416,19 +1422,19 @@
     },
     {
       "title": "Link a documenti e pagine web sulla bacheca",
-      "text": "Leggi una specifica a cui l'agente rimanda, apri un documento nella sua applicazione o una pagina web in una nuova scheda, dalla finestra Links di AskStage.",
+      "text": "Leggi una specifica a cui l’agente rimanda, apri un documento nella sua applicazione o una pagina web in una nuova scheda, dalla finestra Links di AskStage.",
       "href": "https://mrbogomips.github.io/askstage/it/links/",
       "lang": "it"
     },
     {
-      "title": "La chat e lo stato dell'agente in AskStage",
-      "text": "Scrivi al tuo agente dalla bacheca di AskStage, leggi le sue risposte e segui che cosa sta facendo con lo stato dell'agente e la sua riga di attività.",
+      "title": "La chat e lo stato dell’agente in AskStage",
+      "text": "Scrivi al tuo agente dalla bacheca di AskStage, leggi le sue risposte e segui che cosa sta facendo con lo stato dell’agente e la sua riga di attività.",
       "href": "https://mrbogomips.github.io/askstage/it/chat/",
       "lang": "it"
     },
     {
       "title": "Disposizione, temi e preferenze in AskStage",
-      "text": "Disponi la bacheca di AskStage con il menu View, leggi l'avanzamento, aggiungi colori e font con i file di token di design e gestisci le preferenze.",
+      "text": "Disponi la bacheca di AskStage con il menu View, leggi l’avanzamento, aggiungi colori e font con i file di token di design e gestisci le preferenze.",
       "href": "https://mrbogomips.github.io/askstage/it/look/",
       "lang": "it"
     },
@@ -1440,8 +1446,14 @@
     },
     {
       "title": "Aprire la bacheca di AskStage dalla tua rete",
-      "text": "Attiva l'accesso LAN per aprire la bacheca di AskStage da un altro dispositivo della tua rete: il rischio, l'impostazione, che cosa fa e che cosa no.",
+      "text": "Attiva l’accesso LAN per aprire la bacheca di AskStage da un altro dispositivo della tua rete: il rischio, l’impostazione, che cosa fa e che cosa no.",
       "href": "https://mrbogomips.github.io/askstage/it/lan/",
+      "lang": "it"
+    },
+    {
+      "title": "Privacy e sicurezza in AskStage",
+      "text": "Che cosa AskStage tiene in locale, perché il link della bacheca deve restare privato, la sandbox delle pagine, che cosa salva e dove, e che cosa esce.",
+      "href": "https://mrbogomips.github.io/askstage/it/security/",
       "lang": "it"
     },
     {
@@ -1919,20 +1931,14 @@
   ],
   "localization": [
     {
-      "title": "Localization — FQDN-keyed localization for .NET",
-      "text": "Type-safe localization for .NET where each message is a class, keyed by its full type name, with culture fallback, DI and ASP.NET Core support.",
+      "title": "Localization — Typed messages, read in any language",
+      "text": "A .NET library where each message is a C# class: its name finds the translation, its properties fill it in, and every reader gets their own language.",
       "href": "https://bogoware.github.io/Localization/",
       "lang": "en"
     },
     {
-      "title": "Changelog of Bogoware.Localization",
-      "text": "All notable changes to Bogoware.Localization, following Keep a Changelog and Semantic Versioning.",
-      "href": "https://bogoware.github.io/Localization/changelog/",
-      "lang": "en"
-    },
-    {
       "title": "Installing Bogoware.Localization",
-      "text": "Install and configure Bogoware.Localization for .NET 8 or .NET 10 projects",
+      "text": "Install Bogoware.Localization from NuGet and set it up in a .NET 8 or .NET 10 project, with JSON templates and dependency injection.",
       "href": "https://bogoware.github.io/Localization/getting-started/installation/",
       "lang": "en"
     },
@@ -1950,13 +1956,13 @@
     },
     {
       "title": "The Provider Resolution Chain",
-      "text": "How the localization formatter resolves strings through a four-step provider chain",
+      "text": "How the localization formatter finds the string of a message, through a chain of four steps that always runs in the same order.",
       "href": "https://bogoware.github.io/Localization/concepts/provider-chain/",
       "lang": "en"
     },
     {
       "title": "Culture Fallback",
-      "text": "How the localization registry walks up the culture hierarchy to resolve templates",
+      "text": "How the registry finds a template, from the exact culture to its parent culture and then to the invariant one.",
       "href": "https://bogoware.github.io/Localization/concepts/culture-fallback/",
       "lang": "en"
     },
@@ -1974,13 +1980,13 @@
     },
     {
       "title": "JSON Serialization",
-      "text": "Automatically localize ILocalizable properties during JSON serialization with three configurable modes",
+      "text": "Turn the ILocalizable properties of a DTO into localized strings when it is serialized to JSON, in one of three modes.",
       "href": "https://bogoware.github.io/Localization/guides/json-serialization/",
       "lang": "en"
     },
     {
       "title": "ASP.NET Core Integration",
-      "text": "Wire Bogoware.Localization into the ASP.NET Core pipeline with per-request culture and automatic JSON localization",
+      "text": "Localize the JSON responses of an ASP.NET Core application in the language of each request, ProblemDetails included.",
       "href": "https://bogoware.github.io/Localization/guides/aspnetcore-integration/",
       "lang": "en"
     },
@@ -2117,14 +2123,20 @@
       "lang": "en"
     },
     {
-      "title": "Localization — Localizzazione per .NET con chiavi FQDN",
-      "text": "Localizzazione tipizzata per .NET in cui ogni messaggio è una classe, con il nome completo del tipo come chiave, fallback di cultura, DI e ASP.NET Core.",
+      "title": "Changelog of Bogoware.Localization",
+      "text": "All notable changes to Bogoware.Localization, following Keep a Changelog and Semantic Versioning.",
+      "href": "https://bogoware.github.io/Localization/changelog/",
+      "lang": "en"
+    },
+    {
+      "title": "Localization — Messaggi tipizzati, letti in ogni lingua",
+      "text": "Una libreria .NET in cui ogni messaggio è una classe C#: il nome trova la traduzione, le proprietà la completano e ognuno legge nella propria lingua.",
       "href": "https://bogoware.github.io/Localization/it/",
       "lang": "it"
     },
     {
       "title": "Installare Bogoware.Localization",
-      "text": "Installa Bogoware.Localization da NuGet e configuralo nei tuoi progetti .NET 8 o .NET 10, con i template JSON e la dependency injection.",
+      "text": "Installazione di Bogoware.Localization da NuGet e configurazione in un progetto .NET 8 o .NET 10, con i template JSON e la dependency injection.",
       "href": "https://bogoware.github.io/Localization/it/getting-started/installation/",
       "lang": "it"
     }

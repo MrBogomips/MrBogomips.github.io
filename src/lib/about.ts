@@ -23,12 +23,12 @@ export const ABOUT: Readonly<Record<"en" | "it", AboutCopy>> = {
       title: "The way here",
       trips: [
         {
-          title: "Machines", label: "Machines, in order", stops: ["Commodore, at 11", "Amiga", "Slackware Linux", "Tru64", "Windows NT"],
+          title: "Machines", label: "Machines, in order", stops: ["Commodore, at 11", "Amiga", "Slackware Linux", "Tru64"], fork: ["Windows NT", "macOS"],
           text: "I got started with computers at 11, writing BASIC on a Commodore. I came to Microsoft operating systems late in life. I still remember that one of the first things I tried on Windows NT was to install the POSIX subsystem. I had nothing against Windows: I just wanted to feel at home without moving house.",
         },
         {
-          title: "Languages", label: "Languages, in order", ongoing: true, stops: ["C/C++", "Perl", "Scala", "VB.NET", "C#", "Python", "TypeScript", "Go", "a bit of Rust", "Turbo prompting"],
-          text: "I spent decades learning ever more expressive languages, only to end up explaining to a machine, in Italian, “No, that’s not what I meant.”",
+          title: "Languages", label: "Languages, in order", ongoing: true, winding: true, stops: ["BASIC", "Pascal", "Fortran", "C/C++", "Perl", "Scala", "VB.NET", "C#", "Python", "TypeScript", "Go", "a bit of Rust", "Turbo prompting"],
+          text: "A partial list, just a little detour to celebrate a long career. No offence to the rest of the family: the ones who live in the terminal, the ones who have been questioning tables all their lives, and the ones written to run once and still in production. I spent decades learning ever more expressive languages, only to end up explaining to a machine, in Italian, “No, that’s not what I meant.”",
         },
       ],
     },
@@ -63,12 +63,12 @@ turbo_prompting: in production, with caution`,
       title: "La strada fin qui",
       trips: [
         {
-          title: "Macchine", label: "Macchine, in ordine", stops: ["Commodore, a 11 anni", "Amiga", "Slackware Linux", "Tru64", "Windows NT"],
+          title: "Macchine", label: "Macchine, in ordine", stops: ["Commodore, a 11 anni", "Amiga", "Slackware Linux", "Tru64"], fork: ["Windows NT", "macOS"],
           text: "La mia storia con i computer comincia a 11 anni, con il BASIC su Commodore. I sistemi operativi Microsoft li ho incontrati solo in tarda età: ricordo ancora che una delle prime cose che provai a fare con Windows NT fu installare il sottosistema POSIX. Non per ostilità, semplicemente volevo sentirmi a casa senza dover cambiare casa.",
         },
         {
-          title: "Linguaggi", label: "Linguaggi, in ordine", ongoing: true, stops: ["C/C++", "Perl", "Scala", "VB.NET", "C#", "Python", "TypeScript", "Go", "un po’ di Rust", "Turbo prompting"],
-          text: "Decenni passati a imparare linguaggi sempre più espressivi per ritrovarmi a spiegare in italiano a una macchina che «no, non era quello che intendevo».",
+          title: "Linguaggi", label: "Linguaggi, in ordine", ongoing: true, winding: true, stops: ["BASIC", "Pascal", "Fortran", "C/C++", "Perl", "Scala", "VB.NET", "C#", "Python", "TypeScript", "Go", "un po’ di Rust", "Turbo prompting"],
+          text: "Elenco parziale, giusto un excursus per celebrare la storia professionale. Il resto della famiglia non si offenda: chi vive nel terminale, chi interroga tabelle da una vita e chi doveva servire una volta sola ed è ancora in produzione. Decenni passati a imparare linguaggi sempre più espressivi per ritrovarmi a spiegare in italiano a una macchina che «no, non era quello che intendevo».",
         },
       ],
     },
