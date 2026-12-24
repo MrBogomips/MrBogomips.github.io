@@ -529,6 +529,12 @@
       "lang": "en"
     },
     {
+      "title": "codebase-conventions skill",
+      "text": "Writes the conventions of a codebase in one document, each with the place to copy it from and what keeps it, and records which tools check them, whether the…",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/codebase-conventions/",
+      "lang": "en"
+    },
+    {
       "title": "ddd-architect skill",
       "text": "Designs domain-driven architectures, from the bounded contexts of a system to the aggregates of one module, and reviews existing code against a catalogue of…",
       "href": "https://mrbogomips.github.io/eng-skills/skills/ddd-architect/",
@@ -784,18 +790,6 @@
       "title": "Skill ddd-architect: architetture domain-driven",
       "text": "Progetta architetture domain-driven, dai bounded context agli aggregati, e rivede il codice con un catalogo di regole DDD in report confrontabili.",
       "href": "https://mrbogomips.github.io/eng-skills/it/skills/ddd-architect/",
-      "lang": "it"
-    },
-    {
-      "title": "Skill docs-impact: impatto sulla documentazione",
-      "text": "Prima della consegna di un branch, indica quali sezioni della documentazione pubblica le sue modifiche rendono errate, incomplete o irraggiungibili.",
-      "href": "https://mrbogomips.github.io/eng-skills/it/skills/docs-impact/",
-      "lang": "it"
-    },
-    {
-      "title": "Skill technical-writing: testi tecnici chiari",
-      "text": "Scrive, rivede e controlla testi tecnici per il pubblico di ciascuno: commenti doc, API, manuali, note di rilascio, senza far trapelare ID di progetto.",
-      "href": "https://mrbogomips.github.io/eng-skills/it/skills/technical-writing/",
       "lang": "it"
     },
     {
