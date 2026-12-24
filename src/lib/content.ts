@@ -4,6 +4,7 @@ import { assertArticleTags } from "@mrbogomips/theme/catalog";
 import type { LineArticle, LineContent } from "@mrbogomips/theme/line";
 import { getCollection, render, type CollectionEntry } from "astro:content";
 import { PROJECTS } from "../data/projects";
+import { purposesIn } from "../data/purposes";
 import { STAGES } from "../data/stages";
 import { TAGS } from "../data/tags";
 import { TOPIC_HUES } from "../data/topics";
@@ -51,6 +52,7 @@ async function contentIn(lang: Lang): Promise<LineContent> {
     articles: await Promise.all(entries.map((entry) => articleOf(entry, lang))),
     projects: PROJECTS.map((project) => ({ ...project, description: project.description[lang], drawing: drawingOf(project.id) })),
     tags: TAGS,
+    purposes: purposesIn(lang),
     stages: STAGES.map(({ id, scene, words }) => ({ id, scene, ...words[lang] })),
   };
 }

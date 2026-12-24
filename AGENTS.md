@@ -37,7 +37,7 @@ repository gives them their content, and changes nothing of the look.
 | `src/lib/content.ts` | What every page and the search read: articles, projects, stages (option `content`) |
 | `src/lib/home.ts`, `src/lib/about.ts` | The words of the home and of the About page |
 | `src/data/projects.ts` | The catalog: hue, kind, tags, stages, repository, documentation, description |
-| `src/data/stages.ts`, `tags.ts`, `topics.ts` | The way of working, the tags, the hue of each topic |
+| `src/data/stages.ts`, `purposes.ts`, `tags.ts`, `topics.ts` | The way of working, what each project is for, the tags, the hue of each topic |
 | `src/lib/figures.ts`, `turns.ts` | The drawing of each project, and how it acts out its idea |
 | `src/lib/openings.ts` | The drawing at the top of an article, by slug |
 | `src/data/documentation.json` | The pages of the docs sites, for the search. A build rewrites it from their `llms.txt`: commit it |

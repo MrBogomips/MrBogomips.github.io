@@ -155,8 +155,8 @@
   ],
   "skills": [
     {
-      "title": "skills — general-purpose skills for coding agents",
-      "text": "Small skills for daily work with coding agents: finish with evidence, hand off work, settle decisions first, and have a second model check your text.",
+      "title": "skills — from the plan to done, without the detours",
+      "text": "Small skills for the moments where work with a coding agent goes astray: a plan nobody questioned, a break, a change of hands, a “done” nobody checked.",
       "href": "https://mrbogomips.github.io/skills/",
       "lang": "en"
     },
@@ -323,8 +323,8 @@
       "lang": "en"
     },
     {
-      "title": "skills — skill di uso generale per agenti di coding",
-      "text": "Piccole skill per il lavoro quotidiano con agenti di coding: chiudere una sessione con prove, passare le consegne, decidere prima e far rivedere i testi.",
+      "title": "skills — dal piano al «fatto», senza giri a vuoto",
+      "text": "Piccole skill per i punti in cui il lavoro con un agente si inceppa: il piano mai discusso, la pausa, il passaggio di consegne, il «fatto» senza prove.",
       "href": "https://mrbogomips.github.io/skills/it/",
       "lang": "it"
     },
@@ -807,8 +807,8 @@
   ],
   "pm-skills": [
     {
-      "title": "pm-skills — project management skills for Claude Code",
-      "text": "pm-skills keeps project state in small registers under git and drafts recurring project documents from them. Nothing changes without your approval.",
+      "title": "pm-skills — project governance, from decisions to reports",
+      "text": "Decisions, risks, change requests and actions recorded once, after confirmation: the basis of steering committee reports and of schedule and cost forecasts.",
       "href": "https://mrbogomips.github.io/pm-skills/",
       "lang": "en"
     },
@@ -1059,8 +1059,8 @@
       "lang": "en"
     },
     {
-      "title": "pm-skills — skill di project management per Claude Code",
-      "text": "pm-skills mantiene lo stato del progetto in piccoli registri sotto git e prepara le bozze dei documenti ricorrenti, sempre con la tua approvazione.",
+      "title": "pm-skills — governo del progetto, dalle decisioni ai report",
+      "text": "Decisioni, rischi, richieste di modifica e azioni registrati una volta sola, dopo conferma: la base dei report allo steering committee e delle previsioni.",
       "href": "https://mrbogomips.github.io/pm-skills/it/",
       "lang": "it"
     },
@@ -1392,7 +1392,7 @@
     },
     {
       "title": "AskStage — domande migliori, risposte e lavoro migliori",
-      "text": "AskStage dà un palcoscenico alle domande di un agente: pagine da vedere, provare e discutere nel browser, con la specifica e il codice accanto.",
+      "text": "AskStage trasforma le domande di un agente in pagine da vedere, provare e discutere nel browser, con la specifica e il codice accanto.",
       "href": "https://mrbogomips.github.io/askstage/it/",
       "lang": "it"
     },
@@ -1466,6 +1466,200 @@
       "title": "Contribuire ad AskStage",
       "text": "Segnala un bug o dai un feedback dalla bacheca di AskStage, apri una Issue su GitHub, proponi una funzione o invia una pull request con una modifica.",
       "href": "https://mrbogomips.github.io/askstage/it/contributing/",
+      "lang": "it"
+    }
+  ],
+  "artifacts": [
+    {
+      "title": "artifacts — diagrams and plans that match, every time",
+      "text": "A Claude Code plugin that turns a request into a diagram, a planning board or a report: nineteen kinds of page with one look, light and dark.",
+      "href": "https://mrbogomips.github.io/artifacts/",
+      "lang": "en"
+    },
+    {
+      "title": "Install the plugin",
+      "text": "Install the artifacts plugin in Claude Code with two commands, check what it needs, keep it up to date and remove it.",
+      "href": "https://mrbogomips.github.io/artifacts/install/",
+      "lang": "en"
+    },
+    {
+      "title": "The first artifact",
+      "text": "Ask for a diagram in plain words, open the page, ask for a change: how a request becomes a data file and a page that always match.",
+      "href": "https://mrbogomips.github.io/artifacts/first-artifact/",
+      "lang": "en"
+    },
+    {
+      "title": "Entity relationship diagrams",
+      "text": "Draw a database as an ERD in crow's foot notation from a description, SQL DDL or an ORM model: tables, keys, cardinalities and areas.",
+      "href": "https://mrbogomips.github.io/artifacts/erd/",
+      "lang": "en"
+    },
+    {
+      "title": "UML diagrams of structure",
+      "text": "Class, object, package, component, composite structure and deployment diagrams: when each one helps, what to ask and what it starts from.",
+      "href": "https://mrbogomips.github.io/artifacts/uml-structure/",
+      "lang": "en"
+    },
+    {
+      "title": "UML diagrams of behaviour",
+      "text": "Use case, sequence, communication, interaction overview, timing, activity and state machine diagrams: which one to ask for, and from what.",
+      "href": "https://mrbogomips.github.io/artifacts/uml-behaviour/",
+      "lang": "en"
+    },
+    {
+      "title": "Agile planning board",
+      "text": "Plan sprints on a board that shows load against capacity, release dates and dependencies, and answers when a story moves or is re-estimated.",
+      "href": "https://mrbogomips.github.io/artifacts/agile-board/",
+      "lang": "en"
+    },
+    {
+      "title": "Roadmaps to move by hand",
+      "text": "Draw initiatives as bars on lanes over time, with milestones and today, on a page where the bars can be dragged, stretched, added and removed.",
+      "href": "https://mrbogomips.github.io/artifacts/roadmap/",
+      "lang": "en"
+    },
+    {
+      "title": "Schedules and critical path",
+      "text": "A Gantt chart with baseline, milestones and critical path that computes the dates again when a duration, a constraint or the progress changes.",
+      "href": "https://mrbogomips.github.io/artifacts/schedule/",
+      "lang": "en"
+    },
+    {
+      "title": "Risk board with a live matrix",
+      "text": "Threats and opportunities on a probability and impact matrix, with responses, owners and reviews due, on a page where risks can be dragged.",
+      "href": "https://mrbogomips.github.io/artifacts/risk-board/",
+      "lang": "en"
+    },
+    {
+      "title": "Status reports on one screen",
+      "text": "A project status report as a page: overall health with its reason, the decisions needed and a card per dimension, then detail and sources.",
+      "href": "https://mrbogomips.github.io/artifacts/status-report/",
+      "lang": "en"
+    },
+    {
+      "title": "Read and explore a page",
+      "text": "Pan, zoom, change the level of detail and highlight what an element touches: the controls every artifact page shares, by mouse and keyboard.",
+      "href": "https://mrbogomips.github.io/artifacts/reading/",
+      "lang": "en"
+    },
+    {
+      "title": "Review a page and correct it",
+      "text": "Comment on any element on an AskStage board, or edit a board by hand, and bring comments and changes back into the data without retyping them.",
+      "href": "https://mrbogomips.github.io/artifacts/review/",
+      "lang": "en"
+    },
+    {
+      "title": "Themes, light and dark",
+      "text": "One theme file restyles every artifact, in light and in dark: choose a shipped theme, record it for the project, or write a theme of your own.",
+      "href": "https://mrbogomips.github.io/artifacts/themes/",
+      "lang": "en"
+    },
+    {
+      "title": "Models and command line",
+      "text": "The data file behind each artifact, where it goes, and how to write a page from it without an agent: commands, options and exit codes.",
+      "href": "https://mrbogomips.github.io/artifacts/models/",
+      "lang": "en"
+    },
+    {
+      "title": "What was measured, and how",
+      "text": "Tokens, time and cost of three artifact types with and without the plugin: the figures, the conditions they were taken in, and their limits.",
+      "href": "https://mrbogomips.github.io/artifacts/measurements/",
+      "lang": "en"
+    },
+    {
+      "title": "artifacts — diagrammi e piani coerenti, ogni volta",
+      "text": "Un plugin di Claude Code che da una richiesta ricava un diagramma, una board o un report: diciannove tipi di pagina, un solo aspetto.",
+      "href": "https://mrbogomips.github.io/artifacts/it/",
+      "lang": "it"
+    },
+    {
+      "title": "Installare il plugin",
+      "text": "Installare il plugin artifacts in Claude Code con due comandi, verificare che cosa richiede, aggiornarlo e rimuoverlo.",
+      "href": "https://mrbogomips.github.io/artifacts/it/install/",
+      "lang": "it"
+    },
+    {
+      "title": "Chiedere il primo artifact",
+      "text": "Chiedere un diagramma a parole, aprire la pagina, chiedere una modifica: come una richiesta diventa un file di dati e una pagina coerente.",
+      "href": "https://mrbogomips.github.io/artifacts/it/first-artifact/",
+      "lang": "it"
+    },
+    {
+      "title": "Diagrammi entità-relazioni",
+      "text": "Disegnare un database come ERD in notazione crow’s foot da una descrizione, dal DDL SQL o da un modello ORM: tabelle, chiavi e cardinalità.",
+      "href": "https://mrbogomips.github.io/artifacts/it/erd/",
+      "lang": "it"
+    },
+    {
+      "title": "Diagrammi UML di struttura",
+      "text": "Diagrammi delle classi, degli oggetti, dei package, dei componenti, di struttura composita e di deployment: quando servono e che cosa chiedere.",
+      "href": "https://mrbogomips.github.io/artifacts/it/uml-structure/",
+      "lang": "it"
+    },
+    {
+      "title": "Diagrammi UML di comportamento",
+      "text": "Casi d’uso, sequenza, comunicazione, panoramica delle interazioni, tempi, attività e macchine a stati: quale chiedere, e a partire da che cosa.",
+      "href": "https://mrbogomips.github.io/artifacts/it/uml-behaviour/",
+      "lang": "it"
+    },
+    {
+      "title": "Agile board per pianificare",
+      "text": "Pianificare gli sprint su una board che mostra carico e capacità, date di rilascio e dipendenze, e reagisce quando una storia si sposta.",
+      "href": "https://mrbogomips.github.io/artifacts/it/agile-board/",
+      "lang": "it"
+    },
+    {
+      "title": "Roadmap da spostare a mano",
+      "text": "Iniziative come barre su corsie nel tempo, con milestone e la linea di oggi, in una pagina dove le barre si trascinano, allungano e aggiungono.",
+      "href": "https://mrbogomips.github.io/artifacts/it/roadmap/",
+      "lang": "it"
+    },
+    {
+      "title": "Schedule e percorso critico",
+      "text": "Un Gantt con baseline, milestone e percorso critico, che ricalcola le date quando cambiano una durata, un vincolo o l’avanzamento.",
+      "href": "https://mrbogomips.github.io/artifacts/it/schedule/",
+      "lang": "it"
+    },
+    {
+      "title": "Risk board con matrice",
+      "text": "Minacce e opportunità su una matrice di probabilità e impatto, con risposte, responsabili e revisioni, in una pagina dove i rischi si trascinano.",
+      "href": "https://mrbogomips.github.io/artifacts/it/risk-board/",
+      "lang": "it"
+    },
+    {
+      "title": "Status report in una schermata",
+      "text": "Lo stato di un progetto in una pagina: salute complessiva con il motivo, decisioni da prendere e una scheda per dimensione, poi dettaglio e fonti.",
+      "href": "https://mrbogomips.github.io/artifacts/it/status-report/",
+      "lang": "it"
+    },
+    {
+      "title": "Leggere ed esplorare una pagina",
+      "text": "Spostarsi, ingrandire, cambiare il livello di dettaglio ed evidenziare che cosa tocca un elemento: i comandi comuni, con mouse e tastiera.",
+      "href": "https://mrbogomips.github.io/artifacts/it/reading/",
+      "lang": "it"
+    },
+    {
+      "title": "Rivedere una pagina e correggerla",
+      "text": "Commentare ogni elemento su una board di AskStage, o modificare una board a mano, e riportare commenti e modifiche nei dati senza riscriverli.",
+      "href": "https://mrbogomips.github.io/artifacts/it/review/",
+      "lang": "it"
+    },
+    {
+      "title": "Temi, modalità chiara e scura",
+      "text": "Un solo file di tema cambia l’aspetto di ogni artifact, in chiaro e in scuro: scegliere un tema incluso, annotarlo nel progetto o scriverne uno.",
+      "href": "https://mrbogomips.github.io/artifacts/it/themes/",
+      "lang": "it"
+    },
+    {
+      "title": "Modelli e riga di comando",
+      "text": "Il file di dati dietro ogni artifact, dove si trova e come ricavarne una pagina senza agente: comandi, opzioni e codici di uscita.",
+      "href": "https://mrbogomips.github.io/artifacts/it/models/",
+      "lang": "it"
+    },
+    {
+      "title": "Che cosa è stato misurato, e come",
+      "text": "Token, tempo e costo di tre tipi di artifact con e senza il plugin: i valori, le condizioni in cui sono stati raccolti e i loro limiti.",
+      "href": "https://mrbogomips.github.io/artifacts/it/measurements/",
       "lang": "it"
     }
   ],
@@ -1918,7 +2112,7 @@
     },
     {
       "title": "Monads — Le monadi Maybe e Result per C#",
-      "text": "Le monadi Result e Maybe per C#, componibili, che sostituiscono le eccezioni con pipeline esplicite e concatenabili, su .NET Standard 2.1 e .NET 8, 9 e 10.",
+      "text": "Monadi Result e Maybe componibili per C#: sostituiscono le eccezioni con pipeline esplicite e concatenabili su .NET Standard 2.1 e .NET 8, 9 e 10.",
       "href": "https://bogoware.github.io/Monads/it/",
       "lang": "it"
     },
@@ -2130,7 +2324,7 @@
     },
     {
       "title": "Localization — Messaggi tipizzati, letti in ogni lingua",
-      "text": "Una libreria .NET in cui ogni messaggio è una classe C#: il nome trova la traduzione, le proprietà la completano e ognuno legge nella propria lingua.",
+      "text": "Una libreria .NET in cui ogni messaggio è una classe C#: il nome individua la traduzione e le proprietà la completano, nella lingua di chi legge.",
       "href": "https://bogoware.github.io/Localization/it/",
       "lang": "it"
     },
