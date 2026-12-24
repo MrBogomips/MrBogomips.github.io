@@ -11,8 +11,8 @@ export default defineSiteConfig("blog", {
   // An article with a drawn diagram is an .mdx file.
   astro: { integrations: [mdx()] },
   valueProposition: {
-    en: "Notes on software, technology and work",
-    it: "Appunti su software, tecnologia e lavoro",
+    en: "Software and AI notes by Giovanni Costagliola",
+    it: "Software e AI, appunti di Giovanni Costagliola",
   },
   // GitHub Discussions of this repository, through giscus (values from giscus.app). giscus.json admits
   // only https://mrbogomips.github.io, so local previews show the link to GitHub instead of the widget.
