@@ -6,11 +6,17 @@ published: 2026-12-24
 tags: [ai, agents, architecture, ddd]
 topic: 'Software Architecture'
 ---
+import WhereIsTheProblem from "../../../components/WhereIsTheProblem.astro";
+
 Every so often the same rant goes viral on social media, almost always with the usual numbers: *"4 developers, 12 microservices. To change one feature we have to touch 5 services, update 3 APIs, run 5 deploys in the right order and pray that Kubernetes holds up. Weren't they supposed to be independent?"*
 
 It's such a common scenario that it gets a bitter smile out of anyone who has worked in software for more than a few years. The pain it describes is real. The problem is that these rants almost always mistake the symptom for the cause.
 
 If releasing a change means coordinating five deploys in sequence, you don't have a problem with microservices. <mark>You designed a monolith and simply deployed it as separate processes.</mark>
+
+:::engraving{yellow="0.61,0.92"}
+![Engraving: one single, enormous block of stone rests on three wooden handcarts in a row. One man pushes from the left, one from the right; the third cart has lost a wheel and sags, and another man looks down at the wheel on the ground, in yellow.](../images/when-to-use-microservices.webp "Three carts, one block. Lose a wheel and they all stop.")
+:::
 
 ## Execution isolation vs. logical isolation
 
@@ -45,18 +51,7 @@ Then there's a point that online debates always take for granted: *"For one feat
 - **If it's a change local to a single business process**, the fact that it affects 5 services is overwhelming proof that the domain was modelled badly, or that the boundaries were drawn along technical layers (e.g. one service per CRUD entity) instead of business capabilities.
 - **If instead it's a cross-cutting initiative** that legitimately involves several subdomains (e.g. a new billing policy that affects orders, payments and notifications), then <mark>the problem isn't that several services are touched, but that you have to *release them together in the right order*.</mark> In a well-designed architecture, backward-compatible contracts, API versioning and asynchronous communication are there precisely to avoid synchronised releases.
 
-```mermaid
-flowchart LR
-  accTitle: A change touches 5 services: where is the problem?
-  accDescr: A change touches 5 services. If it is local to a single business process, the boundaries of the domain are wrong. If it is a cross-cutting initiative, what matters is how it is released. If the services have to go out together and in order, backward-compatible contracts, versioning and asynchronous communication are missing; if each goes out on its own, the architecture works.
-  A[Touches 5 services] --> B{What kind?}
-  B -->|local| C[Wrong boundaries]
-  B -->|cross-cutting| D{In lockstep?}
-  D -->|yes, in order| E[Fix the contracts]
-  D -->|no| F[Fine as it is]
-%% ink1: C E
-%% hot: D>E
-```
+<WhereIsTheProblem />
 
 ## The paradigm shift: 4 architects and hordes of AI agents
 

@@ -1,0 +1,75 @@
+---
+// A change touches five services: where is the problem? The straight line is the change that is fine; each fork leaves it
+// for a problem and stops there. One drawing for wide screens and one for phones, which the theme shows by width.
+import Diagram from "@mrbogomips/theme/line/Diagram.astro";
+import { path, run, stop, type Point } from "@mrbogomips/theme/line/drawing";
+import { pageLanguage, pickLabels } from "@mrbogomips/components";
+
+const LABELS = {
+  en: {
+    title: "A change touches 5 services: where is the problem?",
+    description:
+      "A change touches 5 services. If it is local to a single business process, the boundaries of the domain are wrong. If it is a cross-cutting initiative, what matters is how it is released. If the services have to go out together and in order, backward-compatible contracts, versioning and asynchronous communication are missing; if each goes out on its own, the architecture works.",
+    start: "Touches 5 services", kind: "What kind of change?", local: "local", boundaries: "Wrong boundaries",
+    crossing: "cross-cutting", together: "Released together?", ordered: "yes, in order", contracts: "Contracts to rethink", no: "no", fine: "Fine as it is",
+  },
+  it: {
+    title: "Una modifica tocca 5 servizi: dov’è il problema?",
+    description:
+      "Una modifica tocca 5 servizi. Se è locale a un solo processo di business, i confini del dominio sono sbagliati. Se è un’iniziativa trasversale, conta come si rilascia: se i servizi vanno rilasciati insieme e in ordine, mancano i contratti retrocompatibili, il versioning e la comunicazione asincrona; se ognuno esce per conto suo, l’architettura funziona.",
+    start: "Tocca 5 servizi", kind: "Che modifica è?", local: "locale", boundaries: "Confini sbagliati",
+    crossing: "trasversale", together: "Rilasci insieme?", ordered: "sì, in ordine", contracts: "Contratti da rivedere", no: "no", fine: "Va bene così",
+  },
+};
+
+type Anchor = "start" | "middle" | "end";
+
+const lang = pageLanguage(Astro.locals, Astro.currentLocale);
+const t = pickLabels(LABELS, lang, "where-is-the-problem");
+
+const BRANCH = "ln ln--alt";
+const text = (x: number, y: number, words: string, { anchor = "start", strong = false }: { anchor?: Anchor; strong?: boolean } = {}): string =>
+  `<text class="fig__t${strong ? " fig__t--strong" : ""}" x="${x}" y="${y}" text-anchor="${anchor}">${words}</text>`;
+// Only one drawing shows at a time, so each has its text alternative. The Markdown copy of the page reads the wide one's.
+const ALTERNATIVE = {
+  wide: `role="img" aria-labelledby="problem-title" aria-describedby="problem-desc"><title id="problem-title">${t.title}</title><desc id="problem-desc">${t.description}</desc>`,
+  tall: `role="img" aria-label="${t.description}">`,
+};
+const drawing = (layout: "wide" | "tall", width: number, height: number, parts: readonly string[]): string =>
+  `<svg data-diagram="drawn" class="fig fig--dia fig--${layout}" viewBox="0 0 ${width} ${height}" style="--fw:${layout === "wide" ? 7 : 6}" ${ALTERNATIVE[layout]}${parts.join("")}</svg>`;
+
+/** The line runs across; each problem hangs below its fork. */
+function wide(): string {
+  const [y, low] = [70, 200];
+  const x = { start: 30, kind: 300, together: 620, end: 950 };
+  const problem = (from: number, condition: string, outcome: string): string => {
+    const track: Point[] = [[from, y], [from, low], [from + 190, low]];
+    return run(track, 30, BRANCH) + path(`M${from + 190} ${low - 15} V${low + 15}`, BRANCH) + text(from + 20, 134, condition) + text(from + 34, low + 36, outcome, { strong: true });
+  };
+  return drawing("wide", 980, 250, [
+    problem(x.kind, t.local, t.boundaries), problem(x.together, t.ordered, t.contracts),
+    path(`M${x.start} ${y} H${x.end}`),
+    stop(x.kind, y, 13), stop(x.together, y, 13), stop(x.end, y, 10), stop(x.start, y, 10),
+    text(x.start - 11, y - 34, t.start), text(x.kind, y - 34, t.kind, { anchor: "middle", strong: true }), text(x.together, y - 34, t.together, { anchor: "middle", strong: true }),
+    text(x.end + 10, y - 34, t.fine, { anchor: "end", strong: true }),
+    text((x.kind + x.together) / 2 + 10, y + 32, t.crossing, { anchor: "middle" }), text((x.together + x.end) / 2, y + 32, t.no, { anchor: "middle" }),
+  ]);
+}
+
+/** The line runs down; each problem leaves to the right of its fork. */
+function tall(): string {
+  const [x, far, beside] = [22, 326, 46];
+  const y = { start: 24, kind: 132, together: 302, end: 440 };
+  const problem = (at: number, condition: string, outcome: string): string =>
+    path(`M${x} ${at} H${far}`, BRANCH) + path(`M${far} ${at - 14} V${at + 14}`, BRANCH) + text(beside, at + 28, condition) + text(beside, at + 50, outcome, { strong: true });
+  return drawing("tall", 350, 464, [
+    problem(y.kind, t.local, t.boundaries), problem(y.together, t.ordered, t.contracts),
+    path(`M${x} ${y.start} V${y.end}`),
+    stop(x, y.kind, 11), stop(x, y.together, 11), stop(x, y.end, 9), stop(x, y.start, 9),
+    text(beside, y.start + 5, t.start), text(beside, y.kind - 22, t.kind, { strong: true }), text(beside, y.together - 22, t.together, { strong: true }),
+    text(beside, y.kind + 100, t.crossing), text(beside, y.together + 88, t.no), text(beside, y.end + 5, t.fine, { strong: true }),
+  ]);
+}
+---
+
+<Diagram id="where-is-the-problem" lang={lang} title={t.title} caption={t.title} drawing={wide() + tall()} />

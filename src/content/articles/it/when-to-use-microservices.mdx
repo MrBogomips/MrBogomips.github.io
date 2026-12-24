@@ -6,11 +6,17 @@ published: 2026-12-24
 tags: [ai, agents, architecture, ddd]
 topic: 'Software Architecture'
 ---
+import WhereIsTheProblem from "../../../components/WhereIsTheProblem.astro";
+
 Ogni tanto sui social torna virale lo stesso sfogo, quasi sempre con i soliti numeri: *«4 sviluppatori, 12 microservizi. Per modificare una funzionalità dobbiamo toccare 5 servizi, aggiornare 3 API, fare 5 deploy nell'ordine giusto e pregare che Kubernetes regga. Ma non dovevano essere indipendenti?»*
 
 È uno scenario talmente diffuso da far sorridere amaramente chiunque lavori nel software da più di qualche anno. Il dolore che descrive è reale. Il problema è che, quasi sempre, in questi sfoghi si confonde il sintomo con la causa.
 
 Se per rilasciare una modifica devi coordinare cinque deploy in sequenza, non hai un problema con i microservizi. <mark>Hai progettato un monolite e l'hai semplicemente deployato in processi separati.</mark>
+
+:::engraving{yellow="0.61,0.92"}
+![Incisione: su tre carretti di legno in fila poggia un unico, enorme blocco di pietra. Un uomo spinge da sinistra, uno da destra; il terzo carretto ha perso una ruota e si è piegato, e un altro uomo guarda la ruota a terra, in giallo.](../images/when-to-use-microservices.webp "Tre carretti, un solo blocco. Basta una ruota e si fermano tutti.")
+:::
 
 ## Isolamento esecutivo vs. Isolamento logico
 
@@ -45,18 +51,7 @@ C'è poi un punto che nei dibattiti online viene sempre dato per scontato: *«Pe
 - **Se è una modifica locale a un singolo processo di business**, il fatto che impatti 5 servizi è la prova schiacciante che il dominio è stato modellato male o che i confini sono stati tracciati per strati tecnici (es. un servizio per entità CRUD) invece che per capacità di business.
 - **Se invece è un'iniziativa trasversale** che legittimamente coinvolge più sottodomini (es. una nuova politica di fatturazione che impatta ordini, pagamenti e notifiche), allora <mark>il problema non è che vengano toccati più servizi, ma il fatto che tu debba *rilasciarli insieme nell'ordine giusto*.</mark> In un'architettura progettata bene, i contratti retrocompatibili, il versioning delle API e la comunicazione asincrona servono esattamente a evitare i rilasci sincronizzati.
 
-```mermaid
-flowchart LR
-  accTitle: Una modifica tocca 5 servizi: dov'è il problema?
-  accDescr: Una modifica tocca 5 servizi. Se è locale a un solo processo di business, i confini del dominio sono sbagliati. Se è un'iniziativa trasversale, conta come si rilascia: se i servizi vanno rilasciati insieme e in ordine, mancano i contratti retrocompatibili, il versioning e la comunicazione asincrona; se ognuno esce per conto suo, l'architettura funziona.
-  A[Tocca 5 servizi] --> B{Che modifica è?}
-  B -->|locale| C[Confini sbagliati]
-  B -->|trasversale| D{Rilasci insieme?}
-  D -->|sì, in ordine| E[Contratti da rivedere]
-  D -->|no| F[Va bene così]
-%% ink1: C E
-%% hot: D>E
-```
+<WhereIsTheProblem />
 
 ## Il cambio di paradigma: 4 architetti e orde di AI Agent
 
