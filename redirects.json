@@ -12,5 +12,7 @@
   "style-guide/": "about/",
   "it/style-guide/": "it/about/",
   "name/": "about/",
-  "it/name/": "it/about/"
+  "it/name/": "it/about/",
+  "projects/moneta/": "projects/",
+  "it/projects/moneta/": "it/projects/"
 }
