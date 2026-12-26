@@ -6,14 +6,15 @@
   "scripts": {
     "build": "astro build --force && cp verification/*.html dist/",
     "check:articles": "node scripts/check-articles.mjs",
+    "check:catalog": "node scripts/check-catalog.mjs",
     "dev": "astro dev",
     "preview": "astro preview"
   },
   "dependencies": {
     "@astrojs/mdx": "^8.2.1",
     "@mrbogomips/components": "^0.15.1",
-    "@mrbogomips/seo": "^0.18.0",
-    "@mrbogomips/theme": "^0.23.0",
+    "@mrbogomips/seo": "^0.19.0",
+    "@mrbogomips/theme": "^0.24.0",
     "@mrbogomips/tokens": "^0.5.0",
     "astro": "^7.4.13"
   },

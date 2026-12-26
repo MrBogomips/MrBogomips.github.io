@@ -3,9 +3,9 @@ import type { HomeCopy } from "@mrbogomips/theme/line";
 
 export const HOME: Readonly<Record<"en" | "it", HomeCopy>> = {
   en: {
-    description: "Notes on software, architecture and AI by Giovanni Costagliola, software architect in Milan: ideas to explore and experiences to share.",
-    statement: "Ideas to explore, experiences to share.",
-    who: "Notes on software, technology and work.",
+    description: "Notes and experiments on building software with AI agents, by Giovanni Costagliola, software architect in Milan.",
+    statement: "Mentor the machines.",
+    who: "Notes and experiments with AI agents.",
     caption: '<i lang="la">Errare</i> means both to err and to wander.',
     why: {
       title: "Why this blog",
@@ -27,7 +27,7 @@ export const HOME: Readonly<Record<"en" | "it", HomeCopy>> = {
       projects: { title: "Open source", text: "Libraries, tools and experiments, some born from a real problem and some just from the curiosity to try something new." },
       ai: { title: "Building with AI", text: "What AI agents make possible in software development, where they fall short and what questions are still open." },
     },
-    projects: "Most of these projects belong to one way of working with coding agents: equip, set up, herd, route, make, learn. Then round again.",
+    projects: "Most of these projects belong to one way of working with coding agents: equip, set up, design, herd, make, learn. Then round again.",
     openProject: "harness-maker",
     close: {
       title: "Perfection can take a seat and wait.",
@@ -37,9 +37,10 @@ export const HOME: Readonly<Record<"en" | "it", HomeCopy>> = {
     },
   },
   it: {
-    description: "Appunti su software, architettura e AI di Giovanni Costagliola, software architect a Milano: idee da esplorare ed esperienze da condividere.",
-    statement: "Idee da esplorare e qualche esperienza da condividere.",
-    who: "Appunti su software, tecnologia e lavoro.",
+    description: "Appunti ed esperimenti su come costruire software con gli agenti AI, di Giovanni Costagliola, software architect a Milano.",
+    statement: "Mentor the machines.",
+    statementLang: "en",
+    who: "Appunti ed esperimenti con gli agenti AI.",
     caption: '<i lang="la">Errare</i> vuol dire sia sbagliare sia vagare.',
     why: {
       title: "Perché questo blog",
@@ -61,7 +62,7 @@ export const HOME: Readonly<Record<"en" | "it", HomeCopy>> = {
       projects: { title: "Open source", text: "Librerie, strumenti ed esperimenti nati a volte da un problema concreto, a volte solo dalla curiosità di provare qualcosa di nuovo." },
       ai: { title: "Costruire con l’AI", text: "Cosa si riesce a fare con gli agenti AI nello sviluppo software, dove invece non arrivano e le domande che restano aperte." },
     },
-    projects: "Quasi tutti questi progetti rientrano in un unico modo di lavorare con i coding agent: attrezzare, configurare, coordinare, assegnare, creare, imparare. E poi da capo.",
+    projects: "Quasi tutti questi progetti rientrano in un unico modo di lavorare con i coding agent: attrezzare, configurare, progettare, coordinare, creare, imparare. E poi da capo.",
     openProject: "harness-maker",
     close: {
       title: "La perfezione può accomodarsi e aspettare.",
