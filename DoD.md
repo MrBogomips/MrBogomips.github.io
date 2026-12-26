@@ -3,6 +3,7 @@
 ## Requirements
 
 - [ ] Article conventions hold (both languages, slug, tags, topic, no H1, engraving with its text alternative and caption, title and description lengths): `pnpm check:articles`
+- [ ] Every plugin and every single skill is classified: `pnpm check:catalog`
 - [ ] The site builds and its static checks pass: `pnpm build`
 - [ ] Links in the build resolve: `pnpm exec mrbogomips-seo check:links dist --site blog`
 - [ ] When an article is added or changed:

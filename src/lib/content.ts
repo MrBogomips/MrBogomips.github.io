@@ -5,9 +5,11 @@ import type { LineArticle, LineContent } from "@mrbogomips/theme/line";
 import { getCollection, render, type CollectionEntry } from "astro:content";
 import { PROJECTS } from "../data/projects";
 import { purposesIn } from "../data/purposes";
+import { skillsAt } from "../data/skills";
 import { STAGES } from "../data/stages";
 import { TAGS } from "../data/tags";
 import { TOPIC_HUES } from "../data/topics";
+import { AI } from "./ai";
 import { engravingOf } from "./engraving";
 import { drawingOf } from "./figures";
 import { asLang, LANGS, type Lang } from "./languages";
@@ -53,7 +55,8 @@ async function contentIn(lang: Lang): Promise<LineContent> {
     projects: PROJECTS.map((project) => ({ ...project, description: project.description[lang], drawing: drawingOf(project.id) })),
     tags: TAGS,
     purposes: purposesIn(lang),
-    stages: STAGES.map(({ id, scene, words }) => ({ id, scene, ...words[lang] })),
+    ai: AI[lang],
+    stages: STAGES.map(({ id, scene, words }) => ({ id, scene, ...words[lang], skills: skillsAt(id, lang) })),
   };
 }
 

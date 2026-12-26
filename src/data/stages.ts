@@ -12,43 +12,43 @@ export const STAGES: readonly Stage[] = [
   {
     id: "equip", scene: "claude-plugins",
     words: {
-      en: { name: "Equip", gloss: "the agents", text: "Two commands and the whole shelf is yours." },
-      it: { name: "Attrezzare", gloss: "gli agenti", text: "Due comandi e hai tutta la raccolta pronta." },
+      en: { name: "Equip", gloss: "the agents", text: "The claude-plugins marketplace collects the cycle's plugins for coding agents. Adding it makes them available to install." },
+      it: { name: "Attrezzare", gloss: "gli agenti", text: "Il marketplace claude-plugins raccoglie i plugin del ciclo per i coding agent. Una volta aggiunto, li rende disponibili per l’installazione." },
     },
   },
   {
     id: "setup", scene: "harness-maker",
     words: {
-      en: { name: "Set up", gloss: "the repository", text: "Give the repo its own agents, skills, and orchestrator before the first task." },
-      it: { name: "Configurare", gloss: "il repository", text: "Dai al repository agenti, skill e un orchestratore prima del primo task." },
+      en: { name: "Set up", gloss: "the repository", text: "Before the first task, harness-maker gives the repository its own agents, skills, and orchestrator." },
+      it: { name: "Configurare", gloss: "il repository", text: "Prima del primo task, harness-maker dota il repository di agenti, skill e un orchestratore dedicati." },
+    },
+  },
+  {
+    id: "plan", scene: "askstage",
+    words: {
+      en: { name: "Design", gloss: "before building", text: "Tools for thinking with the agent: maieutic tests a plan with questions, and solution-shaping defines the solution level by level. AskStage shows the questions in the browser." },
+      it: { name: "Progettare", gloss: "prima di costruire", text: "Strumenti per ragionare con l’agente: maieutic mette alla prova un piano con domande e solution-shaping definisce la soluzione per livelli. AskStage mostra le domande nel browser." },
     },
   },
   {
     id: "herd", scene: "herdr-tools",
     words: {
-      en: { name: "Herd", gloss: "the sessions", text: "More agents than tabs: name them, color them, queue the ones waiting for you." },
-      it: { name: "Coordinare", gloss: "le sessioni", text: "Più agenti che tab: dai loro un nome, un colore e metti in coda quelli che ti aspettano." },
-    },
-  },
-  {
-    id: "route", scene: "model-router",
-    words: {
-      en: { name: "Route", gloss: "to the right model", text: "The right model for each task, and sometimes the model is the command." },
-      it: { name: "Assegnare", gloss: "al modello giusto", text: "Il modello giusto per ogni task. A volte il nome del modello è il comando." },
+      en: { name: "Herd", gloss: "sessions and models", text: "When many sessions are open, these tools distinguish them by name and color, show which agents are waiting, and assign each task the right model." },
+      it: { name: "Coordinare", gloss: "sessioni e modelli", text: "Quando le sessioni aperte sono molte, questi strumenti le distinguono per nome e colore, segnalano gli agenti in attesa e assegnano a ogni task il modello adatto." },
     },
   },
   {
     id: "make", scene: "artifacts",
     words: {
-      en: { name: "Make", gloss: "the work itself", text: "Hand off, draw, document, and write in your own voice." },
-      it: { name: "Creare", gloss: "quello che serve", text: "Passa il task, disegna, documenta e scrivi con la tua voce." },
+      en: { name: "Make", gloss: "the work itself", text: "Plugins and skills to write code, documentation, and prose; draw diagrams; and generate images. zsh-claude-oneshot runs a quick prompt from the shell without opening a session." },
+      it: { name: "Creare", gloss: "quello che serve", text: "Plugin e skill per scrivere codice, documentazione e testi, disegnare diagrammi e generare immagini. zsh-claude-oneshot esegue un prompt veloce dalla shell, senza aprire una sessione." },
     },
   },
   {
     id: "learn", scene: "kaizen",
     words: {
-      en: { name: "Learn", gloss: "from the rework", text: "Trace rework back to its cause and fix the harness, not the symptom." },
-      it: { name: "Imparare", gloss: "dal lavoro rifatto", text: "Risali alle cause del lavoro rifatto e correggi l’harness alla radice." },
+      en: { name: "Learn", gloss: "from the rework", text: "kaizen reviews the session, traces rework to its causes, and proposes corrections to the harness. It does not apply them on its own. Every change needs approval." },
+      it: { name: "Imparare", gloss: "dal lavoro rifatto", text: "kaizen esamina la sessione, risale alle cause del lavoro rifatto e propone correzioni all’harness. Non le applica da solo: ogni modifica va approvata." },
     },
   },
 ];

@@ -61,6 +61,9 @@ export const TURNS: Readonly<Record<string, readonly Turn[]>> = {
     // It tries the step that is not there yet, and comes back.
     { dot: [go([[226, 47], [306, 47]], [0, 900]), go([[306, 47], [226, 47]], [1200, 2100])] },
   ],
+  "sec-skills": [alone([[200, M]], [[200, M]], [0, 900, 1800])],
+  "ui-skills": [alone([[200, M]], [[200, M]], [0, 900, 1800])],
+  "ops-skills": [{ dot: [go([[200, M], [280, M], [280, 50], [120, 50], [120, M], [200, M]], [0, 3200])] }],
   "pm-skills": [
     // Today moves on, from the start of the plan.
     { dot: [{ at: [0, 700], by: [-230, 0] }, { at: [900, 3600], by: [0, 0], ease: "even" }], today: [{ at: [0, 700], by: [-230, 0] }, { at: [900, 3600], by: [0, 0], ease: "even" }] },

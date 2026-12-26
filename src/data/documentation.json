@@ -493,8 +493,8 @@
   ],
   "eng-skills": [
     {
-      "title": "eng-skills — engineering skills for Claude Code",
-      "text": "A Claude Code plugin to help your agents write documentation that fits its readers, preserves technical facts and keeps up with the code.",
+      "title": "eng-skills — engineering governed with method",
+      "text": "Four plugins for Claude Code that support professionals in the methodical governance of their responsibilities: engineering, interface, security, operations.",
       "href": "https://mrbogomips.github.io/eng-skills/",
       "lang": "en"
     },
@@ -568,6 +568,12 @@
       "title": "integration-design skill",
       "text": "Settles how data moves between the parts of a system and to the systems around it, and keeps the answer in one file:",
       "href": "https://mrbogomips.github.io/eng-skills/skills/integration-design/",
+      "lang": "en"
+    },
+    {
+      "title": "legacy-modernization skill",
+      "text": "Changes code that has no tests or no clear boundaries in three steps, each with its commit:",
+      "href": "https://mrbogomips.github.io/eng-skills/skills/legacy-modernization/",
       "lang": "en"
     },
     {
@@ -769,9 +775,15 @@
       "lang": "en"
     },
     {
-      "title": "eng-skills — skill di ingegneria per Claude Code",
-      "text": "Un plugin per Claude Code che aiuta i tuoi agenti a scrivere documentazione adatta a chi la legge, tecnicamente accurata e al passo con il codice.",
+      "title": "eng-skills — responsabilità governate con metodo",
+      "text": "Quattro plugin per Claude Code che sostengono i professionisti nel governo metodico delle loro responsabilità: ingegneria, interfaccia, sicurezza, operations.",
       "href": "https://mrbogomips.github.io/eng-skills/it/",
+      "lang": "it"
+    },
+    {
+      "title": "Installa e configura eng-skills",
+      "text": "Come installare il plugin eng-skills e configurarlo per un progetto, secondo quanto descritto nel README del repository.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/setup/",
       "lang": "it"
     },
     {
@@ -781,15 +793,117 @@
       "lang": "it"
     },
     {
+      "title": "Skill api-design: contratti OpenAPI",
+      "text": "Tiene il contratto OpenAPI e gli esempi dei messaggi di un servizio REST come file controllati in CI, e ne fa review e ricognizione con report fissi.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/api-design/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill cicd-pipelines: pipeline CI/CD",
+      "text": "Progetta e ottimizza pipeline CI/CD, GitHub Actions per prima, per un feedback più rapido sulle pull request e meno minuti fatturati.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/cicd-pipelines/",
+      "lang": "it"
+    },
+    {
       "title": "Skill clean-architecture: architettura pulita",
       "text": "Rivede l'architettura applicativa (regola di dipendenza, SOLID) e orienta il nuovo codice lontano dagli anti-pattern della casa.",
       "href": "https://mrbogomips.github.io/eng-skills/it/skills/clean-architecture/",
       "lang": "it"
     },
     {
+      "title": "Skill codebase-conventions: le convenzioni",
+      "text": "Mette per iscritto le convenzioni di un codebase, da dove copiarle e chi le fa rispettare, e decide fra un repository o più.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/codebase-conventions/",
+      "lang": "it"
+    },
+    {
       "title": "Skill ddd-architect: architetture domain-driven",
       "text": "Progetta architetture domain-driven, dai bounded context agli aggregati, e rivede il codice con un catalogo di regole DDD in report confrontabili.",
       "href": "https://mrbogomips.github.io/eng-skills/it/skills/ddd-architect/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill design-simplifier: semplificare i design",
+      "text": "Mette alla prova un design prima che venga realizzato, propone cosa tagliare e mostra, requisito per requisito, che non si perde nulla.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/design-simplifier/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill docs-impact: impatto sulla documentazione",
+      "text": "Prima della consegna di un branch, indica quali sezioni della documentazione pubblica le sue modifiche rendono errate, incomplete o irraggiungibili.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/docs-impact/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill domain-kb-read: interrogare il dominio",
+      "text": "Risponde alle domande sul business a partire dalla knowledge base di dominio e dice dove la base e il codice si contraddicono.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/domain-kb-read/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill domain-kb-write: scrivere il dominio",
+      "text": "Tiene in un solo posto il significato del dominio di un prodotto: un file Markdown per termine, regola, processo, attore o decisione.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/domain-kb-write/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill integration-design: scambi di dati",
+      "text": "Decide come le parti di un sistema e i sistemi esterni si scambiano dati, registra ogni scambio e job e li rivede con regole fisse.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/integration-design/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill legacy-modernization: codice senza test",
+      "text": "Modifica il codice esistente senza test in passi verificabili: prima fissa ciò che fa oggi, poi sposta la struttura, infine cambia il comportamento.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/legacy-modernization/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill persistence-design: i dati salvati",
+      "text": "Decide come un sistema salva i dati, registra database, mapping, clienti, report e garanzie e li rivede secondo regole fisse.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/persistence-design/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill safe-migration: modifiche senza fermi",
+      "text": "Pianifica come cambiare o rimuovere ciò che altri usano, a sistema acceso, con responsabile e scadenza, e blocca in CI rimozioni non previste.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/safe-migration/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill technical-writing: testi tecnici chiari",
+      "text": "Scrive, rivede e verifica testi tecnici per il pubblico di ciascuno: commenti doc, API, manuali, note di rilascio, senza far trapelare ID di progetto.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/technical-writing/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill test-strategy: come si testa",
+      "text": "Registra come un progetto fa i test, li scrive e li rivede di conseguenza, e segnala i test saltati senza motivo o data, o scaduti.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/skills/test-strategy/",
+      "lang": "it"
+    },
+    {
+      "title": "Agente adr-reviewer: review del registro ADR",
+      "text": "Un subagente in sola lettura che rivede l'intero registro degli ADR e restituisce un report a forma fissa, con gravità e path:line.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/agents/adr-reviewer/",
+      "lang": "it"
+    },
+    {
+      "title": "Agente api-reviewer: review di API e messaggi",
+      "text": "Subagente in sola lettura che rivede API HTTP e messaggi di un servizio rispetto ai contratti, o in modalità survey li descrive soltanto.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/agents/api-reviewer/",
+      "lang": "it"
+    },
+    {
+      "title": "Agente clean-architecture-reviewer: review",
+      "text": "Un subagente in sola lettura che rivede un codebase secondo clean architecture e SOLID, con report a forma fissa, ID delle regole e path:line.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/agents/clean-architecture-reviewer/",
+      "lang": "it"
+    },
+    {
+      "title": "Agente ddd-reviewer: review DDD e CQRS",
+      "text": "Subagente in sola lettura che rivede un codebase secondo le regole DDD e CQRS, o in modalità audit ne descrive i pattern, con path:line.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/agents/ddd-reviewer/",
       "lang": "it"
     },
     {
@@ -802,6 +916,144 @@
       "title": "Agente documentation-writer",
       "text": "Un subagent che svolge nel proprio contesto un lavoro di documentazione circoscritto: l'API pubblica di un modulo, una guida o i commenti dopo una modifica.",
       "href": "https://mrbogomips.github.io/eng-skills/it/agents/documentation-writer/",
+      "lang": "it"
+    },
+    {
+      "title": "Agente project-reviewer: review di progetto",
+      "text": "Subagente in sola lettura che rivede un progetto, un design o un branch secondo il catalogo di regole di una skill, con path:line.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/agents/project-reviewer/",
+      "lang": "it"
+    },
+    {
+      "title": "Agente simplicity-reviewer: review del design",
+      "text": "Subagente in sola lettura che mette alla prova design, specifiche e piani prima della realizzazione, in cerca di ciò che si può tagliare.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/agents/simplicity-reviewer/",
+      "lang": "it"
+    },
+    {
+      "title": "Agente test-reviewer: review dei test",
+      "text": "Subagente che rivede i test di una modifica o di un progetto secondo la strategia dichiarata, con report a forma fissa e path:line.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/agents/test-reviewer/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill delivery: pipeline CI/CD e branch",
+      "text": "Progetta, velocizza, descrive e rivede le pipeline CI/CD, con GitHub Actions; decide branch e approvazioni; trova le vie di attacco ai workflow.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ops-skills/skills/delivery/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill environments: ambienti e costi",
+      "text": "Decide dove gira un sistema e quanto costa, e controlla che ogni ambiente fornisca le impostazioni lette dai servizi, senza segreti nel repository.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ops-skills/skills/environments/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill incident-readiness: reperibilità",
+      "text": "Prepara chi è reperibile e impara dagli incidenti: un runbook provato per ogni allarme, analisi senza colpevoli e check su ciò che manca o è scaduto.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ops-skills/skills/incident-readiness/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill observability: log, metriche e SLO",
+      "text": "Imposta, controlla e rivede log e misure dei servizi: un contratto di log, richieste tracciabili, nessun dato personale, obiettivi con error budget.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ops-skills/skills/observability/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill performance-engineering: velocità",
+      "text": "Decide quanto deve essere veloce un sistema, lo misura sotto carico reale e lo velocizza con prove: uno script misura e distingue i cali dal rumore.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ops-skills/skills/performance-engineering/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill release-rollout: rilasci e flag",
+      "text": "Decide come una nuova versione raggiunge gli utenti, cosa la ferma e come si torna indietro, e tiene in ordine i feature flag con controlli in CI.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ops-skills/skills/release-rollout/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill resilience: guasti e backup",
+      "text": "Registra cosa fa il sistema senza ogni dipendenza e come i dati si copiano, ripristinano e cancellano, e segnala lacune e ripristini troppo vecchi.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ops-skills/skills/resilience/",
+      "lang": "it"
+    },
+    {
+      "title": "Agente delivery-reviewer: review di un ambito",
+      "text": "Un subagente in sola lettura che rivede un ambito del repository secondo le sue regole, con un report a gravità fisse e path:line.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ops-skills/agents/delivery-reviewer/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill access-control: permessi",
+      "text": "Esplicita chi può chiamare ogni operazione: un permesso per operazione, un inventario generato e un test di rifiuto, verificati in CI.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/sec-skills/skills/access-control/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill data-protection: dati personali",
+      "text": "Censisce i dati personali memorizzati (classe, finalità, conservazione), verifica il censimento in CI e rivede che cosa si registra e si invia.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/sec-skills/skills/data-protection/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill supply-chain: dipendenze",
+      "text": "Descrive le dipendenze dirette di un progetto NuGet, Maven o Gradle, verifica versioni e sorgenti e riporta ciò che trova il tuo scanner.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/sec-skills/skills/supply-chain/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill threat-modeling: minacce",
+      "text": "Scrive e mantiene il modello delle minacce in un file committato (confini, minacce, invarianti, rischi) che la CI segnala a ogni nuovo ingresso.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/sec-skills/skills/threat-modeling/",
+      "lang": "it"
+    },
+    {
+      "title": "Agente security-design-reviewer: review",
+      "text": "Un subagente in sola lettura che rivede un progetto secondo le regole di sicurezza adottate, con un report a forma fissa, gravità fisse e path:line.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/sec-skills/agents/security-design-reviewer/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill ui-check: controlli del frontend",
+      "text": "Esegue i controlli di un frontend nella misura giusta per ogni modifica, ne legge i report e tiene distinto «non eseguito» da «superato».",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ui-skills/skills/ui-check/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill ui-feature: schermate e stati",
+      "text": "Costruisce o modifica una schermata con i componenti del kit UI, con un elenco degli stati approvato da una persona e una story testata per ciascuno.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ui-skills/skills/ui-feature/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill ui-kit: componenti del kit UI",
+      "text": "Aggiunge o modifica un componente del kit UI, con una proposta approvata, un contratto scritto e una story testata per ogni variante, stato e tasto.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ui-skills/skills/ui-kit/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill ui-prototype: prototipi di flusso",
+      "text": "Crea una pagina grigia cliccabile che risolve una domanda aperta su un nuovo flusso, registra chi decide e quando, e la tiene separata dall'applicazione.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ui-skills/skills/ui-prototype/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill ui-setup: controlli sull'interfaccia",
+      "text": "Prepara un frontend React e TypeScript, passo dopo passo, perché colori a mano, componenti non approvati e stati mancanti facciano fallire un controllo.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ui-skills/skills/ui-setup/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill ui-tokens: i design token",
+      "text": "Modifica i design token di un frontend (colori, spaziature, temi, contrasto) nella loro unica fonte e ricompila gli stili con i controlli superati.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ui-skills/skills/ui-tokens/",
+      "lang": "it"
+    },
+    {
+      "title": "Agente ui-reviewer: review del frontend",
+      "text": "Subagente in sola lettura che rivede una pull request di un frontend e cerca ciò che i controlli non vedono: duplicati, stati mancanti, asserzioni vuote.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ui-skills/agents/ui-reviewer/",
       "lang": "it"
     }
   ],
@@ -850,19 +1102,19 @@
     },
     {
       "title": "The status-report skill",
-      "text": "Drafts the status report for the reporting period from the project's registers and tools, outcomes first.",
+      "text": "Drafts the period's status report from the project's registers and tools, outcomes first, with colors backed by facts and a critical review when it matters.",
       "href": "https://mrbogomips.github.io/pm-skills/skills/status-report/",
       "lang": "en"
     },
     {
       "title": "The change-request skill",
-      "text": "Keeps CHANGES.md, the change log, with each change request's impact on scope, schedule, cost and risk, a critical review of the analysis, who decided and when.",
+      "text": "Keeps CHANGES.md, the change log, with the impact of each request on scope, schedule, cost and risk, who decided and when, and its implementation.",
       "href": "https://mrbogomips.github.io/pm-skills/skills/change-request/",
       "lang": "en"
     },
     {
       "title": "The retrospective skill",
-      "text": "Prepares a retrospective with the facts of the period and the state of the previous actions, then records keep, change and try with owned, dated actions.",
+      "text": "Prepares a retrospective with the facts and the state of past actions, then records keep, change and try, never about people.",
       "href": "https://mrbogomips.github.io/pm-skills/skills/retrospective/",
       "lang": "en"
     },
@@ -898,19 +1150,19 @@
     },
     {
       "title": "The sprint-review skill",
-      "text": "Drafts the sprint review, with what was delivered against the Sprint Goal and the Definition of Done, what was not and why.",
+      "text": "Drafts the sprint review, with what was delivered against the Sprint Goal and the Definition of Done, what was not, and the feedback.",
       "href": "https://mrbogomips.github.io/pm-skills/skills/sprint-review/",
       "lang": "en"
     },
     {
       "title": "The backlog-refinement skill",
-      "text": "Checks the readiness of the top of the backlog, proposes splits and an order with reasons, flags stale and duplicate items.",
+      "text": "Checks the readiness of the top of the backlog, proposes splits and an order with reasons, and flags stale and duplicate items.",
       "href": "https://mrbogomips.github.io/pm-skills/skills/backlog-refinement/",
       "lang": "en"
     },
     {
       "title": "The release-plan skill",
-      "text": "Drafts the release plan with its goal, a scope cut into likely, at risk and unlikely by a throughput forecast, 50/85/95% dates.",
+      "text": "Drafts the release plan, with the scope cut into likely, at risk and unlikely by a throughput forecast, 50/85/95% dates and release criteria.",
       "href": "https://mrbogomips.github.io/pm-skills/skills/release-plan/",
       "lang": "en"
     },
@@ -922,25 +1174,25 @@
     },
     {
       "title": "The flow-metrics skill",
-      "text": "Computes the team's cycle time, throughput, WIP and work item age against the SLE from a saved snapshot of the transition history, compares snapshots over time.",
+      "text": "Cycle time, throughput, WIP and work item age against the SLE, from saved snapshots, with the DORA metrics when the tools allow.",
       "href": "https://mrbogomips.github.io/pm-skills/skills/flow-metrics/",
       "lang": "en"
     },
     {
       "title": "The delivery-forecast skill",
-      "text": "Forecasts when a number of items will be done, or how many by a date, with a Monte Carlo simulation of the team's weekly throughput.",
+      "text": "Forecasts when items will be done, or how many by a date, from the team's throughput, as 50/85/95% ranges with their assumptions.",
       "href": "https://mrbogomips.github.io/pm-skills/skills/delivery-forecast/",
       "lang": "en"
     },
     {
       "title": "The schedule-check skill",
-      "text": "Critical path, float and slip against the approved baseline, computed over the project's working calendar from the schedule tool or SCHEDULE.md.",
+      "text": "Critical path, float and slip against the approved baseline, from the schedule tool or SCHEDULE.md, which also keeps the history of baselines.",
       "href": "https://mrbogomips.github.io/pm-skills/skills/schedule-check/",
       "lang": "en"
     },
     {
       "title": "The estimate skill",
-      "text": "Three-point (PERT) and analogous estimates of effort and cost, every number from a script, cost from the rates per role in BUDGET.md.",
+      "text": "Three-point (PERT) and analogous estimates of effort and cost, every number from a script, with the rates per role of BUDGET.md.",
       "href": "https://mrbogomips.github.io/pm-skills/skills/estimate/",
       "lang": "en"
     },
@@ -964,7 +1216,7 @@
     },
     {
       "title": "The publish-deliverable skill",
-      "text": "Renders a Markdown deliverable into Word, PDF, slides, email or an artifact with the renderer the project declares.",
+      "text": "Renders a Markdown deliverable into Word, PDF, slides, email or an artifact, and sends it only through a declared write tool after confirmation.",
       "href": "https://mrbogomips.github.io/pm-skills/skills/publish-deliverable/",
       "lang": "en"
     },
@@ -1000,7 +1252,7 @@
     },
     {
       "title": "The capacity-register skill",
-      "text": "Keeps CAPACITY.md, the project calendar and each member's allocation and absences with no reasons.",
+      "text": "Keeps CAPACITY.md, the project calendar with each member's allocation and absences, no reasons, and answers how many person-days a period has.",
       "href": "https://mrbogomips.github.io/pm-skills/skills/capacity-register/",
       "lang": "en"
     },
@@ -1030,7 +1282,7 @@
     },
     {
       "title": "The pm-coach skill",
-      "text": "A coach that reads your project's registers, asks a few questions and gives reasoned advice, a straight answer or Socratic questions.",
+      "text": "A coach that reads your project's registers, asks a few questions, gives reasoned advice or a straight answer, and points to the skill for the next step.",
       "href": "https://mrbogomips.github.io/pm-skills/skills/pm-coach/",
       "lang": "en"
     },
@@ -1337,6 +1589,12 @@
       "lang": "en"
     },
     {
+      "title": "Get the most out of AskStage",
+      "text": "When to use the board or the terminal, which level of detail to ask for, how to prepare a deep session, and the mistakes that cost you time or answers.",
+      "href": "https://mrbogomips.github.io/askstage/best-use/",
+      "lang": "en"
+    },
+    {
       "title": "Answering questions on the AskStage board",
       "text": "Answer on a page or a plain question, check what will be sent in the review, then send, postpone or decline, or ask the agent to change the question first.",
       "href": "https://mrbogomips.github.io/askstage/answering/",
@@ -1412,6 +1670,12 @@
       "title": "Galleria di prompt: bacheche da chiedere",
       "text": "Prompt che avviano AskStage con /askstage e costruiscono bacheche interattive: roadmap, diagrammi di sequenza, revisioni, simulazioni, e perché li avvii tu.",
       "href": "https://mrbogomips.github.io/askstage/it/prompts/",
+      "lang": "it"
+    },
+    {
+      "title": "Usare AskStage al meglio",
+      "text": "Quando usare la bacheca o il terminale, quale livello di dettaglio chiedere, come preparare una sessione deep e gli errori che fanno perdere tempo o risposte.",
+      "href": "https://mrbogomips.github.io/askstage/it/best-use/",
       "lang": "it"
     },
     {
@@ -1714,14 +1978,20 @@
     },
     {
       "title": "Check the installation with the doctor",
-      "text": "How the FilierAI doctor checks Node, the filierai command, git, gh, the domain plugins, the contract, the hooks and the filierai/ folder, and proposes fixes.",
+      "text": "How the FilierAI doctor checks Node, the filierai command, your shell, git, gh, the plugins, the hooks and the filierai/ folder, and proposes the fixes.",
       "href": "https://mrbogomips.github.io/filierai-docs/manual/doctor/",
       "lang": "en"
     },
     {
       "title": "Set up a project with FilierAI",
-      "text": "How the setup skill interviews the people who own a project, records each choice with its author or the reason it was skipped, and writes the filierai/ folder.",
+      "text": "How the setup wizard asks one step at a time, records each choice with its author or the reason it was skipped, and writes the filierai/ folder.",
       "href": "https://mrbogomips.github.io/filierai-docs/manual/setup/",
+      "lang": "en"
+    },
+    {
+      "title": "Move a task along the line",
+      "text": "How to run a task on the FilierAI line: enter it, confirm its threshold, answer what it asks, read its state, and what the --role option guarantees.",
+      "href": "https://mrbogomips.github.io/filierai-docs/manual/line/",
       "lang": "en"
     },
     {
@@ -1738,7 +2008,7 @@
     },
     {
       "title": "Reference of the filierai command",
-      "text": "Reference of the filierai command: its three groups, the options every command accepts, the exit statuses and the version it prints.",
+      "text": "Reference of the filierai command: its four groups, the options each group accepts, the exit statuses, and how to read the version installed.",
       "href": "https://mrbogomips.github.io/filierai-docs/reference/cli/",
       "lang": "en"
     },
@@ -1746,6 +2016,12 @@
       "title": "Reference of filierai project",
       "text": "Reference of the filierai project commands: validate the filierai/ folder, show the interview coverage, select checks, read plugins, traces and frictions.",
       "href": "https://mrbogomips.github.io/filierai-docs/reference/cli/project/",
+      "lang": "en"
+    },
+    {
+      "title": "Reference of filierai line",
+      "text": "Reference of the filierai line commands: who runs each one, its arguments, what it does, and the exit statuses of the group.",
+      "href": "https://mrbogomips.github.io/filierai-docs/reference/cli/line/",
       "lang": "en"
     },
     {
@@ -1758,6 +2034,18 @@
       "title": "The filierai/ folder",
       "text": "Reference of the files FilierAI keeps in a project: index, role map, decisions, patterns, interview answers and checks map, with their fields.",
       "href": "https://mrbogomips.github.io/filierai-docs/reference/project-folder/",
+      "lang": "en"
+    },
+    {
+      "title": "The line's configuration: line.md",
+      "text": "Reference of filierai/line.md, the configuration of the FilierAI line: its keys, the thresholds, the floor rules, the treatments and the model of each station.",
+      "href": "https://mrbogomips.github.io/filierai-docs/reference/line-configuration/",
+      "lang": "en"
+    },
+    {
+      "title": "The suite's domain plugins and their skills",
+      "text": "The four domain plugins of the FilierAI suite: versions, contract, how to install them, their skills and the topics of the taxonomy each skill covers.",
+      "href": "https://mrbogomips.github.io/filierai-docs/reference/plugins/",
       "lang": "en"
     },
     {
@@ -1810,14 +2098,20 @@
     },
     {
       "title": "Verificare l'installazione con il doctor",
-      "text": "Come il doctor di FilierAI verifica Node, il comando filierai, git, gh, i plugin di dominio, il contratto, gli hook e la cartella filierai/, e propone i rimedi.",
+      "text": "Come il doctor di FilierAI verifica Node, il comando filierai, la tua shell, git, gh, i plugin, gli hook e la cartella filierai/, e propone i rimedi.",
       "href": "https://mrbogomips.github.io/filierai-docs/it/manual/doctor/",
       "lang": "it"
     },
     {
       "title": "Configurare un progetto",
-      "text": "Come lo skill di setup intervista i responsabili di un progetto, registra ogni scelta con l'autore o la ragione del salto, e scrive la cartella filierai/.",
+      "text": "Come il wizard di setup procede un passo alla volta, registra ogni scelta con l'autore o la ragione del salto, e scrive la cartella filierai/.",
       "href": "https://mrbogomips.github.io/filierai-docs/it/manual/setup/",
+      "lang": "it"
+    },
+    {
+      "title": "Portare un task lungo la linea",
+      "text": "Come far avanzare un task sulla linea di FilierAI: inserirlo, confermarne la soglia, rispondere, leggerne lo stato, e che cosa garantisce --role.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/manual/line/",
       "lang": "it"
     },
     {
@@ -1834,7 +2128,7 @@
     },
     {
       "title": "Riferimento del comando filierai",
-      "text": "Riferimento del comando filierai: i suoi tre gruppi, le opzioni che ogni comando accetta, i codici di uscita e la versione che stampa.",
+      "text": "Riferimento del comando filierai: i suoi quattro gruppi, le opzioni che ciascuno accetta, i codici di uscita e come leggere la versione installata.",
       "href": "https://mrbogomips.github.io/filierai-docs/it/reference/cli/",
       "lang": "it"
     },
@@ -1842,6 +2136,12 @@
       "title": "Riferimento di filierai project",
       "text": "Riferimento dei comandi filierai project: validare la cartella filierai/, copertura dell'intervista, controlli da eseguire, plugin, tracce e frizioni.",
       "href": "https://mrbogomips.github.io/filierai-docs/it/reference/cli/project/",
+      "lang": "it"
+    },
+    {
+      "title": "Riferimento di filierai line",
+      "text": "Riferimento dei comandi filierai line: chi lancia ciascuno, i suoi argomenti, che cosa fa, e i codici di uscita del gruppo.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/reference/cli/line/",
       "lang": "it"
     },
     {
@@ -1854,6 +2154,18 @@
       "title": "La cartella filierai/",
       "text": "Riferimento dei file che FilierAI tiene in un progetto: indice, mappa dei ruoli, decisioni, pattern, risposte dell'intervista e mappa dei controlli.",
       "href": "https://mrbogomips.github.io/filierai-docs/it/reference/project-folder/",
+      "lang": "it"
+    },
+    {
+      "title": "La configurazione della linea: line.md",
+      "text": "Riferimento di filierai/line.md, la configurazione della linea di FilierAI: chiavi, soglie, regole di soglia minima, trattamenti e modello di ogni stazione.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/reference/line-configuration/",
+      "lang": "it"
+    },
+    {
+      "title": "I plugin di dominio della suite",
+      "text": "I quattro plugin di dominio della suite di FilierAI: versioni, contratto, come installarli, i loro skill e i temi della tassonomia che ciascuno copre.",
+      "href": "https://mrbogomips.github.io/filierai-docs/it/reference/plugins/",
       "lang": "it"
     }
   ],

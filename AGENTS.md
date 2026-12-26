@@ -17,6 +17,7 @@ pnpm build    # astro build; the seo integration runs the static checks and fail
 pnpm dev      # development server, http://localhost:4321/, opened in Microsoft Edge
 pnpm preview  # serves dist/ locally: the preview the author approves before every publication
 pnpm check:articles   # article conventions the schema cannot express (scripts/check-articles.mjs)
+pnpm check:catalog    # every plugin of the marketplace and every single skill has its place (scripts/check-catalog.mjs; needs the network)
 pnpm exec mrbogomips-seo check:links dist --site blog
 pnpm exec mrbogomips-seo check:previews dist --site blog
 pnpm exec mrbogomips-seo check:performance dist --site blog   # alone: nothing else running
@@ -35,8 +36,9 @@ repository gives them their content, and changes nothing of the look.
 | File | What it holds |
 |---|---|
 | `src/lib/content.ts` | What every page and the search read: articles, projects, stages (option `content`) |
-| `src/lib/home.ts`, `src/lib/about.ts` | The words of the home and of the About page |
+| `src/lib/home.ts`, `src/lib/ai.ts`, `src/lib/about.ts` | The words of the home, of the AI page and of the About page |
 | `src/data/projects.ts` | The catalog: hue, kind, tags, stages, repository, documentation, description |
+| `src/data/skills.ts` | The skills of the plugin `skills`, by stage |
 | `src/data/stages.ts`, `purposes.ts`, `tags.ts`, `topics.ts` | The way of working, what each project is for, the tags, the hue of each topic |
 | `src/lib/figures.ts`, `turns.ts` | The drawing of each project, and how it acts out its idea |
 | `src/lib/openings.ts` | The drawing at the top of an article, by slug |
@@ -44,6 +46,15 @@ repository gives them their content, and changes nothing of the look.
 
 - A project has a hue no other project uses (the registry's, when it has a docs site of its own), the `owner/name` of its
   repository, its docsite when there is one, a figure and turns. `signature` belongs to Monads only.
+- Every product that has to do with AI is classified: a new plugin of the marketplace enters the catalog in the same change
+  that announces it, with its stages, its purpose and its description in both languages. A stage is where the product is
+  used, never where one of its details points; the first one is its home. `pnpm check:catalog` finds what is missing; what
+  the author keeps out for now is listed there with the reason.
+- `skills` is the only plugin whose skills are made to be chosen and installed one by one, so each of them stands at its
+  stage. The other plugins are collections whose skills work together: only the plugin is in the catalog, and its
+  description says so.
+- The home and the AI page speak as the author's YouTube channel does (`https://www.youtube.com/@MrBogomips`): simple and
+  modest, no promotion. The title of the AI page says "costruire"; "sviluppo software" is fine in a text.
 - The home, the AI and Projects pages, the descriptions of the projects and the summaries of the articles are impersonal:
   no "I", and in Italian no "tu". The articles and the About page speak in the first person.
 
