@@ -21,7 +21,7 @@ export const PROJECTS: readonly CatalogProject[] = [
     repository: "MrBogomips/claude-plugins",
     description: {
       en: "The single Claude Code marketplace for the MrBogomips plugins. Every plugin still lives in its own repository, and this repo only lists them so there is no need to hunt them down one by one.",
-      it: "Il marketplace unico dei plugin per Claude Code di MrBogomips. Ogni plugin resta nel proprio repository; qui c’è l’indice, per trovarli e installarli da un solo posto.",
+      it: "Il marketplace unico dei plugin di MrBogomips per Claude Code. Ogni plugin resta nel proprio repository; qui c’è l’indice, per trovarli e installarli da un solo posto.",
     },
   },
   {
@@ -42,7 +42,7 @@ export const PROJECTS: readonly CatalogProject[] = [
     documentation: "https://mrbogomips.github.io/askstage/",
     description: {
       en: "A terminal prompt is a poor place to answer a hard question. With AskStage the agent writes each question as a page, one HTML document, and you answer it in your browser. A local board tracks the questions, lets you edit your answers, shows progress and has a chat with the agent. It runs on your machine only.",
-      it: "Il terminale è un posto scomodo per rispondere a una domanda difficile. Con AskStage l’agente scrive ogni domanda come pagina HTML e la risposta si dà nel browser. Una bacheca locale tiene traccia delle domande, lascia correggere le risposte, mostra l’avanzamento e ha una chat con l’agente. Gira solo in locale.",
+      it: "Il terminale è un posto scomodo per rispondere a una domanda difficile. Con AskStage l’agente scrive ogni domanda in una pagina HTML e si risponde dal browser. Una bacheca locale tiene traccia delle domande, permette di correggere le risposte, mostra l’avanzamento e include una chat con l’agente. Gira solo in locale.",
     },
   },
   {
@@ -75,7 +75,7 @@ export const PROJECTS: readonly CatalogProject[] = [
     documentation: "https://mrbogomips.github.io/agent-orchestration/session-hub/",
     description: {
       en: "Working across repos from one session skips each repo's rules, while parallel sessions step on each other. With session-hub, a master session starts one child per repository, each with a written task and scope. The children talk only to the master.",
-      it: "Un agente carica solo le regole del repository in cui parte, e più sessioni parallele hanno bisogno di limiti chiari. Con session-hub una sessione master avvia una figlia per repository, ciascuna con un compito e un ambito scritti. Le figlie parlano solo con la master.",
+      it: "Un agente carica solo le regole del repository in cui parte e più sessioni parallele hanno bisogno di limiti chiari. Con session-hub una sessione master avvia una sessione figlia per repository, ciascuna con compito e ambito messi per iscritto. Le figlie parlano solo con la master.",
     },
   },
   {
@@ -85,7 +85,7 @@ export const PROJECTS: readonly CatalogProject[] = [
     documentation: "https://mrbogomips.github.io/agent-orchestration/",
     description: {
       en: "Once your work spans several repositories, one Claude Code session isn't enough. This project holds the session-hub and model-router plugins to coordinate scoped sessions across repos and match each task to the right model. Both work on their own or together.",
-      it: "Quando il lavoro tocca più repository, una sola sessione di Claude Code non basta: servono sessioni coordinate e il modello giusto per ogni task. Qui ci sono i plugin session-hub e model-router, che funzionano da soli o insieme.",
+      it: "Quando il lavoro coinvolge più repository, una sola sessione di Claude Code non basta: servono sessioni coordinate e il modello giusto per ogni task. Qui ci sono i plugin session-hub e model-router, che funzionano da soli o insieme.",
     },
   },
   {
@@ -96,7 +96,7 @@ export const PROJECTS: readonly CatalogProject[] = [
     documentation: "https://mrbogomips.github.io/agent-orchestration/model-router/",
     description: {
       en: "Left alone, an agent runs simple lookups on an expensive model and hard reviews on a cheap one that comes back for rework. model-router assigns model and effort to every subagent and workflow from one grid. It tracks locally whether each choice worked and what it cost.",
-      it: "Lasciato a sé stesso, un agente lancia ogni subagent sul proprio modello: sprechi sulle ricerche semplici e lavoro da rifare sulle revisioni complesse. model-router assegna modello ed effort da una griglia scritta, instrada gli avvii senza modello e misura in locale i risultati.",
+      it: "Lasciato a sé stesso, un agente avvia ogni subagent con il proprio modello: sprechi sulle ricerche semplici e lavoro da rifare sulle revisioni complesse. model-router assegna modello ed effort in base a una griglia messa per iscritto, instrada gli avvii che non indicano un modello e misura i risultati in locale.",
     },
   },
   {
@@ -139,7 +139,7 @@ export const PROJECTS: readonly CatalogProject[] = [
     documentation: "https://mrbogomips.github.io/eng-skills/",
     description: {
       en: "Skills that work together on React and TypeScript frontends: design tokens, a component kit, screens, prototypes, and checks. Choices go into files a script can read, so any new violation fails the check.",
-      it: "Skill che lavorano insieme per frontend in React e TypeScript: design token, kit di componenti, schermate, prototipi e controlli. Le scelte finiscono in file leggibili da uno script, così una nuova violazione fa fallire il controllo.",
+      it: "Skill per il frontend in React e TypeScript, pensate per lavorare insieme: design token, kit di componenti, schermate, prototipi e verifiche. Le scelte sono salvate in file leggibili da uno script, così ogni nuova violazione fa fallire il controllo.",
     },
   },
   {
@@ -161,7 +161,7 @@ export const PROJECTS: readonly CatalogProject[] = [
     documentation: "https://mrbogomips.github.io/artifacts/",
     description: {
       en: "The artifacts engineers keep drawing, like UML and ERD diagrams, sprint plans, Gantt charts, risk boards or status reports, burn time and tokens when an agent starts from a blank page. This plugin has a single goal: produce them efficiently in one consistent visual language, as pages you can review, comment on and theme.",
-      it: "Diagrammi UML ed ERD, piani degli sprint, Gantt, registri dei rischi, report di avanzamento: gli artifact che si ridisegnano di continuo costano tempo e token se l’agente parte da zero. Questo plugin li produce in modo efficiente, con un linguaggio visivo coerente, in pagine da rivedere e commentare.",
+      it: "Diagrammi UML ed ERD, piani degli sprint, Gantt, registri dei rischi e report di avanzamento si ridisegnano di continuo; far ripartire l’agente da zero costa tempo e token. Questo plugin li genera in modo efficiente e con uno stile visivo coerente, in pagine che si possono rivedere e commentare.",
     },
   },
   {
@@ -172,7 +172,7 @@ export const PROJECTS: readonly CatalogProject[] = [
     documentation: "https://mrbogomips.github.io/skills/plugins/personal-voice/",
     description: {
       en: "AI drafts rarely sound like you, and manual edits never stick. personal-voice learns your style from your own texts and draft revisions, in any language, and applies it when Claude writes for you. The profile stays in Markdown and changes only when you approve.",
-      it: "Le bozze di un assistente suonano tutte uguali, e ogni volta tocca sistemarle a mano da capo. personal-voice ricava lo stile dell’autore dai suoi testi e dalle revisioni, e Claude lo applica quando scrive al suo posto. Funziona in ogni lingua e il profilo cambia solo previa approvazione.",
+      it: "Le bozze di un assistente si somigliano tutte e ogni volta vanno sistemate a mano da capo. personal-voice ricava lo stile dell’autore dai suoi testi e dalle revisioni, così Claude lo applica quando scrive al suo posto. Funziona in ogni lingua e il profilo cambia solo dopo approvazione.",
     },
   },
   {
@@ -192,7 +192,7 @@ export const PROJECTS: readonly CatalogProject[] = [
     documentation: "https://mrbogomips.github.io/skills/plugins/skill-maker/",
     description: {
       en: "Most skills copy what the model already does: they cost context and maintenance, and the next release overtakes them. skill-maker is an opinionated toolkit for creating and maintaining skills and plugins that earn their place. One rulebook, so quality doesn't depend on memory.",
-      it: "Molte skill ripetono ciò che il modello sa già fare: costano contesto e manutenzione, e la release successiva le supera. skill-maker è un toolkit con regole dichiarate per creare e mantenere skill e plugin che si meritano il posto. Il regolamento è uno solo, così la qualità non dipende dalla memoria.",
+      it: "Molte skill ripetono ciò che il modello sa già fare: consumano contesto, richiedono manutenzione e alla release successiva sono già superate. skill-maker è un toolkit con regole esplicite per creare e mantenere skill e plugin che valga la pena tenere. L’insieme delle regole è uno solo, così la qualità non dipende dalla memoria.",
     },
   },
   {
@@ -203,7 +203,7 @@ export const PROJECTS: readonly CatalogProject[] = [
     documentation: "https://mrbogomips.github.io/skills/plugins/kaizen/",
     description: {
       en: "When a Claude Code session goes sideways, the cause is often hiding in your own project setup. kaizen runs a retrospective that links errors, rework, and ambiguities back to the rule or skill behind them and proposes small fixes for you to approve.",
-      it: "Errori e lavoro rifatto in Claude Code nascono spesso da regole, skill o righe di CLAUDE.md fuori posto. kaizen fa la retrospettiva della sessione, collega ogni problema alla sua causa e propone piccole correzioni ai file del progetto. Si applica solo ciò che viene approvato.",
+      it: "In Claude Code, errori e lavoro da rifare nascono spesso da regole, skill o righe di CLAUDE.md fuori posto. kaizen fa la retrospettiva della sessione, collega ogni problema alla sua causa e propone piccole correzioni ai file del progetto. Applica solo quelle approvate.",
     },
   },
   {
@@ -214,7 +214,7 @@ export const PROJECTS: readonly CatalogProject[] = [
     documentation: "https://bogoware.github.io/Monads/",
     description: {
       en: "Null checks and thrown exceptions make it easy to miss what can go wrong in C#. Bogoware.Monads gives you Maybe<T> for safer optional values and Result<T> for explicit error handling, so absence and failure stay visible in your types.",
-      it: "In C#, i controlli su null e le eccezioni non rendono chiaro quando un valore può mancare o un’operazione può fallire. Con Maybe e Result questa libreria rende espliciti nei tipi i valori opzionali e gli errori.",
+      it: "In C#, i controlli su null e le eccezioni non chiariscono quando un valore può mancare o un’operazione può fallire. Con Maybe e Result questa libreria rende espliciti nei tipi i valori opzionali e gli errori.",
     },
   },
   {
@@ -233,7 +233,7 @@ export const PROJECTS: readonly CatalogProject[] = [
     repository: "MrBogomips/kb-fx",
     description: {
       en: "kb-fx is a macOS keyboard toy that plays a sound on every keystroke, from typewriter clicks to notes from imported MIDI melodies, on any keyboard. On VIA-compatible mechanical boards it drives the backlight too without writing to EEPROM, restoring your original color when you stop it.",
-      it: "Un giocattolo per macOS che fa suonare ogni tasto su qualsiasi tastiera, con effetti o melodie da file MIDI. Sui modelli meccanici compatibili VIA pilota anche la retroilluminazione senza toccare la EEPROM. Quando si ferma, ripristina il colore originale.",
+      it: "Un giocattolo per macOS che fa suonare ogni tasto su qualsiasi tastiera, con effetti o melodie da file MIDI. Sui modelli meccanici compatibili con VIA pilota anche la retroilluminazione senza toccare la EEPROM. Quando si ferma, ripristina il colore originale.",
     },
   },
 ];
