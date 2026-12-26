@@ -47,7 +47,6 @@ const VOICE: readonly Point[] = [[40, M], [40, 105], [75, 105], [75, 150], [110,
 const STAIRS: readonly Point[] = [[70, M], [70, 99], [130, 99], [130, 73], [190, 73], [190, 47]];
 const QUESTION: readonly Point[] = [[150, M], [150, 40], [250, 40], [250, 110], [205, 110], [205, 160]];
 const HOMEWARD: readonly Point[] = [[300, M], [300, 48], [205, 48]];
-const third = (y: number): Beat[] => visit(route([[90, M], [120, M], [120, y], [280, y], [280, M], [310, M]]), [900, 2900]);
 const writes = (i: number, from: number): Record<string, Beat[]> => Object.fromEntries(["head", "row"].map((name, n) =>
   [`${name}${i}`, [{ at: [from, from + 200], show: 0 }, { at: [from + 500 + n * 300, from + 800 + n * 300], show: 1 }]]));
 
@@ -130,12 +129,6 @@ export const TURNS: Readonly<Record<string, readonly Turn[]>> = {
     up: visit(route([[A, 175], [200, 175], [200, 75], [Z, 75]], 50), [0, 2800]),
     down: visit(route([[A, 75], [200, 75], [200, 175], [Z, 175]], 50), [0, 2800]),
     dot: pulse(1300, 1.35),
-  }],
-  // The sum comes in, divides by three, and what is left over goes its own way, in sight.
-  moneta: [{
-    whole: visit(`M${A} ${M} H90`, [0, 900]), sum: pulse(800, 1.35),
-    third0: third(60), third1: visit(`M90 ${M} H310`, [900, 2900]), third2: third(180),
-    dot: [{ at: [0, 200], show: 0 }, go([[90, M], [120, M], [120, 180], [180, 180], [180, 222], [258, 222]], [900, 2700], undefined, 16), { at: [900, 1060], show: 1 }],
   }],
   "kb-fx": [tune([1, 0, 1, 3, 4, 3]), tune([4, 3, 1, 0, 3]), tune([2, 1, 3, 0, 4])],
 };

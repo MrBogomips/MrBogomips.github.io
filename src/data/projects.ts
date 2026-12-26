@@ -228,15 +228,6 @@ export const PROJECTS: readonly CatalogProject[] = [
     },
   },
   {
-    id: "moneta", name: "Moneta", kind: "library", hue: 146,
-    tags: ["dotnet", "ddd"], stages: [], purpose: "dotnet",
-    repository: "bogoware/Moneta",
-    description: {
-      en: "Silent rounding errors in financial code can create or erase money without anyone noticing. Moneta is a C# library built around monetary value conservation: it tracks every rounding difference in a context and throws if you leave it unhandled, so no cent vanishes quietly.",
-      it: "Nei calcoli monetari gli arrotondamenti possono creare o perdere valore senza che nessuno se ne accorga. Moneta traccia ogni differenza dentro un contesto C# e permette di gestirla in modo esplicito. Se resta ignorata, solleva un’eccezione.",
-    },
-  },
-  {
     id: "kb-fx", name: "kb-fx", kind: "other", hue: 330,
     tags: ["macos"], stages: [], purpose: "fun",
     repository: "MrBogomips/kb-fx",
