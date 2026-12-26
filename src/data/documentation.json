@@ -300,7 +300,7 @@
     },
     {
       "title": "skill-new skill (skill-maker plugin)",
-      "text": "Decides by trial whether a new skill should exist, then gets it written thin with the official authoring tools.",
+      "text": "Decides by trial whether a new skill should exist, distils your own operating procedures without a trial, then gets the skill written.",
       "href": "https://mrbogomips.github.io/skills/plugins/skill-maker/skill-new/",
       "lang": "en"
     },
@@ -468,7 +468,7 @@
     },
     {
       "title": "skill skill-new (plugin skill-maker)",
-      "text": "Verifica alla prova dei fatti se una nuova skill debba esistere, poi la fa scrivere ridotta all'essenziale con gli strumenti ufficiali di creazione.",
+      "text": "Stabilisce con una prova pratica se ha senso creare una nuova skill, distilla le tue procedure operative senza testarle e infine fa scrivere la skill.",
       "href": "https://mrbogomips.github.io/skills/it/plugins/skill-maker/skill-new/",
       "lang": "it"
     },

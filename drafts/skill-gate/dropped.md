@@ -12,3 +12,7 @@ reason. A drop holds for those models; a new model or a new failure reopens it.
   Reopened 2026-12-08: written as `publish-article` at the author's request without the gate, after a
   session that failed on hero generation (backend picked without asking, retries) and on the draft's
   subtitle and horizontal rule; no baseline recorded.
+- `editorial-quality` (tone rules, second editor, before and after, the author's approval) — 2026-12-26 — Opus class (2 runs),
+  Sonnet class (1 run), asked to review the Italian of the About page — with `AGENTS.md` and `skills:editorial-review` every
+  run called the second editor, kept facts, irony and first person, showed a before/after table with open questions, and
+  waited for approval. Only the author's tone was unknown to them: it went into `AGENTS.md` as rules.

@@ -133,6 +133,11 @@ takes, prompts and other scratch go to the session scratchpad, never into the re
 
 - The author's text is final unless the author asks for a revision: do not rewrite it. An editorial
   review, when asked, goes through `skills:editorial-review`.
+- Italian texts are dry, professional and simple: short sentences, common words, no slogans and no added jokes. The irony
+  already in the author's text stays.
+- "Costruire", never "sviluppare"; the noun "sviluppo software" is fine.
+- A large headline is short and striking; the line under it explains.
+- These rules go to the second editor in every review.
 - The reviewed copy and the editor's notes go to `drafts/`, never next to the article: the collection
   loads every `*/*.md` and `*/*.mdx` under `src/content/articles/`, so a copy there is built as a page. Delete them
   once the revision is applied to the article.
