@@ -294,7 +294,7 @@
     },
     {
       "title": "skill-maker plugin: skills that hold up",
-      "text": "Claude Code plugin that decides by trial whether a new skill should exist, checks skills and plugins against one rulebook, audits collections, and checks or…",
+      "text": "Claude Code plugin that decides by trial whether a new skill should exist, distils your own procedures, checks skills and plugins against one rulebook, audits…",
       "href": "https://mrbogomips.github.io/skills/plugins/skill-maker/",
       "lang": "en"
     },
@@ -462,13 +462,13 @@
     },
     {
       "title": "plugin skill-maker: skill che reggono alla prova",
-      "text": "Plugin per Claude Code che stabilisce con una prova pratica se una nuova skill debba esistere, verifica skill e plugin secondo un unico regolamento, esamina…",
+      "text": "Plugin per Claude Code che stabilisce con una prova pratica se una nuova skill debba esistere, distilla le tue procedure, verifica skill e plugin secondo un…",
       "href": "https://mrbogomips.github.io/skills/it/plugins/skill-maker/",
       "lang": "it"
     },
     {
       "title": "skill skill-new (plugin skill-maker)",
-      "text": "Stabilisce con una prova pratica se ha senso creare una nuova skill, distilla le tue procedure operative senza testarle e infine fa scrivere la skill.",
+      "text": "Stabilisce con una prova pratica se ha senso creare una nuova skill, distilla le tue procedure operative senza passare dai test e infine fa scrivere la skill.",
       "href": "https://mrbogomips.github.io/skills/it/plugins/skill-maker/skill-new/",
       "lang": "it"
     },
@@ -1571,8 +1571,8 @@
       "lang": "en"
     },
     {
-      "title": "Installing the AskStage plugin for Claude Code",
-      "text": "Requirements, installing AskStage as a Claude Code plugin, checking that it works, its settings, and updating or removing it.",
+      "title": "Install in Claude Code, Codex and Antigravity",
+      "text": "Requirements, installing the AskStage plugin in Claude Code, Codex and Antigravity CLI, checking that it works, its settings, and updating or removing it.",
       "href": "https://mrbogomips.github.io/askstage/install/",
       "lang": "en"
     },
@@ -1655,8 +1655,8 @@
       "lang": "it"
     },
     {
-      "title": "Installare il plugin AskStage per Claude Code",
-      "text": "Requisiti, installazione di AskStage come plugin di Claude Code, verifica del funzionamento, impostazioni, aggiornamento e rimozione.",
+      "title": "Installare in Claude Code, Codex e Antigravity",
+      "text": "Requisiti, installazione del plugin AskStage in Claude Code, Codex e Antigravity CLI, verifica del funzionamento, impostazioni, aggiornamento e rimozione.",
       "href": "https://mrbogomips.github.io/askstage/it/install/",
       "lang": "it"
     },
