@@ -28,7 +28,7 @@ and run `pnpm install`.
 
 ## 2. Editorial review and the author's notes
 
-Only when the author asks for it, through `skills:editorial-review` with the copy and the notes in
+Only when the author asks for it, through `bogostudio:editorial-review` with the copy and the notes in
 `drafts/`. Diff the reviewed copy against the inbox original (links, numbers, code names, headings,
 bold) before using it, and relay the editor's queries. Later notes from the author are applied to both
 languages as the author worded them; a passage you had to write yourself from a note is pointed out
@@ -57,7 +57,7 @@ for rereading.
 1. Run `site-kit:ds-images` step 2 (identity) with the hue of the article's topic, and fill its engraving prompt. Save the
    prompt in the session scratchpad and show it whole in the reply, in a code block the author can paste.
 2. Ask how to make it: the author generates it by hand (and says where the file is), or names a
-   backend of `skills:image-gen`. Never pick a backend yourself: each one can be misconfigured, out of
+   backend of `bogostudio:image-gen`. Never pick a backend yourself: each one can be misconfigured, out of
    credit or out of capacity, and some bill the author's key.
 3. On a failed or blocked generation, report the error and stop; no retries the author did not ask
    for. A content-filter block usually comes from a reference image with a face or from restraint words

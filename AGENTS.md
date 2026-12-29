@@ -114,7 +114,7 @@ repository gives them their content, and changes nothing of the look.
 The order of the work when the author asks to write an article together. Each step waits for the author's approval, and the
 questions are numbered so that the author can answer by number.
 
-1. **Start.** The author types `/skills:ghost-writer` at the start of a message: an agent cannot start that skill. Before the
+1. **Start.** The author types `/bogostudio:ghost-writer` at the start of a message: an agent cannot start that skill. Before the
    first questions, gather the facts: the product's documentation site, README and changelog, its video, the articles
    already published.
 2. **Brief, material, outline**, one at a time, as the skill says. When the article is about a product of the author, read its
@@ -123,12 +123,12 @@ questions are numbered so that the author can answer by number.
    the author's voice profile (`personal-voice:voice-write`). List what was filled in on the author's behalf and have it
    confirmed. No figures or claims on cost that were not measured; confidential cases carry no names and no screenshots.
 4. **Reader test** on the accepted Italian text, by an agent that sees the text alone, until nothing stops the reader.
-5. **Editorial review** of the Italian with `skills:editorial-review` through `agy`, when the author asks for it: show the
+5. **Editorial review** of the Italian with `bogostudio:editorial-review` through `agy`, when the author asks for it: show the
    changes with a recommendation, apply what the author approves, delete the reviewed copy and the notes.
 6. **English translation** of the approved Italian, with the same structure, highlights and notes, and the links to the
    English pages. Move both files to `src/content/articles/<lang>/<slug>.md` and take the draft out of `drafts/`.
 7. **Engraving**: propose two scenes in words, each with its yellow thing; the author chooses one. Every engraving is made
-   with the same model, so that they keep the same hand: `skills:image-gen` with
+   with the same model, so that they keep the same hand: `bogostudio:image-gen` with
    `--backend api --model gemini-nano-banana-2.1`. Each take is billed to the author's Gemini key: get the author's ok before
    the first one, three takes at most.
 8. **Checks and preview**: the checks of `DoD.md`, then `pnpm build` and `pnpm preview` with both pages open in Microsoft
@@ -136,7 +136,7 @@ questions are numbered so that the author can answer by number.
 
 ## Project skills
 
-New project skills go in `.claude/skills/<name>/` and pass the `skill-maker:skill-new` gate first; the
+New project skills go in `.claude/skills/<name>/` and pass the `bogoskills:skill-new` gate first; the
 baseline of each goes in `drafts/skill-gate/<name>-baseline.md`, and dropped ideas in
 `drafts/skill-gate/dropped.md`.
 
@@ -157,7 +157,7 @@ takes, prompts and other scratch go to the session scratchpad, never into the re
 ## Editorial rules
 
 - The author's text is final unless the author asks for a revision: do not rewrite it. An editorial
-  review, when asked, goes through `skills:editorial-review`.
+  review, when asked, goes through `bogostudio:editorial-review`.
 - Italian texts are dry, professional and simple: short sentences, common words, no slogans and no added jokes. The irony
   already in the author's text stays.
 - "Costruire", never "sviluppare"; the noun "sviluppo software" is fine.
