@@ -109,6 +109,31 @@ repository gives them their content, and changes nothing of the look.
   `In the article:` list with `- ` items, the line pointing to the comments, a closing question,
   hashtags).
 
+### Writing an article together
+
+The order of the work when the author asks to write an article together. Each step waits for the author's approval, and the
+questions are numbered so that the author can answer by number.
+
+1. **Start.** The author types `/skills:ghost-writer` at the start of a message: an agent cannot start that skill. Before the
+   first questions, gather the facts: the product's documentation site, README and changelog, its video, the articles
+   already published.
+2. **Brief, material, outline**, one at a time, as the skill says. When the article is about a product of the author, read its
+   documentation and link the pages that go deeper from the text; propose a closing section with the links to it.
+3. **Italian draft** in `drafts/<slug>/it.md`, on the branch `feature/<slug>-article`, a few sections at a time, with
+   the author's voice profile (`personal-voice:voice-write`). List what was filled in on the author's behalf and have it
+   confirmed. No figures or claims on cost that were not measured; confidential cases carry no names and no screenshots.
+4. **Reader test** on the accepted Italian text, by an agent that sees the text alone, until nothing stops the reader.
+5. **Editorial review** of the Italian with `skills:editorial-review` through `agy`, when the author asks for it: show the
+   changes with a recommendation, apply what the author approves, delete the reviewed copy and the notes.
+6. **English translation** of the approved Italian, with the same structure, highlights and notes, and the links to the
+   English pages. Move both files to `src/content/articles/<lang>/<slug>.md` and take the draft out of `drafts/`.
+7. **Engraving**: propose two scenes in words, each with its yellow thing; the author chooses one. Every engraving is made
+   with the same model, so that they keep the same hand: `skills:image-gen` with
+   `--backend api --model gemini-nano-banana-2.1`. Each take is billed to the author's Gemini key: get the author's ok before
+   the first one, three takes at most.
+8. **Checks and preview**: the checks of `DoD.md`, then `pnpm build` and `pnpm preview` with both pages open in Microsoft
+   Edge. The author sets the publication date and approves the preview before any push.
+
 ## Project skills
 
 New project skills go in `.claude/skills/<name>/` and pass the `skill-maker:skill-new` gate first; the
