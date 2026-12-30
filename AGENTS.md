@@ -38,7 +38,7 @@ repository gives them their content, and changes nothing of the look.
 | `src/lib/content.ts` | What every page and the search read: articles, projects, stages (option `content`) |
 | `src/lib/home.ts`, `src/lib/ai.ts`, `src/lib/about.ts` | The words of the home, of the AI page and of the About page |
 | `src/data/projects.ts` | The catalog: hue, kind, tags, stages, repository, documentation, description |
-| `src/data/skills.ts` | The skills of the plugin `skills`, by stage |
+| `src/data/skills.ts` | The skills of `bogoskills` and `bogostudio`, by plugin and stage |
 | `src/data/stages.ts`, `purposes.ts`, `tags.ts`, `topics.ts` | The way of working, what each project is for, the tags, the hue of each topic |
 | `src/lib/figures.ts`, `turns.ts` | The drawing of each project, and how it acts out its idea |
 | `src/lib/openings.ts` | The drawing at the top of an article, by slug |
@@ -50,9 +50,9 @@ repository gives them their content, and changes nothing of the look.
   that announces it, with its stages, its purpose and its description in both languages. A stage is where the product is
   used, never where one of its details points; the first one is its home. `pnpm check:catalog` finds what is missing; what
   the author keeps out for now is listed there with the reason.
-- `skills` is the only plugin whose skills are made to be chosen and installed one by one, so each of them stands at its
-  stage. The other plugins are collections whose skills work together: only the plugin is in the catalog, and its
-  description says so.
+- The skills of `bogoskills` and `bogostudio` stand one by one at their stages: `bogoskills` is a method that runs through
+  the whole cycle, and most of its skills can also be installed alone; those of `bogostudio` do separate jobs. Of the
+  other plugins only the plugin is in the catalog, and its description says that its skills work together.
 - The home and the AI page speak as the author's YouTube channel does (`https://www.youtube.com/@MrBogomips`): simple and
   modest, no promotion. The title of the AI page says "costruire"; "sviluppo software" is fine in a text.
 - The home, the AI and Projects pages, the descriptions of the projects and the summaries of the articles are impersonal:
@@ -88,7 +88,7 @@ repository gives them their content, and changes nothing of the look.
   and a tall drawing and the labels of both languages, and the article's two files are `.mdx` to import it.
 - The author's own products, projects, plugins and skills named in an article are linked, in each
   language, at their first mention and in one format: the code name as a linked code span
-  (`` [`skill-maker`](…) ``), even when the text abbreviates it (`ops-` becomes `ops-skills`). The link
+  (`` [`bogoskills`](…) ``), even when the text abbreviates it (`ops-` becomes `ops-skills`). The link
   points straight to its docsite, in the article's language: the plugin's own site
   (`https://mrbogomips.github.io/<repo>/[it/]`) or its page on the skills site
   (`https://mrbogomips.github.io/skills/[it/]plugins/<plugin>/[<skill>/]`). Only when no docsite exists
