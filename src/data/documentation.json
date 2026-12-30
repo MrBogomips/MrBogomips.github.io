@@ -173,87 +173,147 @@
       "lang": "en"
     },
     {
-      "title": "skills plugin: standalone agent skills",
-      "text": "General-purpose skills for coding agents: session handoff, pause and close, plan stress-testing, shared AGENTS.md files, ghost-writing, web research…",
-      "href": "https://mrbogomips.github.io/skills/plugins/skills/",
+      "title": "bogoskills plugin: skills for coding agents",
+      "text": "General-purpose skills for coding agents: handing off, pausing and closing sessions, research, designs, plans and their execution, instruction files, and…",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/",
       "lang": "en"
     },
     {
-      "title": "handoff skill (skills plugin)",
+      "title": "handoff skill (bogoskills plugin)",
       "text": "Writes a handoff prompt that lets another agent session or a colleague continue a piece of work, with a patch or a zip for the material they cannot reach.",
-      "href": "https://mrbogomips.github.io/skills/plugins/skills/handoff/",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/handoff/",
       "lang": "en"
     },
     {
-      "title": "done skill (skills plugin)",
-      "text": "Checks on evidence whether a work session meets its Definition of Done, then tidies up temporary files, merged branches, the local integration branch and the…",
-      "href": "https://mrbogomips.github.io/skills/plugins/skills/done/",
+      "title": "done skill (bogoskills plugin)",
+      "text": "Checks on evidence whether a work session meets its Definition of Done, tidies up, and archives finished work after bringing what lasts into the documentation.",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/done/",
       "lang": "en"
     },
     {
-      "title": "pause skill (skills plugin)",
+      "title": "pause skill (bogoskills plugin)",
       "text": "Pauses agentic work so that nothing runs or spends tokens while you are away, writes a checkpoint, and resumes the work later in the same session.",
-      "href": "https://mrbogomips.github.io/skills/plugins/skills/pause/",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/pause/",
       "lang": "en"
     },
     {
-      "title": "tldr skill (skills plugin)",
+      "title": "tldr skill (bogoskills plugin)",
       "text": "Summarizes a reply in one fixed format, attention first, and can keep it as a footer on later long replies.",
-      "href": "https://mrbogomips.github.io/skills/plugins/skills/tldr/",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/tldr/",
       "lang": "en"
     },
     {
-      "title": "pr-status skill (skills plugin)",
+      "title": "pr-status skill (bogoskills plugin)",
       "text": "Prints the live status of several pull requests at once, one line each with a status emoji, read from GitHub when you ask.",
-      "href": "https://mrbogomips.github.io/skills/plugins/skills/pr-status/",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/pr-status/",
       "lang": "en"
     },
     {
-      "title": "maieutic skill (skills plugin)",
+      "title": "maieutic skill (bogoskills plugin)",
       "text": "Interviews you about a plan or decision in short rounds of questions with recommended answers, and logs what you decided and what you discarded.",
-      "href": "https://mrbogomips.github.io/skills/plugins/skills/maieutic/",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/maieutic/",
       "lang": "en"
     },
     {
-      "title": "solution-shaping skill (skills plugin)",
-      "text": "Designs a solution with you from an idea or a draft, level by level, in a design folder on disk; you keep scope and decisions.",
-      "href": "https://mrbogomips.github.io/skills/plugins/skills/solution-shaping/",
+      "title": "solution-shaping skill (bogoskills plugin)",
+      "text": "Designs a solution with you from an idea or a draft, level by level, in files on disk; you keep scope and decisions.",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/solution-shaping/",
       "lang": "en"
     },
     {
-      "title": "ghost-writer skill (skills plugin)",
-      "text": "Works with you like a ghost writer on a blog post, article, essay or short story you will publish as your own, settling what it is for before drafting it.",
-      "href": "https://mrbogomips.github.io/skills/plugins/skills/ghost-writer/",
+      "title": "domain-research skill (bogoskills plugin)",
+      "text": "Answers the questions a design raises about a domain, a tool or a model from official sources first, and notes for each fact where it comes from and what it…",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/domain-research/",
       "lang": "en"
     },
     {
-      "title": "optimize-agents-md skill (skills plugin)",
+      "title": "feasibility-trial skill (bogoskills plugin)",
+      "text": "Tries a doubt that could sink a design with throwaway code, against a threshold written beforehand and on hard cases, and says what the trial does not prove.",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/feasibility-trial/",
+      "lang": "en"
+    },
+    {
+      "title": "work-plan skill (bogoskills plugin)",
+      "text": "Turns an approved design into a short plan of increments you can use one by one, the uncertain part first, and stops for your approval.",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/work-plan/",
+      "lang": "en"
+    },
+    {
+      "title": "work-execution skill (bogoskills plugin)",
+      "text": "Carries an approved plan to the end, one proven task at a time, with an independent review of each increment and a record any session can resume from.",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/work-execution/",
+      "lang": "en"
+    },
+    {
+      "title": "method-guide skill (bogoskills plugin)",
+      "text": "Says which skill to start from for a piece of work, when you are asked for a decision, and what work is open in the project.",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/method-guide/",
+      "lang": "en"
+    },
+    {
+      "title": "optimize-agents-md skill (bogoskills plugin)",
       "text": "Slims down and restructures a project's AGENTS.md and CLAUDE.md without changing what they tell agents, with every change proposed as a diff you approve.",
-      "href": "https://mrbogomips.github.io/skills/plugins/skills/optimize-agents-md/",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/optimize-agents-md/",
       "lang": "en"
     },
     {
-      "title": "gemini-web-research skill (skills plugin)",
-      "text": "Delegates web research to parallel Gemini workers through the agy CLI and returns an answer in which every fact was checked against the pages the workers read.",
-      "href": "https://mrbogomips.github.io/skills/plugins/skills/gemini-web-research/",
+      "title": "skill-new skill (bogoskills plugin)",
+      "text": "Decides by trial whether a new skill should exist, distils your own operating procedures without a trial, then gets the skill written.",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/skill-new/",
       "lang": "en"
     },
     {
-      "title": "image-gen skill (skills plugin)",
-      "text": "Generates or edits raster images and saves them to a path, through the codex CLI on your Codex quota or, when you ask, the Google Gemini API on your key.",
-      "href": "https://mrbogomips.github.io/skills/plugins/skills/image-gen/",
+      "title": "skill-check skill (bogoskills plugin)",
+      "text": "Checks one skill or plugin against the bogoskills authoring rulebook and fixes only the findings you approve by ID.",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/skill-check/",
       "lang": "en"
     },
     {
-      "title": "gemini-translate skill (skills plugin)",
-      "text": "Translates text and Markdown files with Google Gemini into any language, in the register you choose, keeping code, links and placeholders intact.",
-      "href": "https://mrbogomips.github.io/skills/plugins/skills/gemini-translate/",
+      "title": "skill-audit skill (bogoskills plugin)",
+      "text": "Audits a folder of skills or plugins and gives each skill a keep, improve, merge or retire verdict, without changing anything.",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/skill-audit/",
       "lang": "en"
     },
     {
-      "title": "editorial-review skill (skills plugin)",
+      "title": "skill-readme skill (bogoskills plugin)",
+      "text": "Checks and drafts the public README of a Claude Code plugin and of each skill it ships, against one fixed section contract.",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/skill-readme/",
+      "lang": "en"
+    },
+    {
+      "title": "bogostudio plugin: texts and images",
+      "text": "Ghost-writes texts, has them revised by a second model, translates them, researches the web and draws images, mostly through other models.",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogostudio/",
+      "lang": "en"
+    },
+    {
+      "title": "ghost-writer skill (bogostudio plugin)",
+      "text": "Works with you like a ghost writer on a blog post, article, essay or short story you will publish as your own, settling what it is for before drafting it.",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogostudio/ghost-writer/",
+      "lang": "en"
+    },
+    {
+      "title": "editorial-review skill (bogostudio plugin)",
       "text": "Has a second model revise your text or file as an editor, through agy, Claude Code or codex on your machine, fitted to purpose, audience and language, with…",
-      "href": "https://mrbogomips.github.io/skills/plugins/skills/editorial-review/",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogostudio/editorial-review/",
+      "lang": "en"
+    },
+    {
+      "title": "gemini-translate skill (bogostudio plugin)",
+      "text": "Translates text and Markdown files with Google Gemini into any language, in the register you choose, keeping code, links and placeholders intact.",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogostudio/gemini-translate/",
+      "lang": "en"
+    },
+    {
+      "title": "gemini-web-research skill (bogostudio plugin)",
+      "text": "Delegates web research to parallel Gemini workers through the agy CLI and returns an answer in which every fact was checked against the pages the workers read.",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogostudio/gemini-web-research/",
+      "lang": "en"
+    },
+    {
+      "title": "image-gen skill (bogostudio plugin)",
+      "text": "Generates or edits raster images and saves them to a path, through the codex CLI on your Codex quota or, when you ask, the Google Gemini API on your key.",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogostudio/image-gen/",
       "lang": "en"
     },
     {
@@ -293,36 +353,6 @@
       "lang": "en"
     },
     {
-      "title": "skill-maker plugin: skills that hold up",
-      "text": "Claude Code plugin that decides by trial whether a new skill should exist, distils your own procedures, checks skills and plugins against one rulebook, audits…",
-      "href": "https://mrbogomips.github.io/skills/plugins/skill-maker/",
-      "lang": "en"
-    },
-    {
-      "title": "skill-new skill (skill-maker plugin)",
-      "text": "Decides by trial whether a new skill should exist, distils your own operating procedures without a trial, then gets the skill written.",
-      "href": "https://mrbogomips.github.io/skills/plugins/skill-maker/skill-new/",
-      "lang": "en"
-    },
-    {
-      "title": "skill-check skill (skill-maker plugin)",
-      "text": "Checks one skill or plugin against skill-maker's authoring rulebook and fixes only the findings you approve by ID.",
-      "href": "https://mrbogomips.github.io/skills/plugins/skill-maker/skill-check/",
-      "lang": "en"
-    },
-    {
-      "title": "skill-audit skill (skill-maker plugin)",
-      "text": "Audits a folder of skills or plugins and gives each skill a keep, improve, merge or retire verdict, without changing anything.",
-      "href": "https://mrbogomips.github.io/skills/plugins/skill-maker/skill-audit/",
-      "lang": "en"
-    },
-    {
-      "title": "skill-readme skill (skill-maker plugin)",
-      "text": "Checks and drafts the public README of a Claude Code plugin and of each skill it ships, against one fixed section contract.",
-      "href": "https://mrbogomips.github.io/skills/plugins/skill-maker/skill-readme/",
-      "lang": "en"
-    },
-    {
       "title": "skills — dal piano al «fatto», senza giri a vuoto",
       "text": "Piccole skill per i punti in cui il lavoro con un agente si inceppa: il piano mai discusso, la pausa, il passaggio di consegne, il «fatto» senza prove.",
       "href": "https://mrbogomips.github.io/skills/it/",
@@ -341,87 +371,147 @@
       "lang": "it"
     },
     {
-      "title": "plugin skills: skill autonome per agenti",
-      "text": "Skill di uso generale per agenti di coding: passaggio di consegne della sessione, pausa e chiusura, verifica della tenuta dei piani, file AGENTS.md condivisi…",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/",
+      "title": "plugin bogoskills: skill per agenti di coding",
+      "text": "Skill di uso generale per agenti di coding: passaggio di consegne, sospensione e chiusura delle sessioni, ricerca, progetti, piani ed esecuzione, file di…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/",
       "lang": "it"
     },
     {
-      "title": "skill handoff (plugin skills)",
+      "title": "skill handoff (plugin bogoskills)",
       "text": "Scrive un prompt per il passaggio di consegne che permette a un'altra sessione dell'agente o a un collega di proseguire un lavoro, con una patch o uno zip per…",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/handoff/",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/handoff/",
       "lang": "it"
     },
     {
-      "title": "skill done (plugin skills)",
-      "text": "Verifica in base a prove se una sessione di lavoro soddisfa la Definition of Done, poi sistema i file temporanei, i branch già uniti, il branch di…",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/done/",
+      "title": "skill done (plugin bogoskills)",
+      "text": "Verifica in base a prove se una sessione di lavoro soddisfa la Definition of Done, poi fa pulizia e archivia il lavoro finito dopo aver riportato nella…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/done/",
       "lang": "it"
     },
     {
-      "title": "skill pause (plugin skills)",
+      "title": "skill pause (plugin bogoskills)",
       "text": "Mette in pausa il lavoro dell'agente perché nulla resti in esecuzione o consumi token mentre non ci sei, scrive un checkpoint e riprende più tardi nella…",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/pause/",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/pause/",
       "lang": "it"
     },
     {
-      "title": "skill tldr (plugin skills)",
+      "title": "skill tldr (plugin bogoskills)",
       "text": "Riassume una risposta in un formato fisso, dando priorità a ciò che richiede attenzione, e può mantenerlo attivo come footer nelle risposte lunghe successive.",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/tldr/",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/tldr/",
       "lang": "it"
     },
     {
-      "title": "skill pr-status (plugin skills)",
+      "title": "skill pr-status (plugin bogoskills)",
       "text": "Stampa lo stato in tempo reale di più pull request alla volta, una per riga con un'emoji, leggendolo da GitHub quando lo chiedi.",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/pr-status/",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/pr-status/",
       "lang": "it"
     },
     {
-      "title": "skill maieutic (plugin skills)",
+      "title": "skill maieutic (plugin bogoskills)",
       "text": "Ti intervista su un piano o una decisione in brevi cicli di domande con risposta consigliata e registra cosa hai deciso e cosa hai scartato.",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/maieutic/",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/maieutic/",
       "lang": "it"
     },
     {
-      "title": "skill solution-shaping (plugin skills)",
-      "text": "Progetta con te una soluzione a partire da un'idea o da una bozza, un livello alla volta, salvandola in una cartella di progetto su disco; il perimetro e le…",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/solution-shaping/",
+      "title": "skill solution-shaping (plugin bogoskills)",
+      "text": "Progetta con te una soluzione a partire da un'idea o da una bozza, un livello alla volta, in file su disco; il perimetro e le decisioni restano tuoi.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/solution-shaping/",
       "lang": "it"
     },
     {
-      "title": "skill ghost-writer (plugin skills)",
-      "text": "Collabora con te come un ghostwriter alla stesura di un post per il blog, un articolo, un saggio o un racconto da pubblicare a tuo nome, definendone lo scopo…",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/ghost-writer/",
+      "title": "skill domain-research (plugin bogoskills)",
+      "text": "Risponde alle domande sollevate da un progetto su un dominio, uno strumento o un modello partendo dalle fonti ufficiali e, per ogni fatto, annota da dove…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/domain-research/",
       "lang": "it"
     },
     {
-      "title": "skill optimize-agents-md (plugin skills)",
+      "title": "skill feasibility-trial (plugin bogoskills)",
+      "text": "Verifica con codice usa e getta un dubbio capace di far cadere il progetto, rispetto a una soglia fissata in anticipo e su casi difficili, indicando ciò che…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/feasibility-trial/",
+      "lang": "it"
+    },
+    {
+      "title": "skill work-plan (plugin bogoskills)",
+      "text": "Trasforma un design approvato in un breve piano di incrementi utilizzabili singolarmente, con la parte incerta per prima, e si ferma in attesa della tua…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/work-plan/",
+      "lang": "it"
+    },
+    {
+      "title": "skill work-execution (plugin bogoskills)",
+      "text": "Porta a termine un piano approvato, un'attività verificata alla volta, con una revisione indipendente di ogni incremento e un registro da cui qualsiasi…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/work-execution/",
+      "lang": "it"
+    },
+    {
+      "title": "skill method-guide (plugin bogoskills)",
+      "text": "Indica da quale skill partire per un lavoro, quando ti viene chiesta una decisione e quali lavori sono aperti nel progetto.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/method-guide/",
+      "lang": "it"
+    },
+    {
+      "title": "skill optimize-agents-md (plugin bogoskills)",
       "text": "Snellisce e ristruttura i file AGENTS.md e CLAUDE.md di un progetto senza alterare le indicazioni per gli agenti; propone ogni modifica come diff da approvare.",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/optimize-agents-md/",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/optimize-agents-md/",
       "lang": "it"
     },
     {
-      "title": "skill gemini-web-research (plugin skills)",
-      "text": "Delega la ricerca web a worker Gemini in parallelo tramite la CLI agy e restituisce una risposta con ogni fatto verificato sulle pagine lette dai worker.",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/gemini-web-research/",
+      "title": "skill skill-new (plugin bogoskills)",
+      "text": "Stabilisce tramite prove se una nuova skill debba esistere, formalizza le tue procedure operative senza prove preliminari e poi fa scrivere la skill.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/skill-new/",
       "lang": "it"
     },
     {
-      "title": "skill image-gen (plugin skills)",
-      "text": "Genera o modifica immagini raster e le salva nel percorso indicato, usando la CLI codex con la tua quota Codex oppure, quando lo chiedi, l'API Google Gemini…",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/image-gen/",
+      "title": "skill skill-check (plugin bogoskills)",
+      "text": "Controlla una skill o un plugin in base al regolamento di scrittura di bogoskills e risolve solo i rilievi che approvi per ID.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/skill-check/",
       "lang": "it"
     },
     {
-      "title": "skill gemini-translate (plugin skills)",
-      "text": "Traduce testo e file Markdown con Google Gemini in qualsiasi lingua e nel registro scelto, lasciando intatti codice, link e segnaposto.",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/gemini-translate/",
+      "title": "skill skill-audit (plugin bogoskills)",
+      "text": "Esamina una cartella di skill o plugin e assegna a ogni skill un verdetto (mantenere, migliorare, unire o ritirare), senza modificare nulla.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/skill-audit/",
       "lang": "it"
     },
     {
-      "title": "skill editorial-review (plugin skills)",
+      "title": "skill skill-readme (plugin bogoskills)",
+      "text": "Verifica e prepara la bozza del README pubblico di un plugin di Claude Code e di ogni skill che include, secondo un contratto fisso per le sezioni.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/skill-readme/",
+      "lang": "it"
+    },
+    {
+      "title": "plugin bogostudio: testi e immagini",
+      "text": "Scrive testi come ghostwriter, li fa rivedere da un secondo editor, li traduce, fa ricerche sul web e disegna immagini, perlopiù tramite altri modelli.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogostudio/",
+      "lang": "it"
+    },
+    {
+      "title": "skill ghost-writer (plugin bogostudio)",
+      "text": "Collabora con te come un ghostwriter alla stesura di un post per il blog, un articolo, un saggio o un racconto da pubblicare a tuo nome, definendone lo scopo…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogostudio/ghost-writer/",
+      "lang": "it"
+    },
+    {
+      "title": "skill editorial-review (plugin bogostudio)",
       "text": "Fa rivedere il tuo testo o file a un secondo modello nel ruolo di editor, tramite agy, Claude Code o codex sulla tua macchina, adattando la revisione a scopo…",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skills/editorial-review/",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogostudio/editorial-review/",
+      "lang": "it"
+    },
+    {
+      "title": "skill gemini-translate (plugin bogostudio)",
+      "text": "Traduce testo e file Markdown con Google Gemini in qualsiasi lingua e nel registro scelto, lasciando intatti codice, link e segnaposto.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogostudio/gemini-translate/",
+      "lang": "it"
+    },
+    {
+      "title": "skill gemini-web-research (plugin bogostudio)",
+      "text": "Delega la ricerca web a worker Gemini in parallelo tramite la CLI agy e restituisce una risposta con ogni fatto verificato sulle pagine lette dai worker.",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogostudio/gemini-web-research/",
+      "lang": "it"
+    },
+    {
+      "title": "skill image-gen (plugin bogostudio)",
+      "text": "Genera o modifica immagini raster e le salva nel percorso indicato, usando la CLI codex con la tua quota Codex oppure, quando lo chiedi, l'API Google Gemini…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogostudio/image-gen/",
       "lang": "it"
     },
     {
@@ -458,36 +548,6 @@
       "title": "skill voice-maintain (plugin personal-voice)",
       "text": "Rivede il profilo di voce quando lo chiedi, propone quali osservazioni trasformare in regole e cosa unire o rimuovere, e fa passare l'archivio di un progetto…",
       "href": "https://mrbogomips.github.io/skills/it/plugins/personal-voice/voice-maintain/",
-      "lang": "it"
-    },
-    {
-      "title": "plugin skill-maker: skill che reggono alla prova",
-      "text": "Plugin per Claude Code che stabilisce con una prova pratica se una nuova skill debba esistere, distilla le tue procedure, verifica skill e plugin secondo un…",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skill-maker/",
-      "lang": "it"
-    },
-    {
-      "title": "skill skill-new (plugin skill-maker)",
-      "text": "Stabilisce con una prova pratica se ha senso creare una nuova skill, distilla le tue procedure operative senza passare dai test e infine fa scrivere la skill.",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skill-maker/skill-new/",
-      "lang": "it"
-    },
-    {
-      "title": "skill skill-check (plugin skill-maker)",
-      "text": "Controlla una skill o un plugin in base al regolamento di scrittura di skill-maker e risolve solo i rilievi che approvi per ID.",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skill-maker/skill-check/",
-      "lang": "it"
-    },
-    {
-      "title": "skill skill-audit (plugin skill-maker)",
-      "text": "Esamina una cartella di skill o plugin e assegna a ogni skill un verdetto (mantenere, migliorare, unire o ritirare), senza modificare nulla.",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skill-maker/skill-audit/",
-      "lang": "it"
-    },
-    {
-      "title": "skill skill-readme (plugin skill-maker)",
-      "text": "Verifica e prepara la bozza del README pubblico di un plugin di Claude Code e di ogni skill che include, secondo un contratto fisso per le sezioni.",
-      "href": "https://mrbogomips.github.io/skills/it/plugins/skill-maker/skill-readme/",
       "lang": "it"
     }
   ],
@@ -748,6 +808,12 @@
       "title": "ui-kit skill for Claude Code",
       "text": "Adds a component to your kit, or changes how an existing one behaves. You get a short proposal to approve, a contract of what the component does, and the…",
       "href": "https://mrbogomips.github.io/eng-skills/ui-skills/skills/ui-kit/",
+      "lang": "en"
+    },
+    {
+      "title": "ui-mockup skill for Claude Code",
+      "text": "Shows how a screen or a whole path will look, in the product's own look, so that it is approved before anybody builds it:",
+      "href": "https://mrbogomips.github.io/eng-skills/ui-skills/skills/ui-mockup/",
       "lang": "en"
     },
     {
@@ -1030,6 +1096,12 @@
       "title": "Skill ui-kit: componenti del kit UI",
       "text": "Aggiunge o modifica un componente del kit UI, con una proposta approvata, un contratto scritto e una story testata per ogni variante, stato e tasto.",
       "href": "https://mrbogomips.github.io/eng-skills/it/ui-skills/skills/ui-kit/",
+      "lang": "it"
+    },
+    {
+      "title": "Skill ui-mockup: schermate da approvare",
+      "text": "Disegna il mockup fedele di una schermata o di un percorso, nell'aspetto del prodotto e con i suoi stati, da approvare prima di costruire.",
+      "href": "https://mrbogomips.github.io/eng-skills/it/ui-skills/skills/ui-mockup/",
       "lang": "it"
     },
     {
