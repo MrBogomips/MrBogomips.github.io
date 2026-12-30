@@ -4,7 +4,7 @@ description: 'Uno skill per decidere se valga la pena scrivere uno skill. Più �
 published: 2026-11-29
 tags: [ai, claude-code, agents]
 topic: 'Agentic Engineering'
-project: skill-maker
+project: bogoskills
 ---
 Ho scritto uno skill per decidere se valga la pena scrivere uno skill.
 
@@ -23,10 +23,10 @@ Non se sia possibile realizzarlo: con gli agenti di oggi, tra un’idea e una di
 La domanda è più scomoda: <mark>**cosa aggiunge rispetto a quello che il modello sa già fare, o che l’harness mette già a disposizione?**</mark>
 
 :::sidenote
-Quick link: [`skill-new`](https://mrbogomips.github.io/skills/it/plugins/skill-maker/skill-new/), lo skill che decide se uno skill va scritto.
+Quick link: [`skill-new`](https://mrbogomips.github.io/skills/it/plugins/bogoskills/skill-new/), lo skill che decide se uno skill va scritto.
 :::
 
-Da questa domanda è nato [`skill-new`](https://mrbogomips.github.io/skills/it/plugins/skill-maker/skill-new/). Prima di aiutarmi a scrivere uno skill, prova a capire se dovrei scriverlo. E contempla un esito che, per uno strumento dedicato alla creazione, può sembrare un po’ controproducente: *lascia perdere*.
+Da questa domanda è nato [`skill-new`](https://mrbogomips.github.io/skills/it/plugins/bogoskills/skill-new/). Prima di aiutarmi a scrivere uno skill, prova a capire se dovrei scriverlo. E contempla un esito che, per uno strumento dedicato alla creazione, può sembrare un po’ controproducente: *lascia perdere*.
 
 Ho investito tempo e token per costruire uno strumento che potrebbe consigliarmi di non investire tempo e token per costruire uno strumento. Messa così, forse la persona a cui andrebbe tolto il terminale sono davvero io.
 

@@ -90,13 +90,13 @@ Today this work runs on two levels:
 ### The levers that really tipped the scales
 
 :::sidenote
-Three levers: clear intent ([`maieutic`](https://mrbogomips.github.io/skills/plugins/skills/maieutic/)), up-to-date skills ([`skill-maker`](https://mrbogomips.github.io/skills/plugins/skill-maker/)), **eval-first**.
+Three levers: clear intent ([`maieutic`](https://mrbogomips.github.io/skills/plugins/bogoskills/maieutic/)), up-to-date skills ([`skill-maker`](https://mrbogomips.github.io/skills/plugins/bogoskills/)), **eval-first**.
 :::
 
 Over time, three mechanisms have proved far more effective than any cosmetic work on prompts:
 
-1. **Rigorous definition of intent ([`maieutic`](https://mrbogomips.github.io/skills/plugins/skills/maieutic/)):** wrapping the process of defining prompts in a maieutic skill removes most of the ambiguity upstream. Before writing code or starting sub-agents, the skill guides the agent to bring out constraints, edge cases and acceptance criteria.
-2. **Skills calibrated on how models evolve ([`skill-maker`](https://mrbogomips.github.io/skills/plugins/skill-maker/)):** LM capabilities grow fast. Producing and updating skills through a dedicated plugin anchors them to what *current* models really need, instead of carrying around defensive instructions written for earlier generations.
+1. **Rigorous definition of intent ([`maieutic`](https://mrbogomips.github.io/skills/plugins/bogoskills/maieutic/)):** wrapping the process of defining prompts in a maieutic skill removes most of the ambiguity upstream. Before writing code or starting sub-agents, the skill guides the agent to bring out constraints, edge cases and acceptance criteria.
+2. **Skills calibrated on how models evolve ([`skill-maker`](https://mrbogomips.github.io/skills/plugins/bogoskills/)):** LM capabilities grow fast. Producing and updating skills through a dedicated plugin anchors them to what *current* models really need, instead of carrying around defensive instructions written for earlier generations.
 3. ***Eval-first* approach and periodic review of assumptions:** no rule, skill or hook enters the harness without an evaluation that proves it useful. Symmetrically, the theses the harness is built on must be questioned periodically: <mark>a guardrail that was precious six months ago may be nothing but noise in the context today</mark>.
 
 ### Closing the loop: measure the harness, not just the output
