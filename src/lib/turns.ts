@@ -14,7 +14,7 @@ const plugin = (i: number): Turn => {
   return { guest: visit(way([[150, M], [150, y], [290, y], [290, M]], 18), [0, 3000]), [`p${i}`]: pulse(1450, 1.8) };
 };
 
-// skills: one is taken off its hook while the one in use goes back down to the line.
+// bogoskills: one is taken off its hook while the one in use goes back down to the line.
 const pick = (x: number): Turn => ({
   dot: lean([0, M - 54], 0, 2300, 600),
   [`s${x}`]: [{ at: [500, 1300], by: [0, 54 - 186], scale: 1.35 }, { at: [2200, 3000], by: [0, 0], scale: 1 }],
@@ -54,7 +54,7 @@ export const TURNS: Readonly<Record<string, readonly Turn[]>> = {
   "claude-plugins": [0, 1, 2, 3, 4, 5].map(plugin),
   // It thrashes for as long as nothing holds it, then the rails take it straight through.
   "harness-maker": [{ dot: [...round([[280, M]], [...THRASH, [280, M]], 0, 500, 4300, "even")] }],
-  skills: [70, 135, 265, 330].map(pick),
+  bogoskills: [70, 135, 265, 330].map(pick),
   "eng-skills": [
     alone([[226, 47], [262, 47], [262, M]], [...STAIRS, [226, 47]], [0, 1300, 3800]),
     // It tries the step that is not there yet, and comes back.
@@ -69,11 +69,8 @@ export const TURNS: Readonly<Record<string, readonly Turn[]>> = {
     // One activity slips, and the one that waits for it slips too.
     { b0: lean([40, 0], 0, 2400), b1: lean([40, 0], 350, 2600), b2: lean([30, 0], 700, 2800), dot: pulse(1500) },
   ],
-  "skill-maker": [
-    // It goes back, tries the long way, thinks better of it and goes straight.
-    { dot: [go([[200, M], [80, M]], [0, 700]), go([[80, M], [80, 45], [170, 45], [170, 70]], [800, 2000]), go([[170, 70], [170, 45], [80, 45], [80, M]], [2400, 3200]), go([[80, M], [200, M]], [3300, 3800])] },
-    alone([[200, M]], [[200, M]], [0, 900, 1800]),
-  ],
+  // The sun of the picture sets behind the hills, and rises again.
+  bogostudio: [{ dot: [{ at: [0, 1100], by: [0, 60], ease: "fall" }, { at: [900, 1100], show: 0 }, { at: [1700, 1900], show: 1 }, { at: [1700, 3000], by: [0, 0] }] }],
   "personal-voice": [alone([[217, 45], [240, 45], [240, 165], [280, 165], [280, 100], [320, 100], [320, M]], [...VOICE, [217, 45]], [0, 1700, 4600], "even")],
   "session-hub": [
     // The child reports to its master, who gives the other one its work.

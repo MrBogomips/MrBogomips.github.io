@@ -14,5 +14,9 @@
   "name/": "about/",
   "it/name/": "it/about/",
   "projects/moneta/": "projects/",
-  "it/projects/moneta/": "it/projects/"
+  "it/projects/moneta/": "it/projects/",
+  "projects/skills/": "projects/bogoskills/",
+  "it/projects/skills/": "it/projects/bogoskills/",
+  "projects/skill-maker/": "projects/bogoskills/",
+  "it/projects/skill-maker/": "it/projects/bogoskills/"
 }

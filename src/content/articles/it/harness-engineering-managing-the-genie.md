@@ -90,13 +90,13 @@ Questo lavoro oggi si articola su due livelli:
 ### Le leve che hanno davvero spostato l'ago della bilancia
 
 :::sidenote
-Tre leve: intento chiaro ([`maieutic`](https://mrbogomips.github.io/skills/it/plugins/skills/maieutic/)), skill aggiornate ([`skill-maker`](https://mrbogomips.github.io/skills/it/plugins/skill-maker/)), **eval-first**.
+Tre leve: intento chiaro ([`maieutic`](https://mrbogomips.github.io/skills/it/plugins/bogoskills/maieutic/)), skill aggiornate ([`bogoskills`](https://mrbogomips.github.io/skills/it/plugins/bogoskills/)), **eval-first**.
 :::
 
 Nel tempo, tre meccanismi si sono dimostrati molto più incisivi di qualsiasi intervento estetico sui prompt:
 
-1. **Definizione rigorosa dell'intento ([`maieutic`](https://mrbogomips.github.io/skills/it/plugins/skills/maieutic/)):** incapsulare il processo di definizione dei prompt in una skill maieutica elimina gran parte dell'ambiguità a monte. Prima di scrivere codice o attivare sub-agent, la skill guida l'agente a far emergere vincoli, edge case e criteri di accettazione.
-2. **Skill calibrate sull'evoluzione dei modelli ([`skill-maker`](https://mrbogomips.github.io/skills/it/plugins/skill-maker/)):** le capacità degli LM crescono rapidamente. Produrre e aggiornare le skill tramite un plugin dedicato permette di ancorarle a ciò che i modelli *attuali* richiedono davvero, evitando di portarsi dietro istruzioni difensive scritte per generazioni precedenti.
+1. **Definizione rigorosa dell'intento ([`maieutic`](https://mrbogomips.github.io/skills/it/plugins/bogoskills/maieutic/)):** incapsulare il processo di definizione dei prompt in una skill maieutica elimina gran parte dell'ambiguità a monte. Prima di scrivere codice o attivare sub-agent, la skill guida l'agente a far emergere vincoli, edge case e criteri di accettazione.
+2. **Skill calibrate sull'evoluzione dei modelli ([`bogoskills`](https://mrbogomips.github.io/skills/it/plugins/bogoskills/)):** le capacità degli LM crescono rapidamente. Produrre e aggiornare le skill tramite un plugin dedicato permette di ancorarle a ciò che i modelli *attuali* richiedono davvero, evitando di portarsi dietro istruzioni difensive scritte per generazioni precedenti.
 3. **Approccio *eval-first* e revisione periodica delle ipotesi:** nessuna regola, skill o hook entra nell'harness senza una valutazione che ne dimostri l'utilità. Simmetricamente, le tesi su cui l'harness è costruito vanno rimesse in discussione periodicamente: <mark>un guardrail prezioso sei mesi fa oggi può essere solo rumore nel contesto</mark>.
 
 ### Chiudere il loop: misurare l'harness, non solo l'output

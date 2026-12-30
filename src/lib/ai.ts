@@ -10,7 +10,7 @@ export const AI: Readonly<Record<"en" | "it", AiCopy>> = {
     again: "New cycle: {stage}",
     start: {
       title: "How to start",
-      text: "The first command adds the claude-plugins marketplace. The second installs harness-maker, which prepares the repository. Skills in the skills plugin are independent and can also be installed one at a time; the other skill plugins are collections whose skills work together.",
+      text: "The first command adds the claude-plugins marketplace. The second installs harness-maker, which prepares the repository. The bogoskills plugin adds a method, from the design to finished work, and bogostudio adds texts, research and images. Most of their skills can also be installed one at a time; the other skill plugins are made to be installed whole.",
     },
   },
   it: {
@@ -21,7 +21,7 @@ export const AI: Readonly<Record<"en" | "it", AiCopy>> = {
     again: "Nuovo ciclo: {stage}",
     start: {
       title: "Come iniziare",
-      text: "Il primo comando aggiunge il marketplace claude-plugins. Il secondo installa harness-maker, che prepara il repository. Le skill del plugin skills sono indipendenti e installabili anche una alla volta; gli altri plugin di skill sono raccolte pensate per lavorare insieme.",
+      text: "Il primo comando aggiunge il marketplace claude-plugins. Il secondo installa harness-maker, che prepara il repository. Il plugin bogoskills aggiunge un metodo, dal progetto al lavoro finito; bogostudio aggiunge testi, ricerche e immagini. Quasi tutte le loro skill si installano anche una alla volta; gli altri plugin di skill sono fatti per essere installati interi.",
     },
   },
 };

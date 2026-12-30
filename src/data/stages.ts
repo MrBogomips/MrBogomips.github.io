@@ -26,8 +26,8 @@ export const STAGES: readonly Stage[] = [
   {
     id: "plan", scene: "askstage",
     words: {
-      en: { name: "Design", gloss: "before building", text: "Tools for thinking with the agent: maieutic tests a plan with questions, and solution-shaping defines the solution level by level. AskStage shows the questions in the browser." },
-      it: { name: "Progettare", gloss: "prima di costruire", text: "Strumenti per ragionare con l’agente: maieutic mette alla prova un piano con domande e solution-shaping definisce la soluzione per livelli. AskStage mostra le domande nel browser." },
+      en: { name: "Design", gloss: "before building", text: "Tools for thinking with the agent. With bogoskills, solution-shaping defines the solution level by level, maieutic tests it with questions, and work-plan turns it into a short plan. AskStage shows the questions in the browser." },
+      it: { name: "Progettare", gloss: "prima di costruire", text: "Strumenti per ragionare con l’agente. In bogoskills, solution-shaping definisce la soluzione per livelli, maieutic la mette alla prova con domande e work-plan ne ricava un piano breve. AskStage mostra le domande nel browser." },
     },
   },
   {
@@ -47,8 +47,8 @@ export const STAGES: readonly Stage[] = [
   {
     id: "learn", scene: "kaizen",
     words: {
-      en: { name: "Learn", gloss: "from the rework", text: "kaizen reviews the session, traces rework to its causes, and proposes corrections to the harness. It does not apply them on its own. Every change needs approval." },
-      it: { name: "Imparare", gloss: "dal lavoro rifatto", text: "kaizen esamina la sessione, risale alle cause del lavoro rifatto e propone correzioni all’harness. Non le applica da solo: ogni modifica va approvata." },
+      en: { name: "Learn", gloss: "from the rework", text: "kaizen reviews the session, traces rework to its causes, and proposes corrections to the harness. It does not apply them on its own. Every change needs approval. Before a new skill is written, skill-new checks that it is needed." },
+      it: { name: "Imparare", gloss: "dal lavoro rifatto", text: "kaizen esamina la sessione, risale alle cause del lavoro rifatto e propone correzioni all’harness. Non le applica da solo: ogni modifica va approvata. Prima di scrivere una nuova skill, skill-new verifica che serva." },
     },
   },
 ];

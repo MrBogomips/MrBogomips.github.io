@@ -35,6 +35,18 @@ export const PROJECTS: readonly CatalogProject[] = [
     },
   },
   {
+    // 176 is the hue of the docs site of its repository, which four plugins share: each has one of its own.
+    id: "bogoskills", name: "bogoskills", kind: "plugin", hue: 90,
+    tags: ["ai", "claude-code"], stages: ["plan", "make", "herd", "learn"], purpose: "work",
+    install: "/plugin install bogoskills@mrbogomips",
+    repository: "MrBogomips/skills",
+    documentation: "https://mrbogomips.github.io/skills/plugins/bogoskills/",
+    description: {
+      en: "A way of working with coding agents, from the first questions to finished work. Its skills follow one another: research, design, plan, execution, and closing or handing over the session. Four more decide whether a new skill is worth writing, then check it. Most of the skills can also be installed one at a time, in any compatible agent.",
+      it: "Un metodo per lavorare con i coding agent, dalle prime domande al lavoro finito. Le skill si passano il lavoro: ricerca, progetto, piano, esecuzione e chiusura o consegna della sessione. Altre quattro servono a decidere se una nuova skill va scritta e a verificarla. Quasi tutte le skill si installano anche una alla volta, in qualsiasi agente compatibile.",
+    },
+  },
+  {
     id: "askstage", name: "AskStage", kind: "plugin", hue: 356,
     tags: ["ai", "claude-code", "agents"], stages: ["plan", "make"], purpose: "work",
     install: "/plugin install askstage@mrbogomips",
@@ -110,17 +122,6 @@ export const PROJECTS: readonly CatalogProject[] = [
     },
   },
   {
-    id: "skills", name: "skills", kind: "plugin", hue: 176,
-    tags: ["ai", "claude-code"], stages: ["make"], purpose: "work",
-    install: "/plugin install skills@mrbogomips",
-    repository: "MrBogomips/skills",
-    documentation: "https://mrbogomips.github.io/skills/",
-    description: {
-      en: "General-purpose skills for everyday work. Each skill stands alone. They can be installed individually or all together as a Claude Code plugin. They follow the Agent Skills format and work with any compatible coding agent.",
-      it: "Skill generiche per il lavoro di ogni giorno. Sono autonome e installabili una alla volta, oppure tutte insieme come plugin di Claude Code. Seguono il formato Agent Skills e funzionano con qualsiasi coding agent compatibile.",
-    },
-  },
-  {
     id: "eng-skills", name: "eng-skills", kind: "plugin", hue: 190,
     tags: ["ai", "docs"], stages: ["make", "plan"], purpose: "work",
     install: "/plugin install eng-skills@mrbogomips",
@@ -138,8 +139,8 @@ export const PROJECTS: readonly CatalogProject[] = [
     repository: "MrBogomips/eng-skills/tree/main/plugins/ui-skills",
     documentation: "https://mrbogomips.github.io/eng-skills/",
     description: {
-      en: "Skills that work together on React and TypeScript frontends: design tokens, a component kit, screens, prototypes, and checks. Choices go into files a script can read, so any new violation fails the check.",
-      it: "Skill per il frontend in React e TypeScript, pensate per lavorare insieme: design token, kit di componenti, schermate, prototipi e verifiche. Le scelte sono salvate in file leggibili da uno script, così ogni nuova violazione fa fallire il controllo.",
+      en: "Skills that work together on React and TypeScript frontends: design tokens, a component kit, mockups to approve, screens, prototypes, and checks. Choices go into files a script can read, so any new violation fails the check.",
+      it: "Skill per il frontend in React e TypeScript, pensate per lavorare insieme: design token, kit di componenti, mockup da approvare, schermate, prototipi e verifiche. Le scelte sono salvate in file leggibili da uno script, così ogni nuova violazione fa fallire il controllo.",
     },
   },
   {
@@ -151,6 +152,17 @@ export const PROJECTS: readonly CatalogProject[] = [
     description: {
       en: "Skills for platform and operations: pipelines, observability, environments, resilience, rollouts, incidents, and performance. Decisions live in one place, and CI verifies that the repository follows them. The skills are built to work together.",
       it: "Skill per piattaforma e operations: pipeline, osservabilità, ambienti, resilienza, rilasci, incidenti e prestazioni. Le decisioni stanno in un solo posto e la CI verifica che il repository le rispetti. Questo plugin raccoglie skill fatte per lavorare insieme.",
+    },
+  },
+  {
+    id: "bogostudio", name: "bogostudio", kind: "plugin", hue: 342,
+    tags: ["ai", "claude-code", "writing"], stages: ["make"], purpose: "work",
+    install: "/plugin install bogostudio@mrbogomips",
+    repository: "MrBogomips/skills/tree/main/bogostudio",
+    documentation: "https://mrbogomips.github.io/skills/plugins/bogostudio/",
+    description: {
+      en: "Some work comes out better from a model other than the one in the session. These skills write a text with its author, have a second editor revise it, translate it, research the web and make images. Most of them hand the work to another model and check what comes back. Each one can also be installed on its own.",
+      it: "Alcuni lavori riescono meglio a un modello diverso da quello della sessione. Queste skill scrivono un testo insieme all’autore, lo fanno rivedere da un secondo editor, lo traducono, fanno ricerche sul web e creano immagini. Quasi tutte affidano il lavoro a un altro modello e controllano il risultato. Ognuna si installa anche da sola.",
     },
   },
   {
@@ -182,17 +194,6 @@ export const PROJECTS: readonly CatalogProject[] = [
     description: {
       en: "Sometimes you want one quick Claude Code prompt without opening a session or fighting shell quotes. This zsh plugin makes the model the command, so you type plain words right in your shell. Your hooks and project rules stay active, and the final answer goes straight to stdout for piping.",
       it: "Per lanciare al volo un singolo prompt a Claude Code da zsh, senza aprire una sessione né litigare con le virgolette: il modello è il comando, il resto della riga è il prompt. Regole, hook e file CLAUDE.md restano attivi. La risposta va su stdout, pronta per pipe e redirect.",
-    },
-  },
-  {
-    id: "skill-maker", name: "skill-maker", kind: "plugin", hue: 342,
-    tags: ["ai", "claude-code"], stages: ["learn"], purpose: "improve",
-    install: "/plugin install skill-maker@mrbogomips",
-    repository: "MrBogomips/skills/tree/main/skill-maker",
-    documentation: "https://mrbogomips.github.io/skills/plugins/skill-maker/",
-    description: {
-      en: "Most skills copy what the model already does: they cost context and maintenance, and the next release overtakes them. skill-maker is an opinionated toolkit for creating and maintaining skills and plugins that earn their place. One rulebook, so quality doesn't depend on memory.",
-      it: "Molte skill ripetono ciò che il modello sa già fare: consumano contesto, richiedono manutenzione e alla release successiva sono già superate. skill-maker è un toolkit con regole esplicite per creare e mantenere skill e plugin che valga la pena tenere. L’insieme delle regole è uno solo, così la qualità non dipende dalla memoria.",
     },
   },
   {

@@ -4,7 +4,7 @@ description: 'A skill to decide whether a skill is worth writing. The easier it 
 published: 2026-11-29
 tags: [ai, claude-code, agents]
 topic: 'Agentic Engineering'
-project: skill-maker
+project: bogoskills
 ---
 I wrote a skill to decide whether a skill is worth writing.
 
@@ -23,10 +23,10 @@ Not whether it can be built: with today’s agents, an idea can turn into a dire
 The more awkward question is: <mark>**what does it add to what the model can already do, or to what the harness already provides?**</mark>
 
 :::sidenote
-Quick link: [`skill-new`](https://mrbogomips.github.io/skills/plugins/skill-maker/skill-new/), the skill that decides whether a skill should be written.
+Quick link: [`skill-new`](https://mrbogomips.github.io/skills/plugins/bogoskills/skill-new/), the skill that decides whether a skill should be written.
 :::
 
-That question led to [`skill-new`](https://mrbogomips.github.io/skills/plugins/skill-maker/skill-new/). Before helping me write a skill, it tries to work out whether I should write one at all. And it allows for an outcome that, for a tool devoted to creation, may look a little self-defeating: *don’t bother*.
+That question led to [`skill-new`](https://mrbogomips.github.io/skills/plugins/bogoskills/skill-new/). Before helping me write a skill, it tries to work out whether I should write one at all. And it allows for an outcome that, for a tool devoted to creation, may look a little self-defeating: *don’t bother*.
 
 I spent time and tokens building a tool that might advise me not to spend time and tokens building a tool. Put like that, maybe I really am the one who should lose the terminal.
 
