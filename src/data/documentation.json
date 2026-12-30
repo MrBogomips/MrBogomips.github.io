@@ -174,7 +174,7 @@
     },
     {
       "title": "bogoskills plugin: skills for coding agents",
-      "text": "General-purpose skills for coding agents: handing off, pausing and closing sessions, research, designs, plans and their execution, instruction files, and…",
+      "text": "General-purpose skills for coding agents: handing off, pausing and closing sessions, research, designs, plans and their execution, debugging, instruction…",
       "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/",
       "lang": "en"
     },
@@ -242,6 +242,12 @@
       "title": "work-execution skill (bogoskills plugin)",
       "text": "Carries an approved plan to the end, one proven task at a time, with an independent review of each increment and a record any session can resume from.",
       "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/work-execution/",
+      "lang": "en"
+    },
+    {
+      "title": "root-cause skill (bogoskills plugin)",
+      "text": "Finds why something fails before anything is changed, then fixes the cause where it starts and looks for it elsewhere, with a test that keeps it from coming…",
+      "href": "https://mrbogomips.github.io/skills/plugins/bogoskills/root-cause/",
       "lang": "en"
     },
     {
@@ -372,7 +378,7 @@
     },
     {
       "title": "plugin bogoskills: skill per agenti di coding",
-      "text": "Skill di uso generale per agenti di coding: passaggio di consegne, sospensione e chiusura delle sessioni, ricerca, progetti, piani ed esecuzione, file di…",
+      "text": "Skill di uso generale per agenti di coding: passaggio di consegne, pausa e chiusura delle sessioni, ricerca, progetti, piani ed esecuzione, debug, file di…",
       "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/",
       "lang": "it"
     },
@@ -440,6 +446,12 @@
       "title": "skill work-execution (plugin bogoskills)",
       "text": "Porta a termine un piano approvato, un'attività verificata alla volta, con una revisione indipendente di ogni incremento e un registro da cui qualsiasi…",
       "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/work-execution/",
+      "lang": "it"
+    },
+    {
+      "title": "skill root-cause (plugin bogoskills)",
+      "text": "Individua perché qualcosa non funziona prima di fare modifiche, corregge il problema alla radice, cerca lo stesso errore altrove e aggiunge un test per…",
+      "href": "https://mrbogomips.github.io/skills/it/plugins/bogoskills/root-cause/",
       "lang": "it"
     },
     {

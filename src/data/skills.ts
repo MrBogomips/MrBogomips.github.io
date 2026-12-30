@@ -6,7 +6,7 @@ export const SKILLS_BY_STAGE: Readonly<Record<string, Readonly<Record<string, re
     setup: ["optimize-agents-md"],
     plan: ["domain-research", "maieutic", "solution-shaping", "feasibility-trial", "work-plan"],
     herd: ["method-guide", "handoff", "pause", "done", "pr-status", "tldr"],
-    make: ["work-execution"],
+    make: ["work-execution", "root-cause"],
     learn: ["skill-new", "skill-check", "skill-audit", "skill-readme"],
   },
   bogostudio: {
