@@ -123,7 +123,7 @@ questions are numbered so that the author can answer by number.
    the author's voice profile (`personal-voice:voice-write`). List what was filled in on the author's behalf and have it
    confirmed. No figures or claims on cost that were not measured; confidential cases carry no names and no screenshots.
 4. **Reader test** on the accepted Italian text, by an agent that sees the text alone, until nothing stops the reader.
-5. **Editorial review** of the Italian with `bogostudio:editorial-review` through `agy`, when the author asks for it: show the
+5. **Editorial review** of the Italian with `bogostudio:editorial-review` through `claude`, when the author asks for it: show the
    changes with a recommendation, apply what the author approves, delete the reviewed copy and the notes.
 6. **English translation** of the approved Italian, with the same structure, highlights and notes, and the links to the
    English pages. Move both files to `src/content/articles/<lang>/<slug>.md` and take the draft out of `drafts/`.
