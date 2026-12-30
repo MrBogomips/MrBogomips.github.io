@@ -1293,9 +1293,69 @@
       "lang": "en"
     },
     {
+      "title": "pm-skills in brief",
+      "text": "What problem pm-skills solves, how it works in a project, which rules it follows and where to start, with a map of its registers and skills.",
+      "href": "https://mrbogomips.github.io/pm-skills/guide/overview/",
+      "lang": "en"
+    },
+    {
       "title": "Install and get started",
       "text": "Install pm-skills from the mrbogomips marketplace, set up a project's registers and start using the skills in your own words.",
       "href": "https://mrbogomips.github.io/pm-skills/start/",
+      "lang": "en"
+    },
+    {
+      "title": "Registers and their keepers",
+      "text": "Which registers pm-skills keeps, which skill writes each one, how an entry passes from skill to skill and what happens if you edit them by hand.",
+      "href": "https://mrbogomips.github.io/pm-skills/guide/registers/",
+      "lang": "en"
+    },
+    {
+      "title": "Registers and skills, who works with whom",
+      "text": "For every register, skill and agent of pm-skills, who writes and who reads what, where entries go, which skills are suggested and which agents start.",
+      "href": "https://mrbogomips.github.io/pm-skills/guide/relations/",
+      "lang": "en"
+    },
+    {
+      "title": "The principles of the plugin",
+      "text": "The rules every skill of pm-skills follows. You decide, nothing is written without your confirmation, sources are stated, people are not judged.",
+      "href": "https://mrbogomips.github.io/pm-skills/guide/principles/",
+      "lang": "en"
+    },
+    {
+      "title": "The project's folders",
+      "text": "What is left on disk in a project that uses pm-skills. The declaration, the registers, the documents, the inbox, and how the files are named.",
+      "href": "https://mrbogomips.github.io/pm-skills/guide/folders/",
+      "lang": "en"
+    },
+    {
+      "title": "A week with Acme Portal",
+      "text": "Five days of an invented project. What the project manager writes, which skill starts, what they confirm and which file changes.",
+      "href": "https://mrbogomips.github.io/pm-skills/guide/a-week/",
+      "lang": "en"
+    },
+    {
+      "title": "A project already under way",
+      "text": "How to start using pm-skills in a project that has been running for a while, or that you are taking over. What to do now, what later, what to skip.",
+      "href": "https://mrbogomips.github.io/pm-skills/guide/running-project/",
+      "lang": "en"
+    },
+    {
+      "title": "Meetings, from the brief to the minutes",
+      "text": "Prepare a meeting, write its minutes, hand decisions, risks and actions off to the registers and distribute the document without the internal notes.",
+      "href": "https://mrbogomips.github.io/pm-skills/guide/meetings/",
+      "lang": "en"
+    },
+    {
+      "title": "The inbox and how it is sorted",
+      "text": "The folder where the project's incoming material lands. How inbox-triage recognizes each file, proposes where to put it and hands it to the right skill.",
+      "href": "https://mrbogomips.github.io/pm-skills/guide/inbox/",
+      "lang": "en"
+    },
+    {
+      "title": "Actions and the PM backlog",
+      "text": "What goes in the action log, what stays elsewhere and how to get everything the project manager has to do in a single list.",
+      "href": "https://mrbogomips.github.io/pm-skills/guide/actions/",
       "lang": "en"
     },
     {
@@ -1354,7 +1414,7 @@
     },
     {
       "title": "The project-charter skill",
-      "text": "Drafts the project charter from the registers, has it challenged, and seeds the risk, stakeholder and gate registers on your confirmation.",
+      "text": "Drafts the project charter from the registers, has it challenged, and proposes the first risks, stakeholders and gates to their registers.",
       "href": "https://mrbogomips.github.io/pm-skills/skills/project-charter/",
       "lang": "en"
     },
@@ -1545,9 +1605,69 @@
       "lang": "it"
     },
     {
+      "title": "pm-skills in breve",
+      "text": "Che problema risolve pm-skills, come lavora in un progetto, quali regole segue e da dove cominciare, con una mappa dei registri e delle skill.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/guide/overview/",
+      "lang": "it"
+    },
+    {
       "title": "Installazione e primi passi",
       "text": "Installa pm-skills dal marketplace mrbogomips, configura i registri di un progetto e inizia a usare le skill con parole tue.",
       "href": "https://mrbogomips.github.io/pm-skills/it/start/",
+      "lang": "it"
+    },
+    {
+      "title": "Registri e custodi",
+      "text": "Quali registri tiene pm-skills, quale skill scrive ciascuno, come una voce passa da una skill all'altra e che cosa succede se li modifichi a mano.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/guide/registers/",
+      "lang": "it"
+    },
+    {
+      "title": "Registri e skill, chi lavora con chi",
+      "text": "Per ogni registro, skill e agente di pm-skills, chi scrive e chi legge che cosa, a chi passano le voci, quali skill sono suggerite e quali agenti partono.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/guide/relations/",
+      "lang": "it"
+    },
+    {
+      "title": "I principi del plugin",
+      "text": "Le regole che ogni skill di pm-skills rispetta: decidi tu, niente si scrive senza conferma, le fonti sono dichiarate, le persone non si giudicano.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/guide/principles/",
+      "lang": "it"
+    },
+    {
+      "title": "Le cartelle del progetto",
+      "text": "Che cosa resta su disco in un progetto che usa pm-skills: la dichiarazione, i registri, i documenti, l'inbox, e come si chiamano i file.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/guide/folders/",
+      "lang": "it"
+    },
+    {
+      "title": "Una settimana con Acme Portal",
+      "text": "Cinque giorni di un progetto inventato: che cosa scrive il project manager, quale skill parte, che cosa conferma e quale file cambia.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/guide/a-week/",
+      "lang": "it"
+    },
+    {
+      "title": "Progetto già in corso",
+      "text": "Come iniziare a usare pm-skills in un progetto avviato da tempo, o in cui subentri: che cosa fare subito, che cosa dopo e che cosa saltare.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/guide/running-project/",
+      "lang": "it"
+    },
+    {
+      "title": "Le riunioni, dalla scheda al verbale",
+      "text": "Preparare una riunione, scriverne il verbale, passare decisioni, rischi e azioni ai registri e distribuire il documento senza le note interne.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/guide/meetings/",
+      "lang": "it"
+    },
+    {
+      "title": "L'inbox e lo smistamento",
+      "text": "La cartella in cui arriva il materiale del progetto: come inbox-triage riconosce ogni file, propone dove metterlo e lo passa alla skill giusta.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/guide/inbox/",
+      "lang": "it"
+    },
+    {
+      "title": "Azioni e backlog del PM",
+      "text": "Che cosa va nel registro delle azioni, che cosa resta altrove e come ottenere in un solo elenco tutto ciò che il project manager ha da fare.",
+      "href": "https://mrbogomips.github.io/pm-skills/it/guide/actions/",
       "lang": "it"
     },
     {
@@ -1606,7 +1726,7 @@
     },
     {
       "title": "Guida alla skill project-charter",
-      "text": "Redige il project charter dai registri con revisione critica e, su tua conferma, popola i registri dei rischi, degli stakeholder e dei gate.",
+      "text": "Redige il project charter dai registri con revisione critica e propone i primi rischi, stakeholder e gate ai rispettivi registri.",
       "href": "https://mrbogomips.github.io/pm-skills/it/skills/project-charter/",
       "lang": "it"
     },
